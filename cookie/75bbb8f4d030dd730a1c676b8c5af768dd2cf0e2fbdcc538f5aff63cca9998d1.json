@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "",
+  "id": "75bbb8f4d030dd730a1c676b8c5af768dd2cf0e2fbdcc538f5aff63cca9998d1",
+  "name": "cookieconsent_status",
+  "party": "first",
+  "purpose": {
+    "en": "Records the answer to the consent banner."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "cookieconsent library",
+  "verified": false
+}

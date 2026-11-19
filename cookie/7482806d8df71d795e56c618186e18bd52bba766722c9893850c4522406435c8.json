@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "7482806d8df71d795e56c618186e18bd52bba766722c9893850c4522406435c8",
+  "name": "laravel_session",
+  "party": "first",
+  "purpose": {
+    "en": "the default session cookie of Laravel."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/frameworks.yaml id framework.laravel.session, written 2026-11-17, unverified",
+    "url": "https://laravel.com/docs/session"
+  },
+  "stored_in": "cookie",
+  "vendor": "Laravel",
+  "verified": false
+}

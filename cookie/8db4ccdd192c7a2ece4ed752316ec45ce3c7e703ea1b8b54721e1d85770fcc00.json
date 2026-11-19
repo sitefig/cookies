@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "1 year",
+  "id": "8db4ccdd192c7a2ece4ed752316ec45ce3c7e703ea1b8b54721e1d85770fcc00",
+  "name": "__stripe_mid",
+  "party": "first",
+  "purpose": {
+    "en": "Fraud prevention: identifies the browser across sessions."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/stripe.yaml id stripe.js.stripe_mid, written 2026-11-17, unverified",
+    "url": "https://docs.stripe.com/disputes/prevention/advanced-fraud-detection"
+  },
+  "stored_in": "cookie",
+  "vendor": "Stripe",
+  "verified": false
+}

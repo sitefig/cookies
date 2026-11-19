@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "2db94883e3c7a7b70b1217fbd368f265d91c0fe2b1d5b5f8345de229ff41e221",
+  "name": "ASP.NET_SessionId",
+  "party": "first",
+  "purpose": {
+    "en": "the default session cookie of ASP.NET."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/frameworks.yaml id framework.aspnet.session, written 2026-11-17, unverified",
+    "url": "https://learn.microsoft.com/en-us/dotnet/api/system.web.sessionstate.sessionstatesection.cookiename"
+  },
+  "stored_in": "cookie",
+  "vendor": "ASP.NET",
+  "verified": false
+}

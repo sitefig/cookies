@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "",
+  "id": "928cf3ff9b7b4c9830090a63ec567fb762c74f3b2c09a9ddaf943b7e4fb0c876",
+  "name": "MUID",
+  "party": "third",
+  "purpose": {
+    "en": "Microsoft user identifier for Bing and Microsoft Advertising."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

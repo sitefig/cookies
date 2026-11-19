@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "",
+  "id": "464bf67f72dd81920a18c7826e1d66ed6488f5547f9469e42d47a8a28af3d95a",
+  "name": "cf_clearance",
+  "party": "first",
+  "purpose": {
+    "en": "Remembers that the visitor passed a Cloudflare challenge."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Cloudflare",
+  "verified": false
+}

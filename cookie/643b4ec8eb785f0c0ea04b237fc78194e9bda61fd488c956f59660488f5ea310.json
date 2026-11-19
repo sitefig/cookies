@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "",
+  "id": "643b4ec8eb785f0c0ea04b237fc78194e9bda61fd488c956f59660488f5ea310",
+  "name": "_gcl_*",
+  "party": "first",
+  "purpose": {
+    "en": "Google Ads conversion linker cookies."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

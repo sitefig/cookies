@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "b4dc5dc13cd18de35f9eb1a5aa82371604ad61560a5c06165af32bf65f8e3ccc",
+  "name": "PHPSESSID",
+  "party": "first",
+  "purpose": {
+    "en": "the default of session.name in PHP."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/frameworks.yaml id framework.php.session, written 2026-11-17, unverified",
+    "url": "https://www.php.net/manual/en/session.configuration.php"
+  },
+  "stored_in": "cookie",
+  "vendor": "PHP",
+  "verified": false
+}

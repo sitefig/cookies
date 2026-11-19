@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "2fbb443051826855a98cefc395ad2c4bfad63b1510020d9bc9f454918c7ec152",
+  "name": "_hjsessionuser_*",
+  "party": "first",
+  "purpose": {
+    "en": "Persists the Hotjar user id."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/hotjar.yaml id hotjar.hotjar.hjsessionuser, written 2026-11-17, unverified",
+    "url": "https://help.hotjar.com/hc/en-us/articles/115011789248-Hotjar-Cookies"
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

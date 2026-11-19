@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "",
+  "id": "b7c1e010cad04dbefc39d6e59d2529fcb9aa7af7b4f01a854596d08da5cf7af4",
+  "name": "_pk_ses*",
+  "party": "first",
+  "purpose": {
+    "en": "Matomo session marker."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Matomo",
+  "verified": false
+}

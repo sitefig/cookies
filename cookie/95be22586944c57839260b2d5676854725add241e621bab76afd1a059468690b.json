@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "",
+  "id": "95be22586944c57839260b2d5676854725add241e621bab76afd1a059468690b",
+  "name": "__cfruid",
+  "party": "first",
+  "purpose": {
+    "en": "Cloudflare cookie that identifies trusted web traffic."
+  },
+  "source": {
+    "origin": "CookieBlock ext_data/known_cookies.json name_match (MIT, ETH Zurich), found in sitefig/wasp/CookieBlock; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Cloudflare",
+  "verified": false
+}

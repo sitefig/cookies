@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "",
+  "id": "cf133e8212f64426ccd5f914fa6ecf33184203cc5d274e33a25774df34d0ac0d",
+  "name": "test_cookie",
+  "party": "third",
+  "purpose": {
+    "en": "DoubleClick check that the browser accepts cookies."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "32de43de95b81a15ca507e551b84cd035386314623ae6981c93e282898c66e83",
+  "name": "CFTOKEN",
+  "party": "first",
+  "purpose": {
+    "en": "the session cookie of ColdFusion."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/frameworks.yaml id framework.coldfusion_cftoken.session, written 2026-11-17, unverified",
+    "url": "https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-applications/configuring-and-using-session-variables.html"
+  },
+  "stored_in": "cookie",
+  "vendor": "ColdFusion",
+  "verified": false
+}

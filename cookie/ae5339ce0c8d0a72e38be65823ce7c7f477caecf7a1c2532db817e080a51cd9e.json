@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "",
+  "id": "ae5339ce0c8d0a72e38be65823ce7c7f477caecf7a1c2532db817e080a51cd9e",
+  "name": "wp-settings-*",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the interface settings of a logged-in user."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "6 months",
+  "id": "e8b53a364f6c51e0df7862621253177702db6af398b59b6d357d32499f843214",
+  "name": "__hstc",
+  "party": "first",
+  "purpose": {
+    "en": "The main cookie for tracking visitors."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/hubspot.yaml id hubspot.analytics.hstc, written 2026-11-17, unverified",
+    "url": "https://knowledge.hubspot.com/privacy-and-consent/what-cookies-does-hubspot-set-in-a-visitor-s-browser"
+  },
+  "stored_in": "cookie",
+  "vendor": "HubSpot",
+  "verified": false
+}

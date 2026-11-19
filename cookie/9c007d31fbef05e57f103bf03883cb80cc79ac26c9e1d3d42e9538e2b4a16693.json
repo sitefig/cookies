@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 day",
+  "id": "9c007d31fbef05e57f103bf03883cb80cc79ac26c9e1d3d42e9538e2b4a16693",
+  "name": "_clsk",
+  "party": "first",
+  "purpose": {
+    "en": "Combines multiple page views by one user into one Clarity session recording."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/microsoft.yaml id microsoft.clarity.clsk, written 2026-11-17, unverified",
+    "url": "https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

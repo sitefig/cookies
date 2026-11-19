@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "949003d6a8d467cc44a98ecfd98c9cf289bfa1f726df47f08729dfe68afea80e",
+  "name": "bcookie",
+  "party": "third",
+  "purpose": {
+    "en": "Browser identifier."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/linkedin.yaml id linkedin.insight.bcookie, written 2026-11-17, unverified",
+    "url": "https://www.linkedin.com/legal/l/cookie-table"
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

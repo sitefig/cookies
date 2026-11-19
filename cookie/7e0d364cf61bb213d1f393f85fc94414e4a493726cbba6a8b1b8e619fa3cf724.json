@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "7e0d364cf61bb213d1f393f85fc94414e4a493726cbba6a8b1b8e619fa3cf724",
+  "name": "JSESSIONID",
+  "party": "first",
+  "purpose": {
+    "en": "the default session cookie of Java servlet containers."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/frameworks.yaml id framework.java.session, written 2026-11-17, unverified",
+    "url": "https://jakarta.ee/specifications/servlet/"
+  },
+  "stored_in": "cookie",
+  "vendor": "Java servlet containers",
+  "verified": false
+}

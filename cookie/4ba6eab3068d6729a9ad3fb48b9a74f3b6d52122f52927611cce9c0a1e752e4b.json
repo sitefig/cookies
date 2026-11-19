@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "4ba6eab3068d6729a9ad3fb48b9a74f3b6d52122f52927611cce9c0a1e752e4b",
+  "name": ".AspNetCore.Session",
+  "party": "first",
+  "purpose": {
+    "en": "the default session cookie of ASP.NET Core."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/frameworks.yaml id framework.aspnetcore.session, written 2026-11-17, unverified",
+    "url": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/app-state"
+  },
+  "stored_in": "cookie",
+  "vendor": "ASP.NET Core",
+  "verified": false
+}

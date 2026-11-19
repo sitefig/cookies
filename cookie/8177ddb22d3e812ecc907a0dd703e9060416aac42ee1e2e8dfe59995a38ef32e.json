@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "8177ddb22d3e812ecc907a0dd703e9060416aac42ee1e2e8dfe59995a38ef32e",
+  "name": "ci_session",
+  "party": "first",
+  "purpose": {
+    "en": "the default session cookie of CodeIgniter."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/frameworks.yaml id framework.codeigniter.session, written 2026-11-17, unverified",
+    "url": "https://codeigniter.com/user_guide/libraries/sessions.html"
+  },
+  "stored_in": "cookie",
+  "vendor": "CodeIgniter",
+  "verified": false
+}

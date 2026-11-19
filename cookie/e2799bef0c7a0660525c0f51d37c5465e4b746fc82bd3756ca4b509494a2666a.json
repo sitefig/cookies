@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 minute",
+  "id": "e2799bef0c7a0660525c0f51d37c5465e4b746fc82bd3756ca4b509494a2666a",
+  "name": "_gat*",
+  "party": "first",
+  "purpose": {
+    "en": "Throttles the request rate."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/google.yaml id google.analytics.gat, written 2026-11-17, unverified",
+    "url": "https://developers.google.com/analytics/devguides/collection/gtagjs/cookie-usage"
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

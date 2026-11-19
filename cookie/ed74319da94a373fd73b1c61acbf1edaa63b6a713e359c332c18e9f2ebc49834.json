@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "ed74319da94a373fd73b1c61acbf1edaa63b6a713e359c332c18e9f2ebc49834",
+  "name": "CFID",
+  "party": "first",
+  "purpose": {
+    "en": "the session cookie of ColdFusion."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/frameworks.yaml id framework.coldfusion_cfid.session, written 2026-11-17, unverified",
+    "url": "https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-applications/configuring-and-using-session-variables.html"
+  },
+  "stored_in": "cookie",
+  "vendor": "ColdFusion",
+  "verified": false
+}

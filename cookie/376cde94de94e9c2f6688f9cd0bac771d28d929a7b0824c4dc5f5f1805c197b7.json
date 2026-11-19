@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "",
+  "id": "376cde94de94e9c2f6688f9cd0bac771d28d929a7b0824c4dc5f5f1805c197b7",
+  "name": "csrftoken",
+  "party": "first",
+  "purpose": {
+    "en": "Protects forms against cross-site request forgery."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Django",
+  "verified": false
+}

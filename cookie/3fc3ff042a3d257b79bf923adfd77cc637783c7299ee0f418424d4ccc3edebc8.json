@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "2 years",
+  "id": "3fc3ff042a3d257b79bf923adfd77cc637783c7299ee0f418424d4ccc3edebc8",
+  "name": "_ga",
+  "party": "first",
+  "purpose": {
+    "en": "Distinguishes users."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/google.yaml id google.analytics.ga, written 2026-11-17, unverified",
+    "url": "https://developers.google.com/analytics/devguides/collection/gtagjs/cookie-usage"
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

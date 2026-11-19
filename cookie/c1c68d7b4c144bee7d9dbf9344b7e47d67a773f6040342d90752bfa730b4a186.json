@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "30 minutes",
+  "id": "c1c68d7b4c144bee7d9dbf9344b7e47d67a773f6040342d90752bfa730b4a186",
+  "name": "__stripe_sid",
+  "party": "first",
+  "purpose": {
+    "en": "Fraud prevention: identifies the session."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/stripe.yaml id stripe.js.stripe_sid, written 2026-11-17, unverified",
+    "url": "https://docs.stripe.com/disputes/prevention/advanced-fraud-detection"
+  },
+  "stored_in": "cookie",
+  "vendor": "Stripe",
+  "verified": false
+}

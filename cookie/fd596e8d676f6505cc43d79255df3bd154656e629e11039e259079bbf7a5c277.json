@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "30 minutes",
+  "id": "fd596e8d676f6505cc43d79255df3bd154656e629e11039e259079bbf7a5c277",
+  "name": "__cf_bm",
+  "party": "first",
+  "purpose": {
+    "en": "Supports bot detection."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/cdn-security.yaml id cloudflare.bot_management.cf_bm, written 2026-11-17, unverified",
+    "url": "https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/"
+  },
+  "stored_in": "cookie",
+  "vendor": "Cloudflare",
+  "verified": false
+}

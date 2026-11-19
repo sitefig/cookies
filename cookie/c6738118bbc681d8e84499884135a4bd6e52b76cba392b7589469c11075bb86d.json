@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "24 hours",
+  "id": "c6738118bbc681d8e84499884135a4bd6e52b76cba392b7589469c11075bb86d",
+  "name": "_gid",
+  "party": "first",
+  "purpose": {
+    "en": "Distinguishes users."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/google.yaml id google.analytics.gid, written 2026-11-17, unverified",
+    "url": "https://developers.google.com/analytics/devguides/collection/gtagjs/cookie-usage"
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

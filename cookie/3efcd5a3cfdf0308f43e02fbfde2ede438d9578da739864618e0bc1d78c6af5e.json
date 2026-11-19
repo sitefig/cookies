@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "3efcd5a3cfdf0308f43e02fbfde2ede438d9578da739864618e0bc1d78c6af5e",
+  "name": "_gcl_au",
+  "party": "first",
+  "purpose": {
+    "en": "Used by Google AdSense to experiment with advertising efficiency across websites."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/google.yaml id google.ads.gcl_au, written 2026-11-17, unverified",
+    "url": "https://business.safety.google/adscookies/"
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

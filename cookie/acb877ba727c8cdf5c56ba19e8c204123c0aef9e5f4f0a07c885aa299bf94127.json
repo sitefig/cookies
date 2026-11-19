@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "",
+  "id": "acb877ba727c8cdf5c56ba19e8c204123c0aef9e5f4f0a07c885aa299bf94127",
+  "name": "OptanonAlertBoxClosed",
+  "party": "first",
+  "purpose": {
+    "en": "Records that the visitor closed the consent banner."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "OneTrust",
+  "verified": false
+}

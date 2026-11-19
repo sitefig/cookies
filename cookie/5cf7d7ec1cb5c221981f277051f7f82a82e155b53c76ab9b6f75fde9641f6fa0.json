@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "",
+  "id": "5cf7d7ec1cb5c221981f277051f7f82a82e155b53c76ab9b6f75fde9641f6fa0",
+  "name": "lang",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the language the visitor chose."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Various",
+  "verified": false
+}

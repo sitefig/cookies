@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "6b8489f36e325d91019934e4975bb168a53ca4673bbd19377d75d2d3eec5bbe0",
+  "name": "connect.sid",
+  "party": "first",
+  "purpose": {
+    "en": "the default cookie name of express-session."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/frameworks.yaml id framework.express.session, written 2026-11-17, unverified",
+    "url": "https://expressjs.com/en/resources/middleware/session.html"
+  },
+  "stored_in": "cookie",
+  "vendor": "Express",
+  "verified": false
+}

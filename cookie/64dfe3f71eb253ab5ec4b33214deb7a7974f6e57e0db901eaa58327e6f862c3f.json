@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "",
+  "id": "64dfe3f71eb253ab5ec4b33214deb7a7974f6e57e0db901eaa58327e6f862c3f",
+  "name": "XSRF-TOKEN",
+  "party": "first",
+  "purpose": {
+    "en": "Anti-forgery token the page script sends back in a request header."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Various frameworks",
+  "verified": false
+}

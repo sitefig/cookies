@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "",
+  "id": "de5bae745685273290e1917241dc4c8bc3d70b2cf978ba1a1a3abc7ea5fda82b",
+  "name": "i18next",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the detected or chosen language."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "i18next library",
+  "verified": false
+}

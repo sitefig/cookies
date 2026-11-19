@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "",
+  "id": "c8b839e7ace776d74e6b244d46a276d6f3ea5d799b5513d1f40031cc7de79601",
+  "name": "__cflb",
+  "party": "first",
+  "purpose": {
+    "en": "Load balancer cookie that keeps a visitor on the same server."
+  },
+  "source": {
+    "origin": "CookieBlock ext_data/known_cookies.json name_match (MIT, ETH Zurich), found in sitefig/wasp/CookieBlock; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Cloudflare",
+  "verified": false
+}

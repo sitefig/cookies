@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "",
+  "id": "51d3c0f5bd68db0fcafcd1c7d94bdb1442cc768192d74e587336f409a9d3a040",
+  "name": "CookieConsent",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the visitor's consent choice."
+  },
+  "source": {
+    "origin": "CookieBlock ext_data/known_cookies.json name_match (MIT, ETH Zurich), found in sitefig/wasp/CookieBlock; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Cookiebot",
+  "verified": false
+}

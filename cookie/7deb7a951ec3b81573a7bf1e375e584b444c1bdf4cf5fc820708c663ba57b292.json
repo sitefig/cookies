@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "",
+  "id": "7deb7a951ec3b81573a7bf1e375e584b444c1bdf4cf5fc820708c663ba57b292",
+  "name": "IDE",
+  "party": "third",
+  "purpose": {
+    "en": "DoubleClick advertising cookie."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

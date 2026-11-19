@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "69ea9afb866688ab39378833315faf04e7c797e893e4673c4a12bdebf44a9fea",
+  "name": "_fbp",
+  "party": "first",
+  "purpose": {
+    "en": "Identifies browsers to deliver and measure advertising."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/meta.yaml id meta.pixel.fbp, written 2026-11-17, unverified",
+    "url": "https://www.facebook.com/privacy/policies/cookies/"
+  },
+  "stored_in": "cookie",
+  "vendor": "Meta",
+  "verified": false
+}

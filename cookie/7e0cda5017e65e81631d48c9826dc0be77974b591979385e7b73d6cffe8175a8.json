@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "",
+  "id": "7e0cda5017e65e81631d48c9826dc0be77974b591979385e7b73d6cffe8175a8",
+  "name": "OptanonConsent",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the visitor's consent choice."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "OneTrust",
+  "verified": false
+}

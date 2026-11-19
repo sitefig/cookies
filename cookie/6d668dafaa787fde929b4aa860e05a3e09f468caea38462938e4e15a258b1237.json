@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "",
+  "id": "6d668dafaa787fde929b4aa860e05a3e09f468caea38462938e4e15a258b1237",
+  "name": "_ttp",
+  "party": "first",
+  "purpose": {
+    "en": "TikTok pixel identifier."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "TikTok",
+  "verified": false
+}

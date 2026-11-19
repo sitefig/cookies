@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "",
+  "id": "58aeb85441d1e3ee345ad5146f9a6d0450da31e21e30ca2d22e354c834b75c99",
+  "name": "AWSALBCORS",
+  "party": "first",
+  "purpose": {
+    "en": "Load balancer cookie for cross-origin requests that keeps a visitor on the same server."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Amazon Web Services",
+  "verified": false
+}

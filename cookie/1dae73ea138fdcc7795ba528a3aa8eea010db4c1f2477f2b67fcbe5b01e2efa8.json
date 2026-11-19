@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "1dae73ea138fdcc7795ba528a3aa8eea010db4c1f2477f2b67fcbe5b01e2efa8",
+  "name": "aspsessionid*",
+  "party": "first",
+  "purpose": {
+    "en": "the session cookie of classic ASP on IIS."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/frameworks.yaml id framework.classicasp.session, written 2026-11-17, unverified",
+    "url": "https://learn.microsoft.com/en-us/previous-versions/iis/"
+  },
+  "stored_in": "cookie",
+  "vendor": "classic ASP",
+  "verified": false
+}

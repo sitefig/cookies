@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "",
+  "id": "deda4910a76e6562f343bee184db911db2ef33804aac17a6b02a22802501e93f",
+  "name": "_clck",
+  "party": "first",
+  "purpose": {
+    "en": "Persists the Clarity user id and preferences."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/microsoft.yaml id microsoft.clarity.clck, written 2026-11-17, unverified",
+    "url": "https://learn.microsoft.com/en-us/clarity/setup-and-installation/cookie-list"
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

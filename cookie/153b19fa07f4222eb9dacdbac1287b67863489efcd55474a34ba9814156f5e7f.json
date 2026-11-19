@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "",
+  "id": "153b19fa07f4222eb9dacdbac1287b67863489efcd55474a34ba9814156f5e7f",
+  "name": "_hjid",
+  "party": "first",
+  "purpose": {
+    "en": "Hotjar visitor identifier."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

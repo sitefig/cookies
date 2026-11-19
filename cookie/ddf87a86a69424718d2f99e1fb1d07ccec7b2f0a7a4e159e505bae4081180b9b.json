@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "",
+  "id": "ddf87a86a69424718d2f99e1fb1d07ccec7b2f0a7a4e159e505bae4081180b9b",
+  "name": "_pk_id*",
+  "party": "first",
+  "purpose": {
+    "en": "Matomo visitor identifier."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Matomo",
+  "verified": false
+}

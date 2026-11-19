@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "",
+  "id": "cb357d3ef3cfecd22225be41d127ea0333c1a12770cf91deaa8d05aae5ad322c",
+  "name": "cf_ob_info",
+  "party": "first",
+  "purpose": {
+    "en": "Set when Cloudflare Always Online serves a page."
+  },
+  "source": {
+    "origin": "CookieBlock ext_data/known_cookies.json name_match (MIT, ETH Zurich), found in sitefig/wasp/CookieBlock; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Cloudflare",
+  "verified": false
+}

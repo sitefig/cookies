@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "",
+  "id": "86eb1fa10645f23f1422427a9d91ed9690d087ed62a27d3d2cd807b0988d3841",
+  "name": "_fbc",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the click identifier of a Meta ad that led to the site."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/meta.yaml id meta.pixel.fbc, written 2026-11-17, unverified",
+    "url": "https://www.facebook.com/privacy/policies/cookies/"
+  },
+  "stored_in": "cookie",
+  "vendor": "Meta",
+  "verified": false
+}

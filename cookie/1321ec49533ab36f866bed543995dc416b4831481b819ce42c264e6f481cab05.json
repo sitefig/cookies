@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "24 hours",
+  "id": "1321ec49533ab36f866bed543995dc416b4831481b819ce42c264e6f481cab05",
+  "name": "lidc",
+  "party": "third",
+  "purpose": {
+    "en": "Routes requests to a data centre."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/linkedin.yaml id linkedin.insight.lidc, written 2026-11-17, unverified",
+    "url": "https://www.linkedin.com/legal/l/cookie-table"
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

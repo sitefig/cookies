@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "6 months",
+  "id": "e88cd1455fb98f6340a39e6046153d5fe86c9f3f4fed981c9a71bf4e8a873480",
+  "name": "hubspotutk",
+  "party": "first",
+  "purpose": {
+    "en": "Keeps track of a visitor identity."
+  },
+  "source": {
+    "origin": "peerreview/standards/cookies/hubspot.yaml id hubspot.analytics.hubspotutk, written 2026-11-17, unverified",
+    "url": "https://knowledge.hubspot.com/privacy-and-consent/what-cookies-does-hubspot-set-in-a-visitor-s-browser"
+  },
+  "stored_in": "cookie",
+  "vendor": "HubSpot",
+  "verified": false
+}

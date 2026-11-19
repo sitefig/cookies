@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "",
+  "id": "9a029b0e68d71a989c02087792a6938af04d9e2cf556171baa2e777dea93c242",
+  "name": "VISITOR_INFO1_LIVE",
+  "party": "third",
+  "purpose": {
+    "en": "YouTube visitor cookie set by embedded videos."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

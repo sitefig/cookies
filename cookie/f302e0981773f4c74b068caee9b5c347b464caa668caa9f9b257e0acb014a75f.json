@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "",
+  "id": "f302e0981773f4c74b068caee9b5c347b464caa668caa9f9b257e0acb014a75f",
+  "name": "_uetsid",
+  "party": "first",
+  "purpose": {
+    "en": "Microsoft Advertising UET session identifier."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

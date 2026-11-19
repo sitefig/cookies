@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "",
+  "id": "8402d1206fc308df099d5d6f65f94a3f56c6a95a46c51736cf46aeecf274811f",
+  "name": "pll_language",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the language of the visitor."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Polylang",
+  "verified": false
+}

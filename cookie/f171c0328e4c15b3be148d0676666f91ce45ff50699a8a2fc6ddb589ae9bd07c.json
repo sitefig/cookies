@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "",
+  "id": "f171c0328e4c15b3be148d0676666f91ce45ff50699a8a2fc6ddb589ae9bd07c",
+  "name": "euconsent-v2",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the consent string of the Transparency and Consent Framework."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "IAB Europe TCF",
+  "verified": false
+}

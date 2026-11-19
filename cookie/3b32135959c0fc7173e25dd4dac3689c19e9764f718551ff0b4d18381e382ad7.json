@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "",
+  "id": "3b32135959c0fc7173e25dd4dac3689c19e9764f718551ff0b4d18381e382ad7",
+  "name": "__gads",
+  "party": "first",
+  "purpose": {
+    "en": "Google ad serving cookie."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

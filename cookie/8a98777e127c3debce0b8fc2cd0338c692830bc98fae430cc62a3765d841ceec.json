@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "",
+  "id": "8a98777e127c3debce0b8fc2cd0338c692830bc98fae430cc62a3765d841ceec",
+  "name": "AWSALB",
+  "party": "first",
+  "purpose": {
+    "en": "Load balancer cookie that keeps a visitor on the same server."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Amazon Web Services",
+  "verified": false
+}

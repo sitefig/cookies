@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "",
+  "id": "4b479639c25f2fd7a45eb1ae3d50de57568344c326890c7d010f28b6c1133227",
+  "name": "_pin_unauth",
+  "party": "first",
+  "purpose": {
+    "en": "Pinterest tag identifier for visitors who are not logged in."
+  },
+  "source": {
+    "origin": "collector category_of list 2026-11-17; text written 2026-11-19, no vendor page opened",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pinterest",
+  "verified": false
+}
