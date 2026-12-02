@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "615955abcd681de7b9c283c703c3d0298d86b66d7898af7b8b8478d9fc99f0a9",
+  "name": ".secureclient",
+  "party": "first",
+  "purpose": {
+    "en": "Pending"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "AFAS",
+  "verified": false
+}

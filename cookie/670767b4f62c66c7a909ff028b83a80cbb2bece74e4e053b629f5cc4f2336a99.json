@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 hour",
+  "id": "670767b4f62c66c7a909ff028b83a80cbb2bece74e4e053b629f5cc4f2336a99",
+  "name": "_gat_gtag_*",
+  "party": "first",
+  "purpose": {
+    "en": "Used to set and get tracking data"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

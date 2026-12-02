@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "c220b75f47c10a996db07eda34eacf7627e2006147eeac646c658059456ac820",
+  "name": "__cmpfcc",
+  "party": "first",
+  "purpose": {
+    "en": "Integer. Test if visitors browser supports cookies."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Consentmanager.net",
+  "verified": false
+}

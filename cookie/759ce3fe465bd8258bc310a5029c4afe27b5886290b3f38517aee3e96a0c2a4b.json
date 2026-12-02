@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 minutes",
+  "id": "759ce3fe465bd8258bc310a5029c4afe27b5886290b3f38517aee3e96a0c2a4b",
+  "name": "_ym_visorc_*",
+  "party": "third",
+  "purpose": {
+    "en": "Allows Session Replay to function correctly"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yandex",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 Year",
+  "id": "7c4833e6fdba0d4dc9d0e18549ba622442ea2b7521bb8a55b68c19e0850e48a7",
+  "name": "yashr",
+  "party": "third",
+  "purpose": {
+    "en": "Collects data on the user across websites - This data is used to make advertisement more relevant."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yandex",
+  "verified": false
+}

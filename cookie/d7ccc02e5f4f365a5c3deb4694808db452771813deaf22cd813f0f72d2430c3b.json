@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "d7ccc02e5f4f365a5c3deb4694808db452771813deaf22cd813f0f72d2430c3b",
+  "name": "_biz_ABTestA",
+  "party": "first",
+  "purpose": {
+    "en": "List of checksums from Optimizely and Visual Web Optimizer ABTests data that have already been reported, preventing bizible.js from resending collected data."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

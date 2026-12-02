@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 years",
+  "id": "4dbb54324277741f96514d76b6525e0f96f3a6f88b6527f238c3bebdefcda111",
+  "name": "koitk",
+  "party": "third",
+  "purpose": {
+    "en": "Collects data on visitors behavior and interaction - This is used to optimize the website and make advertisement on the website more relevant."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Constant Contact",
+  "verified": false
+}

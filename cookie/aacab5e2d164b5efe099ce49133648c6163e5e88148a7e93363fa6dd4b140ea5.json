@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "365 days",
+  "id": "aacab5e2d164b5efe099ce49133648c6163e5e88148a7e93363fa6dd4b140ea5",
+  "name": "OneTrustWPCCPAGoogleOptOut",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is set by OneTrust. It is used to honor IAB CCPA laws for consent."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "OneTrust",
+  "verified": false
+}

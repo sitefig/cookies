@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "32ded40dbffc655495005b6e2bca8b668e4ac0359e9da77f93684e0624cc963a",
+  "name": "rl_auth_token",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the authentication token passed by the user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Rudderstack",
+  "verified": false
+}

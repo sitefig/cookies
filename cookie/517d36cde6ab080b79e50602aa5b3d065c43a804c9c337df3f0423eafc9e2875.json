@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "29 days",
+  "id": "517d36cde6ab080b79e50602aa5b3d065c43a804c9c337df3f0423eafc9e2875",
+  "name": "__editor_layout",
+  "party": "third",
+  "purpose": {
+    "en": "Used for Codepen, which in turn is used for some blog articles and documentation"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Codepen",
+  "verified": false
+}

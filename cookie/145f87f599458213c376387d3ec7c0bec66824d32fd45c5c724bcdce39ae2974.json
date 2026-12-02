@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "145f87f599458213c376387d3ec7c0bec66824d32fd45c5c724bcdce39ae2974",
+  "name": "guest_id_ads",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is for advertising when logged out"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "X",
+  "verified": false
+}

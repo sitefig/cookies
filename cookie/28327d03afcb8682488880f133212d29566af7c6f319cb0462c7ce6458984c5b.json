@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "28327d03afcb8682488880f133212d29566af7c6f319cb0462c7ce6458984c5b",
+  "name": "stg_fired__*",
+  "party": "first",
+  "purpose": {
+    "en": "Indicates whether the tag and trigger combination was fired during the current visitor session. This cookie can be set multiple times with different condition IDs."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piwik",
+  "verified": false
+}

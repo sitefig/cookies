@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "649953d5263ba4fabeb194f65a9f1219d470846ca79cab430a667d339f6851be",
+  "name": "_KnowledgePageFilterArticlePublishStatus*",
+  "party": "first",
+  "purpose": {
+    "en": "In Salesforce Classic, used to remember the last user selection for the publish status filter for Articles view in Knowledge."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

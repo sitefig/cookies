@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 week",
+  "id": "80d851cb0baeeb36dd09c37189dd3a1dee008e98543bd6eafa29b65057840b84",
+  "name": "li_cc",
+  "party": "third",
+  "purpose": {
+    "en": "Used to ensure a user's phone number is inputted in China"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

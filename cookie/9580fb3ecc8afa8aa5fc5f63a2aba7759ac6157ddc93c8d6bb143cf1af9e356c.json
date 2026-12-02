@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "14 days",
+  "id": "9580fb3ecc8afa8aa5fc5f63a2aba7759ac6157ddc93c8d6bb143cf1af9e356c",
+  "name": "cart_currency",
+  "party": "third",
+  "purpose": {
+    "en": "Set after a checkout is completed to ensure that new carts are in the same currency as the last checkout."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Shopify.com",
+  "verified": false
+}

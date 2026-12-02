@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "4 months",
+  "id": "27108534e2761dfc934b2aa4a678e78ad39196dcf2fe20716a8083034dd6f928",
+  "name": "mdfrc",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set by Outbrain and it is used to analyse technical data about the website"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Outbrain",
+  "verified": false
+}

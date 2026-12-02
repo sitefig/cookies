@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "18970c59f6f2079101af8c3d361a9717ab30e326b87b841232e0c37dd042f87b",
+  "name": "x-ms-cpim-cache*",
+  "party": "first",
+  "purpose": {
+    "en": "Used for maintaining the request state."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

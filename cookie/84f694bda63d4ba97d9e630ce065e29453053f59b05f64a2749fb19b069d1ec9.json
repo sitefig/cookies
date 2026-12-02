@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "84f694bda63d4ba97d9e630ce065e29453053f59b05f64a2749fb19b069d1ec9",
+  "name": "saml_return_to",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set by the SAML auth path method to maintain state during the SAML authentication loop."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Github",
+  "verified": false
+}

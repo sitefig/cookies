@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "81b788b095857ce66785239741da2ca1cc41141a184d19b7e3c687f33c181fd8",
+  "name": "jasx_pool_id",
+  "party": "first",
+  "purpose": {
+    "en": "Contains information related to registering (counting) a job application via a job listing on indeed.com."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Indeed",
+  "verified": false
+}

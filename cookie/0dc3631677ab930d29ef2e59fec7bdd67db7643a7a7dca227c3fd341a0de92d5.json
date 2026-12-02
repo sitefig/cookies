@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "0dc3631677ab930d29ef2e59fec7bdd67db7643a7a7dca227c3fd341a0de92d5",
+  "name": "ASLBSA",
+  "party": "first",
+  "purpose": {
+    "en": "Microsoft App Service and Front Door Affinity Cookies. These cookies are used to direct your browser to use the appropriate backend server."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

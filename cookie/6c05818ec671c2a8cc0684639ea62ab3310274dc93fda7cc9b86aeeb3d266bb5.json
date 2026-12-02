@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "6c05818ec671c2a8cc0684639ea62ab3310274dc93fda7cc9b86aeeb3d266bb5",
+  "name": "everest_g_v2",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie stores the browser and surfer ID.Created after a user initially clicks a client's ad, and used to map the current and subsequent clicks with other events on the client's website"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

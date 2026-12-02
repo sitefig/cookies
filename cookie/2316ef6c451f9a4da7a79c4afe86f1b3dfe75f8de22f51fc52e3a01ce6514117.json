@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "2316ef6c451f9a4da7a79c4afe86f1b3dfe75f8de22f51fc52e3a01ce6514117",
+  "name": "ev_sync_fs",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie stores The date when synchronization is performed, in the format yyyymmdd. A third-party, ad exchange-specific cookie that syncs the Adobe Advertising surfer ID with the partner ad exchange. It's created for new surfers and sends a synchronization request when it's expired."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

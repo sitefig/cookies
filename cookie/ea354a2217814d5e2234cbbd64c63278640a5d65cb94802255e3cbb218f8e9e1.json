@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "ea354a2217814d5e2234cbbd64c63278640a5d65cb94802255e3cbb218f8e9e1",
+  "name": "dm_last_visit",
+  "party": "first",
+  "purpose": {
+    "en": "Cookie used by the hosting provider (duda.co), the cookie is set in order to enable and measure personalization rules and statistics."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Duda",
+  "verified": false
+}

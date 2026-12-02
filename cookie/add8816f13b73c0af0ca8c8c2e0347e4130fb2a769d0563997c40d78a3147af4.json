@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "add8816f13b73c0af0ca8c8c2e0347e4130fb2a769d0563997c40d78a3147af4",
+  "name": "opout",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie holds information about optout from Outbrain personalized advertising"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Outbrain",
+  "verified": false
+}

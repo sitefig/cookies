@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 day",
+  "id": "e44af99becd85e608b6d5fb8732a4d3f50cca62e66dbec41945a02227c9d4c22",
+  "name": "interstitial_page_reg_oauth_url",
+  "party": "third",
+  "purpose": {
+    "en": "Stores the referring page to ensure the Authentication screen displays correctly"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

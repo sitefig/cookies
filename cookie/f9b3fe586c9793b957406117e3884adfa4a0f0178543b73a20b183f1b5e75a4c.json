@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "5 days",
+  "id": "f9b3fe586c9793b957406117e3884adfa4a0f0178543b73a20b183f1b5e75a4c",
+  "name": "__adm_usyncc",
+  "party": "third",
+  "purpose": {
+    "en": "Used to identify the visitor across visits and devices. This allows the website to present the visitor with relevant advertisement - The service is provided by third party advertisement hubs, which facilitate real-time bidding for advertisers."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Admatic",
+  "verified": false
+}

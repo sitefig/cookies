@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 Year",
+  "id": "2ba98e784cca85ac35d442dea06f9b1789b3e52d60e80e8b08c130dc50ce29e7",
+  "name": "_CT_RS_",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to capture analytics on the web page"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ContentSquare",
+  "verified": false
+}

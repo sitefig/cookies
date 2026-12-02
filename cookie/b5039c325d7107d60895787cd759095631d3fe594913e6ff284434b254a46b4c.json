@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "b5039c325d7107d60895787cd759095631d3fe594913e6ff284434b254a46b4c",
+  "name": "CM",
+  "party": "third",
+  "purpose": {
+    "en": "Checks if a new partner cookie synchronization is required (cookie set by ad server)"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adform",
+  "verified": false
+}

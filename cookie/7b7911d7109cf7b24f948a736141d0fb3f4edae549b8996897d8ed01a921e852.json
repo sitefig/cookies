@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 minute",
+  "id": "7b7911d7109cf7b24f948a736141d0fb3f4edae549b8996897d8ed01a921e852",
+  "name": "ref-",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores the referring document information to identify the source of traffic to improve contextual recommendations"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Outbrain",
+  "verified": false
+}

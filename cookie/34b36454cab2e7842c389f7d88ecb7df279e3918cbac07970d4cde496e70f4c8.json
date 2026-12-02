@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "34b36454cab2e7842c389f7d88ecb7df279e3918cbac07970d4cde496e70f4c8",
+  "name": "SID",
+  "party": "third",
+  "purpose": {
+    "en": "Download certain Google Tools and save certain preferences, for example the number of search results per page or activation of the SafeSearch Filter. Adjusts the ads that appear in Google Search."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

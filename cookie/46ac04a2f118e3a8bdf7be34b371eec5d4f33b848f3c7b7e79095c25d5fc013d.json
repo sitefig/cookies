@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "10 years",
+  "id": "46ac04a2f118e3a8bdf7be34b371eec5d4f33b848f3c7b7e79095c25d5fc013d",
+  "name": "optimizelyOptOut",
+  "party": "first",
+  "purpose": {
+    "en": "Stores a boolean indicating whether the visitor has opted out of participating in Optimizely-powered experimentation."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Optimizely",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "07f0f1ef42a1da55ece3759c2d3dadef1de1f8df8c7f8c999dcc3f26e862b7c7",
+  "name": "componentType",
+  "party": "first",
+  "purpose": {
+    "en": "componentType is a session cookie, used for correct recording the type of the page (frontpage, single page, blog etc)"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Joomla!",
+  "verified": false
+}

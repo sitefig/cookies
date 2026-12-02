@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "180 days",
+  "id": "bac071aecbfe91918008bcbf3f7e57d6f4a3b60aa8cafe5a8c6ae2c14905332b",
+  "name": "receive-cookie-deprecation",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie ensures browers in an experiment group of the Chrome-facilitated testing period include the Sec-Cookie-Deprecation request header as soon as it becomes available."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

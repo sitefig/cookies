@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "15 days",
+  "id": "8d1a978e876ce55710d5c4bc7b8f41232d200ede5bbb29d7370c3bc55d48a519",
+  "name": "pd",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie stores information about which other third parties the user cookie (‘i’ cookie) has been synced with to reduce the amount of user matching done on your device."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "OpenX",
+  "verified": false
+}

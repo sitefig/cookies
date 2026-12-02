@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "7 days",
+  "id": "34389cedfdd5a51b26a4751d0fa2f7ec1b511f5800355193e0f1882eb642900f",
+  "name": "fl_inst",
+  "party": "third",
+  "purpose": {
+    "en": "Used to check if Flash plugin is enabled in browser of user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Platform161",
+  "verified": false
+}

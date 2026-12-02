@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "8e472171d8fe4b54664af8c626a58c461108c296a7a87f9756ace3e55a5120bf",
+  "name": "vst",
+  "party": "third",
+  "purpose": {
+    "en": "Used to store the user user intereset"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "GumGum",
+  "verified": false
+}

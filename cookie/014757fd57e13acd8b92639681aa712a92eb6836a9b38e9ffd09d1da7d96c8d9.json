@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 month",
+  "id": "014757fd57e13acd8b92639681aa712a92eb6836a9b38e9ffd09d1da7d96c8d9",
+  "name": "MRM_UID",
+  "party": "third",
+  "purpose": {
+    "en": "Used to track the visitor across multiple devices including TV"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "FreeWheel",
+  "verified": false
+}

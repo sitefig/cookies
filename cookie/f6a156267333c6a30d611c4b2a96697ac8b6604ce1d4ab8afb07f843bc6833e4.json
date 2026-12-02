@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "24 hours",
+  "id": "f6a156267333c6a30d611c4b2a96697ac8b6604ce1d4ab8afb07f843bc6833e4",
+  "name": "ce_successful_csp_check",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to determine if the page has a Content Security Policy rule that would prevent tracking."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Crazy Egg",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "c9cbe26c51c8789944806d172bcd96162caf97f5def8688d2447e80198aca685",
+  "name": "xf_from_search",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to track when a user has arrived on the site from a search engine."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Xenforo",
+  "verified": false
+}

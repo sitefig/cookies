@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 days",
+  "id": "f1eaad86b68d1a4d08d174628ffd69c7ad68a4e990b08dd4003d610bf174e66e",
+  "name": "adformfrpid",
+  "party": "first",
+  "purpose": {
+    "en": "Collects data on the user across websites - This data is used to make advertisement more relevant."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adform",
+  "verified": false
+}

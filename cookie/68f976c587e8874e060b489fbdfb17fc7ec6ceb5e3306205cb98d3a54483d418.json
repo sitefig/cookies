@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "68f976c587e8874e060b489fbdfb17fc7ec6ceb5e3306205cb98d3a54483d418",
+  "name": "sites-active-list-state-collapsed",
+  "party": "first",
+  "purpose": {
+    "en": "Save the state of UI elements in Plesk"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Plesk",
+  "verified": false
+}

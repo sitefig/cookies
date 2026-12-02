@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "10 years",
+  "id": "8f11221310ebce98d55424e769c823a68b011b7c41e8e226e61de37872b23cec",
+  "name": "zc",
+  "party": "third",
+  "purpose": {
+    "en": "Registers data on visitors from multiple visits and on multiple websites. This information is used to measure the efficiency of advertisement on websites."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zeotap",
+  "verified": false
+}

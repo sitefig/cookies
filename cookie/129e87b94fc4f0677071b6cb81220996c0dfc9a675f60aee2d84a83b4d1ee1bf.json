@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "10 years",
+  "id": "129e87b94fc4f0677071b6cb81220996c0dfc9a675f60aee2d84a83b4d1ee1bf",
+  "name": "sidebarPinned",
+  "party": "first",
+  "purpose": {
+    "en": "Controls the state of the Salesforce Classic sidebar."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

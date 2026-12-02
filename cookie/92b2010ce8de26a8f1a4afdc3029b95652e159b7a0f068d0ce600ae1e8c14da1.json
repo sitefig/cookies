@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "92b2010ce8de26a8f1a4afdc3029b95652e159b7a0f068d0ce600ae1e8c14da1",
+  "name": "QSI_ReplaySession_Info_*",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for identifying the session that is being recorded. This is necessary for recording page changes and reloads to be recorded on the same session. It contains information like sessionId, creationDataCenter, and sessionStartTime in a JSON format."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Qualtrics",
+  "verified": false
+}

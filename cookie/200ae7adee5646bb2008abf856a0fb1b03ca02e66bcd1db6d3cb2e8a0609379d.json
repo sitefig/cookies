@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "200ae7adee5646bb2008abf856a0fb1b03ca02e66bcd1db6d3cb2e8a0609379d",
+  "name": "bito",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is generally provided by bidr.io and is used for advertising purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Beeswax",
+  "verified": false
+}

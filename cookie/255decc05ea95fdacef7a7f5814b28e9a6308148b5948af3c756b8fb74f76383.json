@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "255decc05ea95fdacef7a7f5814b28e9a6308148b5948af3c756b8fb74f76383",
+  "name": "BlurTime",
+  "party": "first",
+  "purpose": {
+    "en": "These are used for supporting certain targeting conditions, such as which website originally referred the site visitor. They are typically set in session storage, but in the event they are unavailable, cookies will be used as a fallback."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Qualtrics",
+  "verified": false
+}

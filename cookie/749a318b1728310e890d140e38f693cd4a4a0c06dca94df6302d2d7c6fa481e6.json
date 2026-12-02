@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "6 months",
+  "id": "749a318b1728310e890d140e38f693cd4a4a0c06dca94df6302d2d7c6fa481e6",
+  "name": "li_theme_set",
+  "party": "third",
+  "purpose": {
+    "en": "Remembers which users have updated their display / theme preferences"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

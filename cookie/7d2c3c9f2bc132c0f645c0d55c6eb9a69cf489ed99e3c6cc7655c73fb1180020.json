@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "forever",
+  "id": "7d2c3c9f2bc132c0f645c0d55c6eb9a69cf489ed99e3c6cc7655c73fb1180020",
+  "name": "ZD-buid",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to create a deviceId and track analytics events for pages that load a Web Widget on them."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zendesk",
+  "verified": false
+}

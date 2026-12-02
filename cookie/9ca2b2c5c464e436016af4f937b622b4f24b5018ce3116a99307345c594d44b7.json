@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "24 hours",
+  "id": "9ca2b2c5c464e436016af4f937b622b4f24b5018ce3116a99307345c594d44b7",
+  "name": "_wepublishGa_gid",
+  "party": "first",
+  "purpose": {
+    "en": "ID used to identify users for 24 hours after last activity 24 hours"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WePublish",
+  "verified": false
+}

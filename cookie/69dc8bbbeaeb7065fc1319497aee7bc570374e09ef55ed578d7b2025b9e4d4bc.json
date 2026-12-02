@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "69dc8bbbeaeb7065fc1319497aee7bc570374e09ef55ed578d7b2025b9e4d4bc",
+  "name": "browserupdateorg",
+  "party": "first",
+  "purpose": {
+    "en": "Stores information if user dismissed notification about outdated browser"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Browser-Update.org",
+  "verified": false
+}

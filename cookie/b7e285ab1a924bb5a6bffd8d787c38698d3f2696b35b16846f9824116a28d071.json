@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "b7e285ab1a924bb5a6bffd8d787c38698d3f2696b35b16846f9824116a28d071",
+  "name": "rl_trait",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the user traits object set via the identify API. All the subsequent event payloads will contain this data unless cleared from the storage."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Rudderstack",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "180 days",
+  "id": "b99390a3cf5afa58898eaf5814c776c4504e89f13c28220cdc2234f5b18e2308",
+  "name": "ac_L",
+  "party": "third",
+  "purpose": {
+    "en": "Counts the number of times the account center banner, which is displayed to inform users with an incomplete profile how to complete their profile, was closed by a user to determine display logic"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "6de011ffc8dbd5be8bebb7881f62e03f47435a57b339d5e180a93744d3d6280c",
+  "name": "aws_lang",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the language used with AWS."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Amazon Web Services",
+  "verified": false
+}

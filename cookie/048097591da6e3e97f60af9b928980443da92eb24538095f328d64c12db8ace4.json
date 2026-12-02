@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "048097591da6e3e97f60af9b928980443da92eb24538095f328d64c12db8ace4",
+  "name": "stsservicecookie",
+  "party": "third",
+  "purpose": {
+    "en": "Cookie for Azure Active Directory B2C-verification"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

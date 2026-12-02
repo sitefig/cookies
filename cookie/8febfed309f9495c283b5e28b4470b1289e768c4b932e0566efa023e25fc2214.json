@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "8febfed309f9495c283b5e28b4470b1289e768c4b932e0566efa023e25fc2214",
+  "name": "pi_opt_in",
+  "party": "first",
+  "purpose": {
+    "en": "If tracking opt-in preferences is enabled, the cookie is set with a true or false value when the visitor opts in or out of tracking"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

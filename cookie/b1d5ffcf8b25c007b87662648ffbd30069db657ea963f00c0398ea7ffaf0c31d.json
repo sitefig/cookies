@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "b1d5ffcf8b25c007b87662648ffbd30069db657ea963f00c0398ea7ffaf0c31d",
+  "name": "oinfo",
+  "party": "third",
+  "purpose": {
+    "en": "Used to track the State, Edition and orgID of a customer's org."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

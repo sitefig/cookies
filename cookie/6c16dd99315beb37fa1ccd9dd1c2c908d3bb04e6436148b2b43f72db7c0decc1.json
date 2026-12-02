@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "6c16dd99315beb37fa1ccd9dd1c2c908d3bb04e6436148b2b43f72db7c0decc1",
+  "name": "appLang",
+  "party": "third",
+  "purpose": {
+    "en": "Used to set the right language on the LinkedIn Lite app"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

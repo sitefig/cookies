@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "14 days",
+  "id": "9b44e0f47ae44f60d98664a52bd2a5d135b260da3a9b720bda6f67ff9db61d4a",
+  "name": "TAID",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to link your activity across devices if you've previously signed in to your Google Account on another device. We do this to coordinate that the ads you see across devices and measure conversion events."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

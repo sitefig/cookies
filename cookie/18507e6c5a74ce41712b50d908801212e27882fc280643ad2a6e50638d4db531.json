@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 minutes",
+  "id": "18507e6c5a74ce41712b50d908801212e27882fc280643ad2a6e50638d4db531",
+  "name": "_parsely_session",
+  "party": "first",
+  "purpose": {
+    "en": "JSON document storing information identifying a browsing session according to Parsely’s proprietary definition"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Parse.ly",
+  "verified": false
+}

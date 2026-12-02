@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "268b118ad9620994eba4392b4da3ccc4231cd15cfc570dd134be1906fa6bee73",
+  "name": "_sn_a",
+  "party": "first",
+  "purpose": {
+    "en": "This is the cookie used for visitor analytics tracking. It sets a visitor ID so that the visitor can be identified across sessions. This enables all visitor related analytics data to be shown on the analytics pages in your Dashboard. Note that if a visitor is opted out of this cookie, you will still be able to see how many views and conversions your campaigns had, just not any visitor-related data like referrer, location, and so on."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Sleeknote",
+  "verified": false
+}

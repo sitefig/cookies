@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "a89d7a24867a8441d2d8bade5dfcf6154e4eabbcda5779eaea26de524f26dd19",
+  "name": "cky-action",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is set by CookieYes and is used to remember the action taken by the user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CookieYes",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "forever",
+  "id": "3bea41b2b22ae92fa2c897bf911b8991cdb2dd5d154d53b2fdca74af76ce852a",
+  "name": "mtm_cookie_consent",
+  "party": "first",
+  "purpose": {
+    "en": "Cookie is used to store the user consent preference"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Matomo",
+  "verified": false
+}

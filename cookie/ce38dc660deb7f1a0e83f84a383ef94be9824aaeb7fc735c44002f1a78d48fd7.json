@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "ce38dc660deb7f1a0e83f84a383ef94be9824aaeb7fc735c44002f1a78d48fd7",
+  "name": "eu_cn",
+  "party": "third",
+  "purpose": {
+    "en": "These are third party X cookies. These cookies enable users, if they wish, to login to their X account share content from our websites with their friends. These cookies do not allow us access to your accounts or provide us with any confidential information relating to your accounts. These cookies also allow a news feed of tweets to appear on the website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "X",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "457cf42ecaa45baaf07e13481f3060cea2c7e9e3c8908689fee8aec9530d4f23",
+  "name": "auid",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to identify the visitor and cookie-tracking solutions and marketing and advertising services.."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Acuity",
+  "verified": false
+}

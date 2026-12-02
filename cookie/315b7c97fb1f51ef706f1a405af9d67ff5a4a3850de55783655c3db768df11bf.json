@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "315b7c97fb1f51ef706f1a405af9d67ff5a4a3850de55783655c3db768df11bf",
+  "name": "_spring_KmMlPublishedTranslationsList*",
+  "party": "first",
+  "purpose": {
+    "en": "In Salesforce Classic, used to configure layout properties for Published Translations in Article Management."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

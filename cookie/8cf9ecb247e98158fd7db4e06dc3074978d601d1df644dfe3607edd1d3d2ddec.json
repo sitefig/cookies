@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "8cf9ecb247e98158fd7db4e06dc3074978d601d1df644dfe3607edd1d3d2ddec",
+  "name": "SecureSessionID-*",
+  "party": "first",
+  "purpose": {
+    "en": "Reference to authenticated user"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Intershop",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "31 days",
+  "id": "918019ab7516af36760e9cf4afef4f4291919be11520a6f87bd869bad08379ad",
+  "name": "_cer.v",
+  "party": "first",
+  "purpose": {
+    "en": "(Old tracking script) Track whether a visitor has visited the site before"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Crazy Egg",
+  "verified": false
+}

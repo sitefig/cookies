@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "a19718898bd14dd1bd5c519e531acf56bed4de21e4693bf2267fbd50b07aaf7f",
+  "name": "ct_check_js",
+  "party": "first",
+  "purpose": {
+    "en": "Used in order to detect spam and improve the website's security."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CleanTalk",
+  "verified": false
+}

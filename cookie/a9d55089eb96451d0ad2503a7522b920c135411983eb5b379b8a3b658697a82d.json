@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "a9d55089eb96451d0ad2503a7522b920c135411983eb5b379b8a3b658697a82d",
+  "name": "DotomiUser",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set by the provider Dotomi. This cookie is used for sales/lead correlation and for targeting and marketing purposes. it is used to store unique surfer ID."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Epsilon",
+  "verified": false
+}

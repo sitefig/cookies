@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "session",
+  "id": "b10b7e124bf064577b50451e48c9e8c565c7cbef9e7b7fe5b4d1b7a08739549b",
+  "name": "s_tp",
+  "party": "first",
+  "purpose": {
+    "en": "This lets us know how much of the page you viewed."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

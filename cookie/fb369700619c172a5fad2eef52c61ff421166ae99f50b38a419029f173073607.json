@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "3 hours",
+  "id": "fb369700619c172a5fad2eef52c61ff421166ae99f50b38a419029f173073607",
+  "name": "abLdr",
+  "party": "third",
+  "purpose": {
+    "en": "Supports routine technical and performance improvements for Taboola’s browser-based Services."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "taboola.com",
+  "verified": false
+}

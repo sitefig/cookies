@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "1107c9cea88bef022620e2168a8473b444427cd25c656d1c10c691534ff2e8bf",
+  "name": "TCIPD",
+  "party": "first",
+  "purpose": {
+    "en": "Used to identify visitors exposed to the privacy banner. CMP Commanders Act uses this cookie to measure statistics for privacy banner usage until visitors provide consent for the TCID cookie. With this 2-cookie system, CMP Commanders Act is the only CMP that has been granted the right of exemption from consent for statistical measurement by the French CNIL"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

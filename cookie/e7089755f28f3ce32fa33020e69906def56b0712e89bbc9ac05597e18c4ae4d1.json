@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 month",
+  "id": "e7089755f28f3ce32fa33020e69906def56b0712e89bbc9ac05597e18c4ae4d1",
+  "name": "Pastease.passive.chance*",
+  "party": "first",
+  "purpose": {
+    "en": "This Mopinion cookie determines the chance that the visitor will see the form."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Mopinion.com",
+  "verified": false
+}

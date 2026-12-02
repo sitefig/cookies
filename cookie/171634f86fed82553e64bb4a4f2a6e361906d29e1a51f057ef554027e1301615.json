@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "171634f86fed82553e64bb4a4f2a6e361906d29e1a51f057ef554027e1301615",
+  "name": "DLBCTLYOXA",
+  "party": "first",
+  "purpose": {
+    "en": "Used for internal infrastructure dispatch."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

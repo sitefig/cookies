@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "f33b4496227ba7c9b44323a7b3c7d25da1fb288d94a2c9ed2fec1bad4182ab4d",
+  "name": "twid",
+  "party": "third",
+  "purpose": {
+    "en": "These cookies enable us to track visitor activity from our X ads on our website, and also to allow users to share content from our websites. They cookies do not provide us with any confidential information relating to your account."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "X",
+  "verified": false
+}

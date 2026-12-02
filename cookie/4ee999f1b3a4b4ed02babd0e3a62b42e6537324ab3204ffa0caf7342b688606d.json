@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "4ee999f1b3a4b4ed02babd0e3a62b42e6537324ab3204ffa0caf7342b688606d",
+  "name": "ideaToggle",
+  "party": "first",
+  "purpose": {
+    "en": "Show the Ideas list view or the Feed list view."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

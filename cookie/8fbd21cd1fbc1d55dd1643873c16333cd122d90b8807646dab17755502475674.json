@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "8fbd21cd1fbc1d55dd1643873c16333cd122d90b8807646dab17755502475674",
+  "name": "__eea",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to determine if the user token (stored in __utp) needs to be refreshed with the new expiration automatically every 24 hours."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piano",
+  "verified": false
+}

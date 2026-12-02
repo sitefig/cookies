@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "0f7a5c61cdc57c3fadfe5ca0317c4e14351b4a1b6cce4e55075d43cc1ca8e4dc",
+  "name": "csssid",
+  "party": "first",
+  "purpose": {
+    "en": "Used to establish a request context in the correct tenant org."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

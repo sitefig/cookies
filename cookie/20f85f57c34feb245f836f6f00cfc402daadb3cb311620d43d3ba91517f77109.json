@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "10 years",
+  "id": "20f85f57c34feb245f836f6f00cfc402daadb3cb311620d43d3ba91517f77109",
+  "name": "fastclick",
+  "party": "third",
+  "purpose": {
+    "en": "Tells the delivery system that the browser had opted out of the network"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Epsilon",
+  "verified": false
+}

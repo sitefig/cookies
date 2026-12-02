@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "426fe05fa19a9a141ac9e0b3666a569b107de83870e30919130555c5e2b5df3e",
+  "name": "visid_incap_*",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is from the incapsula CDN and helps us with reliability, security and the performance of our site."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Imperva",
+  "verified": false
+}

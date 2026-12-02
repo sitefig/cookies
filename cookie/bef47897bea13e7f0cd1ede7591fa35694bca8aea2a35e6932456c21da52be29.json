@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "bef47897bea13e7f0cd1ede7591fa35694bca8aea2a35e6932456c21da52be29",
+  "name": "ASP.NET_Sessio",
+  "party": "first",
+  "purpose": {
+    "en": "General purpose platform session cookie, used by sites written with Microsoft .NET based technologies. Usually used to maintain an anonymised user session by the server."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

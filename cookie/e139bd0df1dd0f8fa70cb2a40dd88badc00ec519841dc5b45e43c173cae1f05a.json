@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "e139bd0df1dd0f8fa70cb2a40dd88badc00ec519841dc5b45e43c173cae1f05a",
+  "name": "usst",
+  "party": "third",
+  "purpose": {
+    "en": "Stores auxiliary information for syncing site user IDs between different Yandex domains"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yandex",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 years",
+  "id": "11f995635483d63d73611c514dba734e51e45a04ab45b7f29cbb1ee03127748f",
+  "name": "xbc",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used by Multiple Composer features, used for, metering, A/B testing, adblocker conversion tracking, credits, affiliates, first-visit segmentation, and AMP reader ID linking."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piano",
+  "verified": false
+}

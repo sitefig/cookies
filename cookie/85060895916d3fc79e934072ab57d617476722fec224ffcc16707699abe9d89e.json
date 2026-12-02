@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "179 days",
+  "id": "85060895916d3fc79e934072ab57d617476722fec224ffcc16707699abe9d89e",
+  "name": "bkdc",
+  "party": "third",
+  "purpose": {
+    "en": "Registers anonymised user data, such as IP address, geographical location, visited websites, and what ads the user has clicked, with the purpose of optimising ad display based on the user's movement on websites that use the same ad network."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Oracle",
+  "verified": false
+}

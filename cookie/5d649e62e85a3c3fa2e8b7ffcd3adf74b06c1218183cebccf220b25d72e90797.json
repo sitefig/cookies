@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "5d649e62e85a3c3fa2e8b7ffcd3adf74b06c1218183cebccf220b25d72e90797",
+  "name": "lists-state",
+  "party": "first",
+  "purpose": {
+    "en": "Save the state of UI elements in Plesk"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Plesk",
+  "verified": false
+}

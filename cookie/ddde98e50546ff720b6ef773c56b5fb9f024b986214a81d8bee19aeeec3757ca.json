@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "6 hours",
+  "id": "ddde98e50546ff720b6ef773c56b5fb9f024b986214a81d8bee19aeeec3757ca",
+  "name": "__ss_referrer",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie contains information about where the visitor came from, called the source for the visit."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Constant Contact",
+  "verified": false
+}

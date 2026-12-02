@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "ecd793927f64acf146ed4ebba0332972990f06bc7e8bb2a0cf548ed5c36187da",
+  "name": "wistia-video-progress-*",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used by the Wistia video player to remember where you are in a video so that if playback is interrupted (for example, by losing your internet connection) then you can get right back to where you left off."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wistia",
+  "verified": false
+}

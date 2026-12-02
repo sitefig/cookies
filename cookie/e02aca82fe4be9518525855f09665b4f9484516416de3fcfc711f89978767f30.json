@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "e02aca82fe4be9518525855f09665b4f9484516416de3fcfc711f89978767f30",
+  "name": "ApplicationGatewayAffinityCORS",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used by Azure Apps to keep a user session on the same server."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

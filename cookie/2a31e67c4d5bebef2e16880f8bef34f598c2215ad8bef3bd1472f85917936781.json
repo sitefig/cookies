@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "session",
+  "id": "2a31e67c4d5bebef2e16880f8bef34f598c2215ad8bef3bd1472f85917936781",
+  "name": "FPLC",
+  "party": "first",
+  "purpose": {
+    "en": "This FPLC cookie is the cross-domain linker cookie hashed from the FPID cookie. It’s not HttpOnly, which means it can be read with JavaScript. It has a relatively short lifetime, just 20 hours."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

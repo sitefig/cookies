@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "4b6fee5114835f6fba81f2f2f26eb73ad75e999b2226b81a4817f4b69dd47a0d",
+  "name": "FDLBFIRSTCAMPAIGNEF",
+  "party": "first",
+  "purpose": {
+    "en": "Used for internal infrastructure dispatch."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

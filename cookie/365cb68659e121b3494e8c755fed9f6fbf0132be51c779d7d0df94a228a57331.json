@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 minutes",
+  "id": "365cb68659e121b3494e8c755fed9f6fbf0132be51c779d7d0df94a228a57331",
+  "name": "acalltrackernumber",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores the phone number for the session that is active."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adcalls",
+  "verified": false
+}

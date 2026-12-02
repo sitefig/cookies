@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "20 years",
+  "id": "b00d0d1dfd371353e79777a789ba7064e6bfb05d93982243a96ea0e0a2008a02",
+  "name": "BVBRANDID",
+  "party": "third",
+  "purpose": {
+    "en": "BVBRANDID is a persistent cookie that allows Bazaarvoice to track website analytics data such as how often you visit the site and allocate it to the same website visitor."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Bazaar Voice",
+  "verified": false
+}

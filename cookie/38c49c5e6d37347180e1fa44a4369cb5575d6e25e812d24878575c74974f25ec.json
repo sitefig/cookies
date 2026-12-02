@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "38c49c5e6d37347180e1fa44a4369cb5575d6e25e812d24878575c74974f25ec",
+  "name": "liap",
+  "party": "third",
+  "purpose": {
+    "en": "Cookie used for Sign-in with Linkedin and/or to allow for the Linkedin follow feature."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

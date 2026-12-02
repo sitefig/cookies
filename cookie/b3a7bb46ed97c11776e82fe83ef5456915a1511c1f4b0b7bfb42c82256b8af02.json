@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "b3a7bb46ed97c11776e82fe83ef5456915a1511c1f4b0b7bfb42c82256b8af02",
+  "name": "cqcid",
+  "party": "first",
+  "purpose": {
+    "en": "Used to track a guest shopper’s browsing activity."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

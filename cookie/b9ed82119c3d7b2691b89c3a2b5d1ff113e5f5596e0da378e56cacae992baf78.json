@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "b9ed82119c3d7b2691b89c3a2b5d1ff113e5f5596e0da378e56cacae992baf78",
+  "name": "chp_token",
+  "party": "third",
+  "purpose": {
+    "en": "Used to denote whether the user has gone through two factor authentication or solved a Captcha."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

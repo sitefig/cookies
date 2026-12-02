@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "session",
+  "id": "51fd71e72591b3c71e92e78a94369f646d84e592854963885a1d08de681ecdca",
+  "name": "yabs-sid",
+  "party": "third",
+  "purpose": {
+    "en": "Session ID"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yandex",
+  "verified": false
+}

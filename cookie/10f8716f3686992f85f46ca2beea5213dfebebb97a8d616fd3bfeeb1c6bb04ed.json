@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "10f8716f3686992f85f46ca2beea5213dfebebb97a8d616fd3bfeeb1c6bb04ed",
+  "name": "lcsrd",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to present the visitor with relevant content and advertisements"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Equativ.com",
+  "verified": false
+}

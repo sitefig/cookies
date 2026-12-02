@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "9c7991260d50a1bda874b32c0ba4e4193aeb4e4f8d50f682dc282eccb1ffbe60",
+  "name": "osano_consentmanager",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the user's current consent status."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Osano",
+  "verified": false
+}

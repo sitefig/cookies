@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "365 days",
+  "id": "930fbcd27dbac849980db2174837fff15d32bc171bc002b9aa5db158ca5445fa",
+  "name": "_hjShownFeedbackMessage",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is set when a visitor minimizes or completes Incoming Feedback. This is done so that the Incoming Feedback will load as minimized immediately if they navigate to another page where it is set to show."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

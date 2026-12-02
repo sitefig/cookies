@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "10 seconds",
+  "id": "0c4ac0c7357054704601c757a8837ae5144f70f85e448c64a3b3375de3d58346",
+  "name": "_opt_expid",
+  "party": "first",
+  "purpose": {
+    "en": "Cookies used for analytics help collect data that allows services to understand how users interact with a particular service. These insights allow services both to improve content and to build better features that improve the user's experience."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

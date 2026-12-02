@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 Hour",
+  "id": "a0201f20b83476f35e0dde883a24bdb14474d5e6beba99a4ad137e5eca75a863",
+  "name": "marketplace_suggested_target_id",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for the marketplace installation flow."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "GitHub",
+  "verified": false
+}

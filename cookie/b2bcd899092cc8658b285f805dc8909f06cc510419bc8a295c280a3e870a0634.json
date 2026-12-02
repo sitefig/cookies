@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 days",
+  "id": "b2bcd899092cc8658b285f805dc8909f06cc510419bc8a295c280a3e870a0634",
+  "name": "QSI_SI_*",
+  "party": "first",
+  "purpose": {
+    "en": "Used to determine whether or not we should display a survey on repeated user visits within a period"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Qualtrics",
+  "verified": false
+}

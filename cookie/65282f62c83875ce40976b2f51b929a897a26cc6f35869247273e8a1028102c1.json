@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "239 days",
+  "id": "65282f62c83875ce40976b2f51b929a897a26cc6f35869247273e8a1028102c1",
+  "name": "ahoy_visit",
+  "party": "first",
+  "purpose": {
+    "en": "Registers statistical data on visitors behaviour on the website. Used for internal analytics by the website operator."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Ahoy",
+  "verified": false
+}

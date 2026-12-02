@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Session",
+  "id": "7476ea411bde5e0fa954200627e57ebc16b969b5fbdf6955a086d09b5fad4a5e",
+  "name": "TCSESSION",
+  "party": "third",
+  "purpose": {
+    "en": "Used to calculate CAMPAIGN metrics based on the session."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

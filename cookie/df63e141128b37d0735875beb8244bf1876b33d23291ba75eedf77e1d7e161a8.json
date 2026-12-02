@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Session",
+  "id": "df63e141128b37d0735875beb8244bf1876b33d23291ba75eedf77e1d7e161a8",
+  "name": "mnet_session_depth",
+  "party": "first",
+  "purpose": {
+    "en": "Contains the scroll-depth across the website's sub-pages."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Media.net",
+  "verified": false
+}

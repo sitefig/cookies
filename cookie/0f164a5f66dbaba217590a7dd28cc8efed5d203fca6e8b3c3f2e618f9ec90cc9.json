@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "0f164a5f66dbaba217590a7dd28cc8efed5d203fca6e8b3c3f2e618f9ec90cc9",
+  "name": "obuid",
+  "party": "third",
+  "purpose": {
+    "en": "Holds the anonymous user's ID. Used for tracking user actions, such as clicks on the recommendations"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Outbrain",
+  "verified": false
+}

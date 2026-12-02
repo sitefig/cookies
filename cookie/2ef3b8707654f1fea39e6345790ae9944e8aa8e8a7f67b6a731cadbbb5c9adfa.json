@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "2ef3b8707654f1fea39e6345790ae9944e8aa8e8a7f67b6a731cadbbb5c9adfa",
+  "name": "VfRefresh",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to refresh identifier for authentication"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Viafoura",
+  "verified": false
+}

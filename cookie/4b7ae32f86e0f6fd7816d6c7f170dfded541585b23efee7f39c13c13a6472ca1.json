@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "4b7ae32f86e0f6fd7816d6c7f170dfded541585b23efee7f39c13c13a6472ca1",
+  "name": "GSLM_*",
+  "party": "first",
+  "purpose": {
+    "en": "Session magic cookie."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

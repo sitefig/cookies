@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "0a152d456eb6a13c6caf924199f9a08016178491b6c8e15118190039ce7f3c49",
+  "name": "AA003",
+  "party": "third",
+  "purpose": {
+    "en": "Collects information on visitor behaviour on multiple websites. This information is used on the website, in order to optimize the relevance of advertisement."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Atlas",
+  "verified": false
+}

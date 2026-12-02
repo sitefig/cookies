@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "5 years",
+  "id": "f5dd018ff5a903ad2752d506adc3388be80cc28224330b2d66fc8621e6ac1850",
+  "name": "pcfm",
+  "party": "third",
+  "purpose": {
+    "en": "Contains information that Microsoft account uses within its pages in relation to child accounts."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

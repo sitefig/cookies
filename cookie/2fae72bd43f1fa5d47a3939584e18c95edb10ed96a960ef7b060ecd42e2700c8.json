@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "2fae72bd43f1fa5d47a3939584e18c95edb10ed96a960ef7b060ecd42e2700c8",
+  "name": "apex__EmailAddress",
+  "party": "first",
+  "purpose": {
+    "en": "Caches contact IDs associated with email addresses."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

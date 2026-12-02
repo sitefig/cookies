@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "365 days",
+  "id": "3438aa44af264adba118e8155af2492f209beb7ad18c8132e428bf0c1c774789",
+  "name": "otsid",
+  "party": "third",
+  "purpose": {
+    "en": "Opt out cookie for specific advertiser"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adform",
+  "verified": false
+}

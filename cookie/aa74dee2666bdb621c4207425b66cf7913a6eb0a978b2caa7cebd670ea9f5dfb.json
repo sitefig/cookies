@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 Year",
+  "id": "aa74dee2666bdb621c4207425b66cf7913a6eb0a978b2caa7cebd670ea9f5dfb",
+  "name": "DYID",
+  "party": "third",
+  "purpose": {
+    "en": "A Dynamic Yield unique identifier that operates as a key for personalization."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynamic Yield",
+  "verified": false
+}

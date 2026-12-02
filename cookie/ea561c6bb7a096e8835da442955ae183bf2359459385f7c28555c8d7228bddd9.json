@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "session",
+  "id": "ea561c6bb7a096e8835da442955ae183bf2359459385f7c28555c8d7228bddd9",
+  "name": "centralnotice_bucket",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie helps us understand the effectiveness of notices provided to users through the CentralNotice extension.."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wikipedia",
+  "verified": false
+}

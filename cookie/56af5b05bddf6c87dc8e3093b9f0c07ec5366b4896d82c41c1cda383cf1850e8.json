@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "56af5b05bddf6c87dc8e3093b9f0c07ec5366b4896d82c41c1cda383cf1850e8",
+  "name": "cookieSettingVerified",
+  "party": "first",
+  "purpose": {
+    "en": "Used to create a popup message telling users that cookies are required."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

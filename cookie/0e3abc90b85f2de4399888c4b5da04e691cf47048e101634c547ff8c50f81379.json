@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "0e3abc90b85f2de4399888c4b5da04e691cf47048e101634c547ff8c50f81379",
+  "name": "CMPRO",
+  "party": "third",
+  "purpose": {
+    "en": "Collects data on visitor behaviour from multiple websites, in order to present more relevant advertisement - This also allows the website to limit the number of times that the visitor is shown the same advertisement."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Casale Media",
+  "verified": false
+}

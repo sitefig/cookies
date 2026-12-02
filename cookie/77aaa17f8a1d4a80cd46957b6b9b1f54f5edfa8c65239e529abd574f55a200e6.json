@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "77aaa17f8a1d4a80cd46957b6b9b1f54f5edfa8c65239e529abd574f55a200e6",
+  "name": "borlabs-cookie",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the user’s cookie consent state for embedded content on the current domain"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Borlabs",
+  "verified": false
+}

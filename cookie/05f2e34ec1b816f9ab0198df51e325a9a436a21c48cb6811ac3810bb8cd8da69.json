@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "3 hours",
+  "id": "05f2e34ec1b816f9ab0198df51e325a9a436a21c48cb6811ac3810bb8cd8da69",
+  "name": "abMbl",
+  "party": "third",
+  "purpose": {
+    "en": "Supports routine technical and performance improvements for Taboola’s mobile SDK Services."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "taboola.com",
+  "verified": false
+}

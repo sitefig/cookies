@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "14 months",
+  "id": "389a09b97ffd46330d8b447aa83601e864356a3d2205cfc96f3fa2ce7f40a301",
+  "name": "_hp2_id",
+  "party": "first",
+  "purpose": {
+    "en": "Store a unique user ID, Store and track interaction."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Heap Analytics",
+  "verified": false
+}

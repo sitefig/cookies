@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 seconds till 1 year",
+  "id": "6500522ff6947e8e5ec1977cc2cfbdc185b0812dc2d152af4f849067ad61d011",
+  "name": "AMP_TOKEN",
+  "party": "first",
+  "purpose": {
+    "en": "Contains a token code that is used to read out a Client ID from the AMP Client ID Service. By matching this ID with that of Google Analytics, users can be matched when switching between AMP content and non-AMP content. Reference: https://support.google.com/analytics/answer/7486764?hl=en"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

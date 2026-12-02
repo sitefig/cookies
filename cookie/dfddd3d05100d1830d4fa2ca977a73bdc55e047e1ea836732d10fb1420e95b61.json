@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "dfddd3d05100d1830d4fa2ca977a73bdc55e047e1ea836732d10fb1420e95b61",
+  "name": "_KMPage*",
+  "party": "first",
+  "purpose": {
+    "en": "In Salesforce Classic, used to read the last user selection for Find in View, Article Language, {DataCategory}, and Validation Status in Article Management."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

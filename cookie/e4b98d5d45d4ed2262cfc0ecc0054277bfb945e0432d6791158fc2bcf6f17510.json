@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "12 months",
+  "id": "e4b98d5d45d4ed2262cfc0ecc0054277bfb945e0432d6791158fc2bcf6f17510",
+  "name": "gig_bootstrap_*",
+  "party": "third",
+  "purpose": {
+    "en": "If declined, user may be intermittently logged out."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

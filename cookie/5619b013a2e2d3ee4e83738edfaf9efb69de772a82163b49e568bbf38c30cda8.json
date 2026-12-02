@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "10 seconds",
+  "id": "5619b013a2e2d3ee4e83738edfaf9efb69de772a82163b49e568bbf38c30cda8",
+  "name": "barometric[idfa]",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to to collect visitor statistics. This data is used to categorize users and improve the effectiveness of website advertising."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Claritas",
+  "verified": false
+}

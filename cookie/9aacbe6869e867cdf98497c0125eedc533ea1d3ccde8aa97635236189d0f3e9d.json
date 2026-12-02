@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "20 minutes",
+  "id": "9aacbe6869e867cdf98497c0125eedc533ea1d3ccde8aa97635236189d0f3e9d",
+  "name": "CMSUserPage",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the IDs (DocumentID, NodeID) of the last visited page. Used for logging landing and exit page web analytics and activities."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Kentico",
+  "verified": false
+}

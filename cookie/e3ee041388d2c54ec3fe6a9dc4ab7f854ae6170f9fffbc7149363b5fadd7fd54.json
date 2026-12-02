@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "e3ee041388d2c54ec3fe6a9dc4ab7f854ae6170f9fffbc7149363b5fadd7fd54",
+  "name": "redirectionWarning",
+  "party": "first",
+  "purpose": {
+    "en": "Enables the customer to store URLs that are exempt from setting a redirect warning interstitial page on an allowlist."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

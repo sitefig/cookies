@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 month",
+  "id": "dc1e966f2031b909dc4a88740a8d2fa130f80bc343829eeb90b9e11c06a340e8",
+  "name": "trk",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for deliver ads"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Totvs",
+  "verified": false
+}

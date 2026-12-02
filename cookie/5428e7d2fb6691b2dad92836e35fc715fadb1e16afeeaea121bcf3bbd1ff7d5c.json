@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "45 days",
+  "id": "5428e7d2fb6691b2dad92836e35fc715fadb1e16afeeaea121bcf3bbd1ff7d5c",
+  "name": "NPA*",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to store the user's browsing history"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Groovinads",
+  "verified": false
+}

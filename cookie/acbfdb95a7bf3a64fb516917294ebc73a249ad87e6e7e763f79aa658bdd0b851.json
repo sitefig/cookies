@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "acbfdb95a7bf3a64fb516917294ebc73a249ad87e6e7e763f79aa658bdd0b851",
+  "name": "__Host-authjs.csrf-token",
+  "party": "first",
+  "purpose": {
+    "en": "Used to help with site security in preventing Cross-Site Request Forgery attacks (Auth.js v5, formerly NextAuth.js)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "NextAuth.js",
+  "verified": false
+}

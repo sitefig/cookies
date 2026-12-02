@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "b43ea624a1496677bf1dedc8b91c2bb4034982dafbfdc37825d4d2b425807ba6",
+  "name": "APIDTS",
+  "party": "third",
+  "purpose": {
+    "en": "This is a Yahoo! Cookie used in the targeting of relevant adverts and content on the Yahoo! platform."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yahoo",
+  "verified": false
+}

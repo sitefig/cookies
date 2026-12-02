@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "5 days",
+  "id": "6a497ac4672b53c5ac9dab41346a46948eba8b9e5655eac19d711d025f6fd0b6",
+  "name": "yabs-vdrf",
+  "party": "third",
+  "purpose": {
+    "en": "Registers data on visitors from multiple visits and on multiple websites. This information is used to measure the efficiency of advertisement on websites."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yandex",
+  "verified": false
+}

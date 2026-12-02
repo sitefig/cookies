@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 month",
+  "id": "0eafeb5aed05cccab5169e3d2ee479db496514f1c1212a018dea453b2ee5cfa6",
+  "name": "lss_bundle_viewer",
+  "party": "third",
+  "purpose": {
+    "en": "Stores consent when a user agrees to view a Smartlinks link"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

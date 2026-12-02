@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "43377ca28ec34f825e5caf8080331da13baa7ddbeb061748f0394895c34d8e44",
+  "name": "zc_consent",
+  "party": "first",
+  "purpose": {
+    "en": "Determines whether the user has accepted the cookie consent box."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ZOHO",
+  "verified": false
+}

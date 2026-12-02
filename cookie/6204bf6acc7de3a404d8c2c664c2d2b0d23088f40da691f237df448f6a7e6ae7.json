@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "6204bf6acc7de3a404d8c2c664c2d2b0d23088f40da691f237df448f6a7e6ae7",
+  "name": "esctx",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used by Microsoft to securely verify your login information"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Unlimited",
+  "id": "309bd26f9f515ab91c02e2f8ec6c971f34258d51fbd22b8d51f27eea294c350f",
+  "name": "picreel_new_price",
+  "party": "first",
+  "purpose": {
+    "en": "Pending"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Picreel",
+  "verified": false
+}

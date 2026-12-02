@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 day",
+  "id": "9dd2e5d749339da27f8a90048e1ff3fa6f16a880596d38bd01da6c42c4db0e19",
+  "name": "_vwo_sn",
+  "party": "first",
+  "purpose": {
+    "en": "Collects statistics on the visitor's visits to the website, such as the number of visits, average time spent on the website and what pages have been read."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Visual Website Optimizer",
+  "verified": false
+}

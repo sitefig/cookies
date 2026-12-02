@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 days",
+  "id": "b075b18d6e273c802744f832e3f4cb807b72922e92f203af671a45d3bbe3c658",
+  "name": "aks",
+  "party": "third",
+  "purpose": {
+    "en": "Determines the login state of a person visiting accountkit.com Contents: Account kit access token"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Facebook",
+  "verified": false
+}

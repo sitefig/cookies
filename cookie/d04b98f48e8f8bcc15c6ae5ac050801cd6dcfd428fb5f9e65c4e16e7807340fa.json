@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 Year",
+  "id": "d04b98f48e8f8bcc15c6ae5ac050801cd6dcfd428fb5f9e65c4e16e7807340fa",
+  "name": "hash",
+  "party": "third",
+  "purpose": {
+    "en": "‍Is a randomly generated identifier (ID) that ensures the impossibility of identifying a user, precisely to maintain their anonymity. The ID is generated from the ckid."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Blue",
+  "verified": false
+}

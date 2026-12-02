@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "081576e8410ccaa1c0e46918d449ba1be0289b78032ac91c42b5834a22b7c1c5",
+  "name": "xf_style_id",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to store a user's selected style."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Xenforo",
+  "verified": false
+}

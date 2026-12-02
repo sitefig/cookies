@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 Day",
+  "id": "effa2bde29f42397b1469573e639a1dbb4d8dc8a40baee76e610aaf61a30a91f",
+  "name": "_ce.clock_data",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores the difference in time from the server's time and the current browser."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Crazy Egg",
+  "verified": false
+}

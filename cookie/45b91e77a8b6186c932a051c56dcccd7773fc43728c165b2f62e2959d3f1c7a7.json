@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "no expiration",
+  "id": "45b91e77a8b6186c932a051c56dcccd7773fc43728c165b2f62e2959d3f1c7a7",
+  "name": "_hjUserAttributes",
+  "party": "first",
+  "purpose": {
+    "en": "Stores user attributes sent through the Identify API."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ContentSquare",
+  "verified": false
+}

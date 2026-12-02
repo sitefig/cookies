@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "13 months",
+  "id": "9ca28d5e0374097b74fb341d2e6199a0ebe3562e47a1a0012d30d39a294c86d6",
+  "name": "_pcid",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie contains the browserId (BID) that is used in Piano products for reporting and tracking purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piano",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "13b8551777dfbc2985090b7de11186cba96f08dd6359fe903de7ccb3afd6a77a",
+  "name": "_ym_hostIndex",
+  "party": "third",
+  "purpose": {
+    "en": "Limits the number of requests"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yandex",
+  "verified": false
+}

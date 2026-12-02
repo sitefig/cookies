@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "10 years",
+  "id": "c25cfce3e59857965a8f51cd524d00e668fba1868e8ad54f49fd2488d34b8c93",
+  "name": "BizographicsOptOut",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to determine opt-out status for non-members"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Session",
+  "id": "0fe82e295f49b5c51b588a2f6a9ac62b2d46b113ee2e7764f9fa4407d592a4cb",
+  "name": "TCLANDINGURL",
+  "party": "third",
+  "purpose": {
+    "en": "Used to store landing page URL for CAMPAIGN raw data."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

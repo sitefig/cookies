@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "94d11530c9d4d17bfd7fef14d1870e70bbfd0c31da10d357205599e5fc6825c5",
+  "name": "liveagent_sid",
+  "party": "first",
+  "purpose": {
+    "en": "Identifies a Live Agent session. Stores a unique pseudonymous ID for a specific browser session over chat service."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

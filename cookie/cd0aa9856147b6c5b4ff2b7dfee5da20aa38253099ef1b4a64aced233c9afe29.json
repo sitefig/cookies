@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "364 days",
+  "id": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+  "name": "g",
+  "party": "third",
+  "purpose": {
+    "en": "This domain is associated with the delivery of advertising material or scripts for advertising content. It is a service used by advertising agencies to optimize their online ad campaigns."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "RTB House",
+  "verified": false
+}

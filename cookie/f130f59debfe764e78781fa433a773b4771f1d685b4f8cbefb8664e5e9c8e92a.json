@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 day",
+  "id": "f130f59debfe764e78781fa433a773b4771f1d685b4f8cbefb8664e5e9c8e92a",
+  "name": "ln_or",
+  "party": "first",
+  "purpose": {
+    "en": "Used to determine if Oribi analytics can be carried out on a specific domain"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

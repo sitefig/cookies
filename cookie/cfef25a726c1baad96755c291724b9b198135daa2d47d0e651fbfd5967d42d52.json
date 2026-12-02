@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "cfef25a726c1baad96755c291724b9b198135daa2d47d0e651fbfd5967d42d52",
+  "name": "wires_challenge",
+  "party": "first",
+  "purpose": {
+    "en": "ProcessWire session cookie used to verify the validity of a session."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Processwire",
+  "verified": false
+}

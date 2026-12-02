@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "100 days",
+  "id": "c06d4d96347342935360a44487227108f6a7d8693d3efb81376c165645512695",
+  "name": "_vis_opt_test_cookie",
+  "party": "first",
+  "purpose": {
+    "en": "This is a temporary session cookie generated to detect if the cookies are enabled on the user browser or not."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Visual Website Optimizer",
+  "verified": false
+}

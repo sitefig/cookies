@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "729 days",
+  "id": "f40ecc869419121fe63f4b440dc2ec330cd42560b3d6113de284ea3dee53d97e",
+  "name": "_mkto_trk",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is associated with an email marketing service provided by Marketo. This tracking cookie allows a website to link visitor behaviour to the recipient of an email marketing campaign, to measure campaign effectiveness."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "OneTrust",
+  "verified": false
+}

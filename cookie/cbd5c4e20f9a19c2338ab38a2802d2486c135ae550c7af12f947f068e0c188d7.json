@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "cbd5c4e20f9a19c2338ab38a2802d2486c135ae550c7af12f947f068e0c188d7",
+  "name": "external_referer",
+  "party": "third",
+  "purpose": {
+    "en": "Our Website uses X buttons to allow our visitors to follow our promotional X feeds, and sometimes embed feeds on our Website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "X",
+  "verified": false
+}

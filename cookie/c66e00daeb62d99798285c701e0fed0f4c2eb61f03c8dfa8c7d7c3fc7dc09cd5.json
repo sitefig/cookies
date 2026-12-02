@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "c66e00daeb62d99798285c701e0fed0f4c2eb61f03c8dfa8c7d7c3fc7dc09cd5",
+  "name": "g_enabled_idps",
+  "party": "third",
+  "purpose": {
+    "en": "Used for Google Single Sign On"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

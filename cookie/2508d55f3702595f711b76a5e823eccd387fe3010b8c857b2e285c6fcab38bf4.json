@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "2508d55f3702595f711b76a5e823eccd387fe3010b8c857b2e285c6fcab38bf4",
+  "name": "ick",
+  "party": "third",
+  "purpose": {
+    "en": "Stores an encryption key used to encrypt cookies"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Facebook",
+  "verified": false
+}

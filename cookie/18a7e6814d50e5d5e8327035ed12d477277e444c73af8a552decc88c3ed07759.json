@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "18a7e6814d50e5d5e8327035ed12d477277e444c73af8a552decc88c3ed07759",
+  "name": "wistia",
+  "party": "first",
+  "purpose": {
+    "en": "This is a cookie required for the video player to work."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wistia",
+  "verified": false
+}

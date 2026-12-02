@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "17eabba489edc2f31689100d242ddfa45e5bdb376a417956e014269c72bac46d",
+  "name": "dtm_tcdata",
+  "party": "first",
+  "purpose": {
+    "en": "Stores consent for vendors that participate in the IAB Transparency and Consent Framework."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Epsilon",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "4 months",
+  "id": "7523e9b137e7fcc2c6434ed8794b25a6552390aa33021c8132a7388254719a70",
+  "name": "apnxs",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set by Outbrain and it is used to analyse technical data about the website"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Outbrain",
+  "verified": false
+}

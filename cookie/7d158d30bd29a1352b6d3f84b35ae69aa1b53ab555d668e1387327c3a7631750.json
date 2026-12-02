@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session",
+  "id": "7d158d30bd29a1352b6d3f84b35ae69aa1b53ab555d668e1387327c3a7631750",
+  "name": "_cc_domain",
+  "party": "first",
+  "purpose": {
+    "en": "Registers data on visitors from multiple visits and on multiple websites. This information is used to measure the efficiency of advertisement on websites."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Lotame",
+  "verified": false
+}

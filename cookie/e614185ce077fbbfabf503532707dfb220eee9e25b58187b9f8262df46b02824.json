@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "e614185ce077fbbfabf503532707dfb220eee9e25b58187b9f8262df46b02824",
+  "name": "be_typo_user",
+  "party": "first",
+  "purpose": {
+    "en": "Used to identify a backend session when a Backend User logged in to TYPO3 Backend or Frontend"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "TYPO3",
+  "verified": false
+}

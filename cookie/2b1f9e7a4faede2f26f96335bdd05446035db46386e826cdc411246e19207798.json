@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "10 years",
+  "id": "2b1f9e7a4faede2f26f96335bdd05446035db46386e826cdc411246e19207798",
+  "name": "__tawkuuid",
+  "party": "first",
+  "purpose": {
+    "en": "Tawk.to cookie used to distinguish users."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Tawk.to Chat",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "5 minutes",
+  "id": "cb0c99a0cc481cd4e8073680810a03487da246b0c84fc33c187fe5f734995422",
+  "name": "app_manifest_token",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used during the App Manifest flow to maintain the state of the flow during the redirect to fetch a user session."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "GitHub",
+  "verified": false
+}

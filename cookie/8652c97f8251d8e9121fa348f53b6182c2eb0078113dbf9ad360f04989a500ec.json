@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "8652c97f8251d8e9121fa348f53b6182c2eb0078113dbf9ad360f04989a500ec",
+  "name": "COOKIELAW_SOCIAL",
+  "party": "first",
+  "purpose": {
+    "en": "Keeps track of whether social cookies are allowed"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Lightspeed",
+  "verified": false
+}

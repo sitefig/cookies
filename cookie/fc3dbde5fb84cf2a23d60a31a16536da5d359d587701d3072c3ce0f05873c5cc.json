@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "fc3dbde5fb84cf2a23d60a31a16536da5d359d587701d3072c3ce0f05873c5cc",
+  "name": "n360-onetag",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on OneTag by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

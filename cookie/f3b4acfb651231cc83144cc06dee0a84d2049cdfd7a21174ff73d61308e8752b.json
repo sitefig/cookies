@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "f3b4acfb651231cc83144cc06dee0a84d2049cdfd7a21174ff73d61308e8752b",
+  "name": "aw_popup_viewed_page",
+  "party": "first",
+  "purpose": {
+    "en": "Used in context with the website’s pop-up questionnaires and messengering."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "AddWeb Solution",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "c86ec80ed148cb9cab5c5adb0d823547c504bceda542073eca51a98742fc922a",
+  "name": "_flowbox",
+  "party": "first",
+  "purpose": {
+    "en": "Used to differentiate between users and sessions and collecting statistics on the viewing behaviour for Instagram posts displayed on the website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Flowbox",
+  "verified": false
+}

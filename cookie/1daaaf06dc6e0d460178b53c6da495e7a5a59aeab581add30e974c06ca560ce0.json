@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "1daaaf06dc6e0d460178b53c6da495e7a5a59aeab581add30e974c06ca560ce0",
+  "name": "isFirstSession*",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used when user opts-in to saving information"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

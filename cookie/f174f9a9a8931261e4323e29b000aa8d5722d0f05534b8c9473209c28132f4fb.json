@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "f174f9a9a8931261e4323e29b000aa8d5722d0f05534b8c9473209c28132f4fb",
+  "name": "n360-adot",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on Adot by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

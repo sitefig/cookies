@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 days",
+  "id": "8aa90998066ff24ab132a56e29aee489fbd0e2848a2a31e4dd43b8ef15ccdace",
+  "name": "gig3pc",
+  "party": "first",
+  "purpose": {
+    "en": "Remembers if third-party cookies are blocked to avoid checking every time."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

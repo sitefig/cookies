@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "10 years",
+  "id": "c26f10ec5006a8e8756392ab2c5aab86eb0dc6ba6964a769ec9295a6680ed316",
+  "name": "__kmp_dnt",
+  "party": "first",
+  "purpose": {
+    "en": "Remembers that the user has opted out of Kompare tracking. Set as a first-party cookie on the visited website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Kompare ApS",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "2ba511d43cf72b65e804c6a562993e5d3376e84b9b6b4a84d6b3ba881b4d7127",
+  "name": "euconsent",
+  "party": "third",
+  "purpose": {
+    "en": "Cookie compliance check"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LiveRamp",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "47a1aac53ea8a5eed394ea8ea00fd82f0fcf20ea39e5247a2a857984b9bdf8bf",
+  "name": "ablyft_tracking_consent",
+  "party": "first",
+  "purpose": {
+    "en": "Is set when enableTrackingConsent or disableTrackingConsent is triggered via API."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ABlyft",
+  "verified": false
+}

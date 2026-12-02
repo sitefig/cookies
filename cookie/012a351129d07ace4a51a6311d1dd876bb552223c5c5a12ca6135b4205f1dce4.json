@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "300 days",
+  "id": "012a351129d07ace4a51a6311d1dd876bb552223c5c5a12ca6135b4205f1dce4",
+  "name": "_BEAMER_USER_ID_*",
+  "party": "third",
+  "purpose": {
+    "en": "Set by Beamer (hotjar.com) to store an internal ID for a user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

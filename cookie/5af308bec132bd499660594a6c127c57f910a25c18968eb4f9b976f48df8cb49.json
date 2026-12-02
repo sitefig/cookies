@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "session",
+  "id": "5af308bec132bd499660594a6c127c57f910a25c18968eb4f9b976f48df8cb49",
+  "name": "SM",
+  "party": "third",
+  "purpose": {
+    "en": "This is a Microsoft cookie which we use to measure the use of the website for internal analytics"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "c8feda05d73ea810f8bc4e052f533183a5a1b88afbcc19e604591f4fb29b6c78",
+  "name": "hj_visitor",
+  "party": "first",
+  "purpose": {
+    "en": "hotjar uses cookies to enhance the user’s experience on our website, for example to complete forms, navigating the site, and identify returning users and offer related content. Users can control the use of cookies at the individual browser level."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

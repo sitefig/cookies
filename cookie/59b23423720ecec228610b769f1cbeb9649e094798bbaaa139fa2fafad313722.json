@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "59b23423720ecec228610b769f1cbeb9649e094798bbaaa139fa2fafad313722",
+  "name": "__Secure-3PAPISID",
+  "party": "third",
+  "purpose": {
+    "en": "Profiles the interests of website visitors to serve relevant and personalised ads through retargeting."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "d918bde34699c652782eaa1b40c82663721c0c8a30abbfc3eef4ac0d22acc227",
+  "name": "_vfa",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to stores user and session identifiers for analytics."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Viafoura",
+  "verified": false
+}

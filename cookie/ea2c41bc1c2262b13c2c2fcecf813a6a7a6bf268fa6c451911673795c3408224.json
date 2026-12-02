@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 hour",
+  "id": "ea2c41bc1c2262b13c2c2fcecf813a6a7a6bf268fa6c451911673795c3408224",
+  "name": "_SUPERFLY_nosample",
+  "party": "first",
+  "purpose": {
+    "en": "Cookie is used only if you go over your plan's traffic limit. At that point the cookie is set and will disable the beacon from that visitor for one hour."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Chartbeat",
+  "verified": false
+}

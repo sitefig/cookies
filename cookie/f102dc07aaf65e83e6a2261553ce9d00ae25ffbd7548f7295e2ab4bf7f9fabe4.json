@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Session",
+  "id": "f102dc07aaf65e83e6a2261553ce9d00ae25ffbd7548f7295e2ab4bf7f9fabe4",
+  "name": "WID",
+  "party": "third",
+  "purpose": {
+    "en": "Used to identify when the browser is closed in order to split page views into multiple functional sessions."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

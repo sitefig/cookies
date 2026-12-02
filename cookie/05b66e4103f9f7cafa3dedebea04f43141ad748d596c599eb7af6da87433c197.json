@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "10 years",
+  "id": "05b66e4103f9f7cafa3dedebea04f43141ad748d596c599eb7af6da87433c197",
+  "name": "TADCID",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for viewing embedded content from TripAdvisor, including payment of referral commission fees and user tracking across websites."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Tripadvisor",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "8502ebab2143fbbb95d280622bb363542cc0a8ec6617e210d0ff10f3a96bf3c9",
+  "name": "x-ms-cpim-rp",
+  "party": "first",
+  "purpose": {
+    "en": "Used for storing membership data for the resource provider tenant."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

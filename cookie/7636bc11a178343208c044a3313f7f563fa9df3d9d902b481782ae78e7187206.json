@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "7636bc11a178343208c044a3313f7f563fa9df3d9d902b481782ae78e7187206",
+  "name": "test_rudder_cookie",
+  "party": "first",
+  "purpose": {
+    "en": "Checks whether the cookie storage of a browser is accessible or not. Once checked, the SDK removes the cookie immediately."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Rudderstack",
+  "verified": false
+}

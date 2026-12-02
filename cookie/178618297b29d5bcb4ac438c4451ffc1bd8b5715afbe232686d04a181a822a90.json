@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "178618297b29d5bcb4ac438c4451ffc1bd8b5715afbe232686d04a181a822a90",
+  "name": "edgebucket",
+  "party": "third",
+  "purpose": {
+    "en": "Used by Reddit to deliver advertising"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Reddit",
+  "verified": false
+}

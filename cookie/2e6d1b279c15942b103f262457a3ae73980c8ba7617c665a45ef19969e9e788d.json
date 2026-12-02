@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "2e6d1b279c15942b103f262457a3ae73980c8ba7617c665a45ef19969e9e788d",
+  "name": "__asc",
+  "party": "third",
+  "purpose": {
+    "en": "A cookie set by Trustpilot if you click the read more widget"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Trustpilot",
+  "verified": false
+}

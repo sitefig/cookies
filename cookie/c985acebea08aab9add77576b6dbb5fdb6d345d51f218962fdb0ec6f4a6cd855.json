@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "12 months",
+  "id": "c985acebea08aab9add77576b6dbb5fdb6d345d51f218962fdb0ec6f4a6cd855",
+  "name": "gmid",
+  "party": "first",
+  "purpose": {
+    "en": "User cookie."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

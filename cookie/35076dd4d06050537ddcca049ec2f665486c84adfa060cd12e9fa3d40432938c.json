@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 days",
+  "id": "35076dd4d06050537ddcca049ec2f665486c84adfa060cd12e9fa3d40432938c",
+  "name": "campaign_click_url",
+  "party": "third",
+  "purpose": {
+    "en": "Records the Facebook URL that an individual landed on after clicking on an ad promoting Facebook"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Facebook",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 Year",
+  "id": "d6f8f5f494f719056a1a9e2db1a8be5fd313332f36d892f7bde5a7270dcbe023",
+  "name": "ptrt",
+  "party": "third",
+  "purpose": {
+    "en": "This website uses a cookie to track you and show you ads from other companies that might interest you. These ad platforms connect advertisers with viewers in real-time"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yieldmo",
+  "verified": false
+}

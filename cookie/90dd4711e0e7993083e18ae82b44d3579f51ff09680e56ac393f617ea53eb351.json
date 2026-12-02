@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "90dd4711e0e7993083e18ae82b44d3579f51ff09680e56ac393f617ea53eb351",
+  "name": "ad2",
+  "party": "third",
+  "purpose": {
+    "en": "Contains information related to ad impressions."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Platform161",
+  "verified": false
+}

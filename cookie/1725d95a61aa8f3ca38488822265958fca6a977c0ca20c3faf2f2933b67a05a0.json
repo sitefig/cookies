@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "1725d95a61aa8f3ca38488822265958fca6a977c0ca20c3faf2f2933b67a05a0",
+  "name": "ct_*",
+  "party": "first",
+  "purpose": {
+    "en": "Group of cookies used for storing dynamic variables from browser"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CleanTalk",
+  "verified": false
+}

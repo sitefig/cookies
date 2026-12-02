@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "45aeaf7dc89b074f6377f0c01d3c80136d6f1ad423343247fbbb2287b9410c7e",
+  "name": "CLID",
+  "party": "third",
+  "purpose": {
+    "en": "The cookie is set by embedded Microsoft Clarity scripts. The purpose of this cookie is for heatmap and session recording."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

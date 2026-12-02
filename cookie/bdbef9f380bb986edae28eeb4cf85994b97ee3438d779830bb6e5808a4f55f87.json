@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "bdbef9f380bb986edae28eeb4cf85994b97ee3438d779830bb6e5808a4f55f87",
+  "name": "A1S",
+  "party": "first",
+  "purpose": {
+    "en": "Ads targeting cookie for Yahoo"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yahoo",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "14 days if you select “Remember Me” when logging in. Otherwise, Session.",
+  "id": "23c8e8b1b7ee0a1968b85c407475f0eed7497c0217030f29fd6be4ecb3cc8472",
+  "name": "wporg_logged_in",
+  "party": "first",
+  "purpose": {
+    "en": "Used to check whether the current visitor is a logged-in WordPress.org user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

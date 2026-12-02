@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "eb720fcb4e30917ac7fd97b54084f61aec3ceccd355bce1563b79a92b86162a2",
+  "name": "DotMetrics.DeviceKey",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie collects information about your device. The purpose for which we use it is to provide a high quality view of the survey or some content on your device."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dot Metrics",
+  "verified": false
+}

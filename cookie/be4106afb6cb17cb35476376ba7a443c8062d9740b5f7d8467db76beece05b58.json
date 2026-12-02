@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "be4106afb6cb17cb35476376ba7a443c8062d9740b5f7d8467db76beece05b58",
+  "name": "rl_user_id",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the user ID set via the identify API. All the subsequent event payloads will contain this data unless cleared from the storage."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Rudderstack",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "e9c9353158957c9b1b78da62c565867175228f6678a71f6731a5d5fde1280707",
+  "name": "celi",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie stores the logged-in Status"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Crazy Egg",
+  "verified": false
+}

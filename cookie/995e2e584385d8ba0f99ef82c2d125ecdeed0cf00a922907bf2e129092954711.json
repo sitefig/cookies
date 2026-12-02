@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "31 days",
+  "id": "995e2e584385d8ba0f99ef82c2d125ecdeed0cf00a922907bf2e129092954711",
+  "name": "viewer_token",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is associated with csync.loopme.me. It is used to track visitors on multiple websites in order to present relevant advertising based on the visitor's preferences."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "csync.loopme.me",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "0b47504bf98fa1f2fdbc4dc6aeefbb02d26cb998f2e717bb1b27e570e32c96bc",
+  "name": "__Host-next-auth.csrf-token",
+  "party": "first",
+  "purpose": {
+    "en": "Used to help with site security in preventing Cross-Site Request Forgery attacks."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "NextAuth.js",
+  "verified": false
+}

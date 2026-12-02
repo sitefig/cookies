@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "7 days",
+  "id": "802ab0c6b9ed68a0dca1e555f08ee33335b1b14051e1520f378a2dbb05e71872",
+  "name": "pubmatic_uid",
+  "party": "third",
+  "purpose": {
+    "en": "When Adhese is used as server connection to SSPs or DSPs with whom the Account holder has a contract, a user syncing process can be installed where the SSP user_uid is stored in an Adhese cookie. This is dependent of consent for all parties involved (Accountholder, SSP, Adhese)"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adhese",
+  "verified": false
+}

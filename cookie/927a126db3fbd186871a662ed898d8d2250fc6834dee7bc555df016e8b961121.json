@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "927a126db3fbd186871a662ed898d8d2250fc6834dee7bc555df016e8b961121",
+  "name": "CMPS",
+  "party": "third",
+  "purpose": {
+    "en": "Collects visitor data related to the user's visits to the website, such as the number of visits, average time spent on the website and what pages have been loaded, with the purpose of displaying targeted ads"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Casale Media",
+  "verified": false
+}

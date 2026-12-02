@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "forever",
+  "id": "d11f93c9619ee1bf61c6db7180a15768920c05f64da3913378c741295a65285c",
+  "name": "ZD-store",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie ensures consistent presentation of the Web Widget (Classic) when an End-User navigates to a new web page."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zendesk",
+  "verified": false
+}

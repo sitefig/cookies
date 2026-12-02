@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "48 hours",
+  "id": "e6d3b5b74d0444e9a45ab0336c641d8a602481d6c1eb3957a092a30570ef50a5",
+  "name": "help_center_data",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores the text string of an end-user’s search term in the Help Center Functionality. It stores this so that it can check whether a ticket was created after that term was searched. A user identifier is not stored so it is not possible to specify which user completed the search at the time of reporting."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zendesk",
+  "verified": false
+}

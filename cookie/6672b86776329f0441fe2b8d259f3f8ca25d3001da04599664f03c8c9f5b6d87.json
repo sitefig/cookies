@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "6672b86776329f0441fe2b8d259f3f8ca25d3001da04599664f03c8c9f5b6d87",
+  "name": "SSR-caching",
+  "party": "third",
+  "purpose": {
+    "en": "Indicates how a site was rendered"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wix.com",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "8ff2b77b2ab66d410524379bacdc0ee5bdb4d4c60185c839f9570e817af41dab",
+  "name": "KC_RESTART",
+  "party": "first",
+  "purpose": {
+    "en": "Internal cookie from Keycloak."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Keycloak",
+  "verified": false
+}

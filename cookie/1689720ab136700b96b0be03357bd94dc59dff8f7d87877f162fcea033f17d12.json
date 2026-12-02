@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "1689720ab136700b96b0be03357bd94dc59dff8f7d87877f162fcea033f17d12",
+  "name": "PreferredLanguage",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the user language preference for language detection and localized user experience."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

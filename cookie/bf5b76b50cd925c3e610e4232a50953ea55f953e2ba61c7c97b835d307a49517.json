@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "5 years",
+  "id": "bf5b76b50cd925c3e610e4232a50953ea55f953e2ba61c7c97b835d307a49517",
+  "name": "ki_s",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to store the current state of any survey the user has viewed or interacted with."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Qualaroo",
+  "verified": false
+}

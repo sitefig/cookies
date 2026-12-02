@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "18952f5998e5c2559ae0d9346d3350c137b83c2b8158826ccec838a7e0058aa5",
+  "name": "YSC",
+  "party": "third",
+  "purpose": {
+    "en": "Registers a unique ID to keep statistics of what videos from YouTube the user has seen."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

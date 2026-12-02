@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "de4b4430f70aff335180341976748ba9cc1c74f175dd41d43ef1b5522c12ca31",
+  "name": "n360-yahoo",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on Verizon (Yahoo) by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

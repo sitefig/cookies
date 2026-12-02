@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "100 years",
+  "id": "8136308cef7e9d1308bcfd9c447515056211a1461fbeb7ffc62f440c0d8b4102",
+  "name": "showNewBuilderWarningMessage",
+  "party": "first",
+  "purpose": {
+    "en": "Used to show or hide a warning message for the new dashboard builder."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

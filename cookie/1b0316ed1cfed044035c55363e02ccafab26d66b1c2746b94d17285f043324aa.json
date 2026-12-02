@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "End of session (browser)",
+  "id": "1b0316ed1cfed044035c55363e02ccafab26d66b1c2746b94d17285f043324aa",
+  "name": "MH",
+  "party": "third",
+  "purpose": {
+    "en": "Appears on co-branded sites where Microsoft is partnering with an advertiser. This cookie identifies the advertiser, so the right ad is selected."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

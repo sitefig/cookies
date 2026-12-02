@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "3f64df13862391a788ad2ffa517e1dfc20feb650cd1ea33922412c320ff76d30",
+  "name": "__tltpl_*",
+  "party": "first",
+  "purpose": {
+    "en": "Used to record the policies that visitors consent to"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Termly",
+  "verified": false
+}

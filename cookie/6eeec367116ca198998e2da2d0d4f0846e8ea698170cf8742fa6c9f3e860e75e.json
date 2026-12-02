@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "session",
+  "id": "6eeec367116ca198998e2da2d0d4f0846e8ea698170cf8742fa6c9f3e860e75e",
+  "name": "calViewState",
+  "party": "first",
+  "purpose": {
+    "en": "Sets the inline calendar date state in Salesforce Classic (current week selected)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

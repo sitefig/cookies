@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "10 minutes",
+  "id": "bcba18c45ddd560ee66ef1b4045af1a8e78a318bd812c72ea2ad681be4470ec6",
+  "name": "BCTempID",
+  "party": "third",
+  "purpose": {
+    "en": "Temporary unique identifier for the BlueConic profile, removed after BCSessionID is created."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Blueconic.com",
+  "verified": false
+}

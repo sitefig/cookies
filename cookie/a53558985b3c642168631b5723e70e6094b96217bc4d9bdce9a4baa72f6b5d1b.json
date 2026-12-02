@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "10 years",
+  "id": "a53558985b3c642168631b5723e70e6094b96217bc4d9bdce9a4baa72f6b5d1b",
+  "name": "showComments",
+  "party": "first",
+  "purpose": {
+    "en": "Used to determine if you prefer comments to be shown or hidden when reading the site."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

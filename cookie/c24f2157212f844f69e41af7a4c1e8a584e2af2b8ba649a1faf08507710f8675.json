@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "c24f2157212f844f69e41af7a4c1e8a584e2af2b8ba649a1faf08507710f8675",
+  "name": "x-ms-cpim-sso*",
+  "party": "first",
+  "purpose": {
+    "en": "Used for maintaining the SSO session. This cookie is set as persistent, when Keep Me Signed In is enabled."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "5 minutes",
+  "id": "4beb6296de4b1a23920c2418925a8e317ad2edad3d0af29ddc953094613d3202",
+  "name": "checkout_prefill",
+  "party": "third",
+  "purpose": {
+    "en": "Used in connection with checkout."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Shopify.com",
+  "verified": false
+}

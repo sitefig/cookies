@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "2 days",
+  "id": "e36bf59edf99c2b06df4c5b8d44a3e6a66c1e8c5dba394fcbc1630f0908b6717",
+  "name": "_ym_isad",
+  "party": "first",
+  "purpose": {
+    "en": "Determines whether a user has ad blockers"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yandex",
+  "verified": false
+}

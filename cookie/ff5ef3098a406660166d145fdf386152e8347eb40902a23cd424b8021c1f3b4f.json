@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 minutes",
+  "id": "ff5ef3098a406660166d145fdf386152e8347eb40902a23cd424b8021c1f3b4f",
+  "name": "sailthru_pageviews",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is set by Sailthru to tracks the number of page views for each user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Sailthru",
+  "verified": false
+}

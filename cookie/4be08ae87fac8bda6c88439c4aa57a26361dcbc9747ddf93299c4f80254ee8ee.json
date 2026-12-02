@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "4be08ae87fac8bda6c88439c4aa57a26361dcbc9747ddf93299c4f80254ee8ee",
+  "name": "belco-cookies",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie enables you to make use of the chat-function of our customer service-tool, so we can help you anytime."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Belco",
+  "verified": false
+}

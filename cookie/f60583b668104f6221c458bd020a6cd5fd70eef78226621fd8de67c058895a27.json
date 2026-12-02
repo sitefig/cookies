@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 minute",
+  "id": "f60583b668104f6221c458bd020a6cd5fd70eef78226621fd8de67c058895a27",
+  "name": "vuid",
+  "party": "third",
+  "purpose": {
+    "en": "This first party cookie created by Vimeo is used to assign a Vimeo Analytics unique id."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Vimeo",
+  "verified": false
+}

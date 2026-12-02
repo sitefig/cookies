@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3 months",
+  "id": "166edf0ab77759ffd4f8218f8a45ad9b05b49208913f18021355202ae9c1ce44",
+  "name": "_cq_suid",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to distinguish between humans and bots."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CHEQ AI Technologies",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "6 months",
+  "id": "91eec2f32344c17509ffe1f20bdea044e5f6f7d30b63e6aa50ba8002c0085024",
+  "name": "optimizelyEndUserId",
+  "party": "first",
+  "purpose": {
+    "en": "Stores a visitor's unique Optimizely identifier. It's a combination of a timestamp and random number. No other information about you or your visitors is stored inside."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Optimizely",
+  "verified": false
+}

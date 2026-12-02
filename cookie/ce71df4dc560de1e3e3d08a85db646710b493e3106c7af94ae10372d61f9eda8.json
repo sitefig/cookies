@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "ce71df4dc560de1e3e3d08a85db646710b493e3106c7af94ae10372d61f9eda8",
+  "name": "PID",
+  "party": "third",
+  "purpose": {
+    "en": "Collects a code that identifies the specific website or advertiser participating in the ScorecardResearch data collection program."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ComScore",
+  "verified": false
+}

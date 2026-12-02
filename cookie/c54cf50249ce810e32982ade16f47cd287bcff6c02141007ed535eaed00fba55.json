@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3 minutes",
+  "id": "c54cf50249ce810e32982ade16f47cd287bcff6c02141007ed535eaed00fba55",
+  "name": "f_token",
+  "party": "third",
+  "purpose": {
+    "en": "Used to detect bots for anti-scraping"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

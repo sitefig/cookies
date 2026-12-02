@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 years",
+  "id": "117678faa8b5afc7ca62ba323021c7aaa04291555dba5392b55c8e6669515e6b",
+  "name": "nrid",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to remember a user's choice about cookies on the website. Where users have previously indicated a preference, that user’s preference will be stored in this cookie."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Joomla!",
+  "verified": false
+}

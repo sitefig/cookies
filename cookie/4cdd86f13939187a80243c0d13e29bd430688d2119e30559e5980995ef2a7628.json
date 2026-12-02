@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "4cdd86f13939187a80243c0d13e29bd430688d2119e30559e5980995ef2a7628",
+  "name": "schgtclose",
+  "party": "first",
+  "purpose": {
+    "en": "Deprecated feature, not used."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

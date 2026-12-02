@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "9b7532b3982e4803658d1f801111c40f8a57721054bd274146ef6bc15dd1eafa",
+  "name": "VfSess",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to session identifier for authentication"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Viafoura",
+  "verified": false
+}

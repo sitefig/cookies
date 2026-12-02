@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "ce32211158118fa30b553b49f8fb52b4ff25bd8c2ca9785510c1a0b3b458a91c",
+  "name": "QSI_CT",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for tracking events. It has a counter of each event and the number of times that event has occurred. For instance, if there are 2 different events that you are tracking."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Qualtrics",
+  "verified": false
+}

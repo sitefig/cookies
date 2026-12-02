@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "7eb5b95dc6597d1f9a4b7065c02570b6e8a0cba3860f7e664c604a7407e1d844",
+  "name": "__Secure-next-auth.callback-url",
+  "party": "first",
+  "purpose": {
+    "en": "Used to store the callback URL which the user should be redirected to after login."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "NextAuth.js",
+  "verified": false
+}

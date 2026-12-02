@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "a59d20db31e4c643f0894e5b79d116356a17fcbf85113c36458ed4a36f9d828b",
+  "name": "_biz_pendingA",
+  "party": "first",
+  "purpose": {
+    "en": "Temporarily stores analytics data until successfully sent to Marketo Measure server."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

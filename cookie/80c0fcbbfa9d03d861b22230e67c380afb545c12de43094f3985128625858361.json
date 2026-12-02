@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 year",
+  "id": "80c0fcbbfa9d03d861b22230e67c380afb545c12de43094f3985128625858361",
+  "name": "lu",
+  "party": "third",
+  "purpose": {
+    "en": "Used to record whether the person chose to remain logged in Contents: User ID and miscellaneous log in information (e.g., number of logins per account, state of the \"remember me\" check box, etc.)"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Facebook",
+  "verified": false
+}

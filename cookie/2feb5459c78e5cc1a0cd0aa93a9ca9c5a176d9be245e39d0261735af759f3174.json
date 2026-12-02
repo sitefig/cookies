@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "2feb5459c78e5cc1a0cd0aa93a9ca9c5a176d9be245e39d0261735af759f3174",
+  "name": "TCAUDIENCE",
+  "party": "first",
+  "purpose": {
+    "en": "Used to store the user segment for user targeting."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

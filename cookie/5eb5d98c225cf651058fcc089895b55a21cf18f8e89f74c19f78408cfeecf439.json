@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "5eb5d98c225cf651058fcc089895b55a21cf18f8e89f74c19f78408cfeecf439",
+  "name": "PMFREQ_ON",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie ensures the proper functioning of the camfreq and pubfreq cookies, described above, in situations where one cookie may override the other."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pubmatic",
+  "verified": false
+}

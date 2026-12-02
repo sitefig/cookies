@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "294f3329799aa9c879fb041d71cd5bd23eff6236c587e7d17d5a7039c8dc292d",
+  "name": "wisepops",
+  "party": "first",
+  "purpose": {
+    "en": "Stores persistent data to align the visitor's experience with the pop-ups that are displayed to him/her: 1. History of pop-ups displayed to the visitor in order to avoid displaying the same pop-up. 2. Information that the visitor's email has already been collected to avoid asking him/her again."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wisepops",
+  "verified": false
+}

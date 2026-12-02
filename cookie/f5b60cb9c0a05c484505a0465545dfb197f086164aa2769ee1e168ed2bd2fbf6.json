@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "13 months",
+  "id": "f5b60cb9c0a05c484505a0465545dfb197f086164aa2769ee1e168ed2bd2fbf6",
+  "name": "__hs_do_not_track",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie can be set to prevent the tracking code from sending any information to HubSpot."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "HubSpot",
+  "verified": false
+}

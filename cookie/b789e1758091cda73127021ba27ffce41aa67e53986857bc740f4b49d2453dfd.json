@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "b789e1758091cda73127021ba27ffce41aa67e53986857bc740f4b49d2453dfd",
+  "name": "amplitude_cookie_test",
+  "party": "third",
+  "purpose": {
+    "en": "the cookie is used to test whether the user has cookies enabled, and the SDK should remove it when the test completes"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Amplitude",
+  "verified": false
+}

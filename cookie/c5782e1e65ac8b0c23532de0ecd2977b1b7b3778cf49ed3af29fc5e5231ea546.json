@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "6 months",
+  "id": "c5782e1e65ac8b0c23532de0ecd2977b1b7b3778cf49ed3af29fc5e5231ea546",
+  "name": "tawk_*",
+  "party": "first",
+  "purpose": {
+    "en": "Tawk.to free live chat widget session and visitor identification cookies."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "tawk.to",
+  "verified": false
+}

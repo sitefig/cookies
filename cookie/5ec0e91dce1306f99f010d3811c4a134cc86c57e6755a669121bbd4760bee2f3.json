@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "5ec0e91dce1306f99f010d3811c4a134cc86c57e6755a669121bbd4760bee2f3",
+  "name": "_cioanonid",
+  "party": "first",
+  "purpose": {
+    "en": "Used to identify visitors in order to send transactional and targeted email messages."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Customer.io",
+  "verified": false
+}

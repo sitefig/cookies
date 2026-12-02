@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session",
+  "id": "37ecb17d661e78526233c606c37d3195e1be599b320ba31151820cc4feba70be",
+  "name": "zc_loc",
+  "party": "first",
+  "purpose": {
+    "en": "Collects information on user preferences and/or interaction with web-campaign content - This is used on CRM-campaign-platform used by website owners for promoting events or products."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ZOHO",
+  "verified": false
+}

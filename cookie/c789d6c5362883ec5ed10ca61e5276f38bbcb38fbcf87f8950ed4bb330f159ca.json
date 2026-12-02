@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "c789d6c5362883ec5ed10ca61e5276f38bbcb38fbcf87f8950ed4bb330f159ca",
+  "name": "tt_liveramp",
+  "party": "third",
+  "purpose": {
+    "en": "Avoid calling to Liveramp. This avoids unnecessary calls to Liveramp."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Teads.com",
+  "verified": false
+}

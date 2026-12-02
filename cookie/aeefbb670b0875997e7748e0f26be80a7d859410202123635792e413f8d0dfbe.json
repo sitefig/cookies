@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "aeefbb670b0875997e7748e0f26be80a7d859410202123635792e413f8d0dfbe",
+  "name": "wd",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie stores the browser window dimensions and is used by Facebook to optimise the rendering of the page."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Facebook",
+  "verified": false
+}

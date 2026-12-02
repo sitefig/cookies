@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "b45d441c2eb34fb139bb3282500797f4c2fa9333853c40e1917f2c118292b897",
+  "name": "didomi_token",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie contains consent information for personalized purposes and for personalized partners, as well as information specific to Didomi (e.g. user ID)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Didomi",
+  "verified": false
+}

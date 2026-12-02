@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "3e8ffe77a8080b51fab4026bd27d2f53a6606bfb83aff4b83e732c33322066e0",
+  "name": "apbct_*",
+  "party": "first",
+  "purpose": {
+    "en": "Group of cookies which are set from backend and contain information about the current user"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CleanTalk",
+  "verified": false
+}

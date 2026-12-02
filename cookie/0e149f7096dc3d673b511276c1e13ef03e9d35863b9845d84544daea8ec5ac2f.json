@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Session",
+  "id": "0e149f7096dc3d673b511276c1e13ef03e9d35863b9845d84544daea8ec5ac2f",
+  "name": "_crazyegg",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie remembers information related to marketing page features."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Crazy Egg",
+  "verified": false
+}

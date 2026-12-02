@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "12 hours",
+  "id": "23e4e7fd4b4d1ccd05692e70dc94f1b23f3087d162811668e745da3a4ac14eb6",
+  "name": "_parsely_tpa_blocked",
+  "party": "first",
+  "purpose": {
+    "en": "JSON document storing a flag indicating whether pixel.parsely.com is not accessible by the tracker"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Parse.ly",
+  "verified": false
+}

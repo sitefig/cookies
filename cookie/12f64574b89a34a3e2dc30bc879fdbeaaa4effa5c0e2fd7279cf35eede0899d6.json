@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "End of session (browser)",
+  "id": "12f64574b89a34a3e2dc30bc879fdbeaaa4effa5c0e2fd7279cf35eede0899d6",
+  "name": "tv_spot_tracker",
+  "party": "first",
+  "purpose": {
+    "en": "Contains information about the timeslot of a running TV ad"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Abovo Media",
+  "verified": false
+}

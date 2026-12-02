@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 Year",
+  "id": "26940a2566a883033ef6d81775a5f91d20e96a1c40455e30ab2ab0dd70239697",
+  "name": "_rd_experiment_version",
+  "party": "third",
+  "purpose": {
+    "en": "Ensure that the user always sees the same version of an A/B test, preserving the experience and consistency of results."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "RD Station",
+  "verified": false
+}

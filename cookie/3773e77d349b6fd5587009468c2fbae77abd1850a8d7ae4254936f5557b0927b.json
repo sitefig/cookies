@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "End of session (browser)",
+  "id": "3773e77d349b6fd5587009468c2fbae77abd1850a8d7ae4254936f5557b0927b",
+  "name": "MC0",
+  "party": "third",
+  "purpose": {
+    "en": "Detects whether cookies are enabled in the browser."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

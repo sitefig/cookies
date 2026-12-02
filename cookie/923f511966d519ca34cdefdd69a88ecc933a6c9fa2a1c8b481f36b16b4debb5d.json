@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 second",
+  "id": "923f511966d519ca34cdefdd69a88ecc933a6c9fa2a1c8b481f36b16b4debb5d",
+  "name": "_vf_rd_test*",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to test best domain name (SLD+TLD) to set cookies at."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Viafoura",
+  "verified": false
+}

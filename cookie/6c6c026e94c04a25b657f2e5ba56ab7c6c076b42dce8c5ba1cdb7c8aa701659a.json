@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "6c6c026e94c04a25b657f2e5ba56ab7c6c076b42dce8c5ba1cdb7c8aa701659a",
+  "name": "stopMobileRedirect",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie tells us not to redirect to the mobile site if you do not like that.."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wikipedia",
+  "verified": false
+}

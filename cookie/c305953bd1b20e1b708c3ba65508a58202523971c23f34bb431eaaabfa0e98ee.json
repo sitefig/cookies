@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "c305953bd1b20e1b708c3ba65508a58202523971c23f34bb431eaaabfa0e98ee",
+  "name": "n360_adnuntius",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on Adnuntius by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

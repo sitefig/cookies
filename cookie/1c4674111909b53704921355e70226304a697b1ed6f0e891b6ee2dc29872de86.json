@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "1c4674111909b53704921355e70226304a697b1ed6f0e891b6ee2dc29872de86",
+  "name": "cmplz_banner-status",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores if the cookie banner has been dismissed"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Complianz",
+  "verified": false
+}

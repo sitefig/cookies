@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "180 days after last activity",
+  "id": "7eb6a7ee3cbfe6638998e0c28860c9d43a659234dbfbf4917f7ea3c2813aa07a",
+  "name": "dextp",
+  "party": "first",
+  "purpose": {
+    "en": "Registers the date plus time (timestamp) on which a data synchronization was last performed by the Audience Manager."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

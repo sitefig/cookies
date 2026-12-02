@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "6 months",
+  "id": "2ad52dc30b9acec08a91ec3aba38e98c45ea681616426c92ee60f2ec5a3070f7",
+  "name": "codexToken",
+  "party": "first",
+  "purpose": {
+    "en": "Used to check whether the current visitor is a logged-in WordPress.org user. Only set if you select “Keep me logged in” when logging in."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 Year",
+  "id": "bc8b8a9c923ecbb0576702d4f01329051444811fd3b180e9cc26510992ca61d4",
+  "name": "ckid",
+  "party": "third",
+  "purpose": {
+    "en": "‍This cookie is an identifier (ID) provided by the user's internet browser and is used to match the user with relevant products in marketing campaigns."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Blue",
+  "verified": false
+}

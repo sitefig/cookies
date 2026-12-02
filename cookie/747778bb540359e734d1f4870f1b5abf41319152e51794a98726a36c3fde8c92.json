@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "6 months",
+  "id": "747778bb540359e734d1f4870f1b5abf41319152e51794a98726a36c3fde8c92",
+  "name": "_pk_ref*",
+  "party": "first",
+  "purpose": {
+    "en": "Used to store the attribution information, the referrer initially used to visit the website"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Matomo",
+  "verified": false
+}

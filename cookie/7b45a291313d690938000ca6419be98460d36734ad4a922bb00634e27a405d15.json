@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 days",
+  "id": "7b45a291313d690938000ca6419be98460d36734ad4a922bb00634e27a405d15",
+  "name": "lms_ads",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to identify LinkedIn Members off LinkedIn for advertising"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

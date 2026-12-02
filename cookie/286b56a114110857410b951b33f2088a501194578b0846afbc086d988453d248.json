@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "5 minutes",
+  "id": "286b56a114110857410b951b33f2088a501194578b0846afbc086d988453d248",
+  "name": "ACLK_DATA",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to help improve advertising. This targets advertising based on what's relevant to a user, to improve reporting on campaign performance."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

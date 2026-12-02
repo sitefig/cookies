@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "1033cdfb0419fb23d00718daeea1f873f56eb99d5d9d1f4794cb3d17ea25a132",
+  "name": "cookieyes-performance",
+  "party": "first",
+  "purpose": {
+    "en": "CookieYes sets this cookie to remember the user's consent for cookies in the 'Performance' category."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CookieYes",
+  "verified": false
+}

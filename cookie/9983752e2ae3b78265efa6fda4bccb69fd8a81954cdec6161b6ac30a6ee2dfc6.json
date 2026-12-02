@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "9983752e2ae3b78265efa6fda4bccb69fd8a81954cdec6161b6ac30a6ee2dfc6",
+  "name": "_zendesk_nps_session",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores a unique key for a session, for landing page after responding to an NPS survey (if enabled)"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zendesk",
+  "verified": false
+}

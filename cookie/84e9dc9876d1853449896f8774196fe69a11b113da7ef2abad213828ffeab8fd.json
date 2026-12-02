@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "13 months",
+  "id": "84e9dc9876d1853449896f8774196fe69a11b113da7ef2abad213828ffeab8fd",
+  "name": "FCCDCF",
+  "party": "first",
+  "purpose": {
+    "en": "Cookie for Google Funding Choices API which allows for functionality specific to consent gathering for things like GDPR consent and CCPA opt-out."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

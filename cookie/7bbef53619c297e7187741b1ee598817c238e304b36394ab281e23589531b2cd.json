@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "7bbef53619c297e7187741b1ee598817c238e304b36394ab281e23589531b2cd",
+  "name": "id_ts",
+  "party": "third",
+  "purpose": {
+    "en": "These cookies ensure that relevant advertisements are displayed on external websites."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Ortec",
+  "verified": false
+}

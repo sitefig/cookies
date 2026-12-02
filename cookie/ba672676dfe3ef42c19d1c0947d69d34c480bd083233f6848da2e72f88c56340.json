@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "ba672676dfe3ef42c19d1c0947d69d34c480bd083233f6848da2e72f88c56340",
+  "name": "_zdsession_talk_embeddables_service",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for load balancing."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zendesk",
+  "verified": false
+}

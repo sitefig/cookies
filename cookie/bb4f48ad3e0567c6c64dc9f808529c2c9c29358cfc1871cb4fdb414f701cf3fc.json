@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "bb4f48ad3e0567c6c64dc9f808529c2c9c29358cfc1871cb4fdb414f701cf3fc",
+  "name": "datr",
+  "party": "third",
+  "purpose": {
+    "en": "Used to prevent creation of fake / spammy accounts. Datr cookie is associated with a browser, not individual people."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Facebook",
+  "verified": false
+}

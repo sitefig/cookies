@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "6f6060ea697d95cfd1e8a90cac3696912f8df8c571a4d1b47b7af0f1c2adb4ab",
+  "name": "khaos_p",
+  "party": "third",
+  "purpose": {
+    "en": "Used to store the user's consent status for the current domain."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Magnite",
+  "verified": false
+}

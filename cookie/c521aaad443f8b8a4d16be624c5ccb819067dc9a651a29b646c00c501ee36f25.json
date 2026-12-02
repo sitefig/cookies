@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "c521aaad443f8b8a4d16be624c5ccb819067dc9a651a29b646c00c501ee36f25",
+  "name": "AlteonP",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is set by the load balancers and allows us to evenly balance the number of users across the web servers that we use."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Radware",
+  "verified": false
+}

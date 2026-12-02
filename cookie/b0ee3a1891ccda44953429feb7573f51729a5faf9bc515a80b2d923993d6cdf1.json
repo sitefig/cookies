@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 hours",
+  "id": "b0ee3a1891ccda44953429feb7573f51729a5faf9bc515a80b2d923993d6cdf1",
+  "name": "ZD-zE_oauth",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie stores the authentication token once the user has been authenticated.Web Widget (Classic) offers pre-built API functionality for cookie consent; see here: Web Widget (Classic) Cookie Permission in Developer Center. Alternatively, these Cookies respect external cookie bot functionality as well."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zendesk",
+  "verified": false
+}

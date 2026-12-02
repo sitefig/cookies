@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "10 years",
+  "id": "5466c281466344e30929655abc3a1a689d3748b56a7c759509b3ea90328999c7",
+  "name": "_vwo_ssm",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for testing and is created only on sites that use the HTTP protocol. This is used to check if VWO can create cookies on them, post which this cookie is deleted."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Visual Website Optimizer",
+  "verified": false
+}

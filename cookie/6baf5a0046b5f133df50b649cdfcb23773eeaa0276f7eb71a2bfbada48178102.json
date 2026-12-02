@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "6 months",
+  "id": "6baf5a0046b5f133df50b649cdfcb23773eeaa0276f7eb71a2bfbada48178102",
+  "name": "_kuid_",
+  "party": "third",
+  "purpose": {
+    "en": "Registers a unique ID that identifies a returning user's device. The ID is used for targeted ads."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

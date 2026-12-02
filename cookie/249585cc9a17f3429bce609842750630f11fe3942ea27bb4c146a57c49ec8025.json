@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "249585cc9a17f3429bce609842750630f11fe3942ea27bb4c146a57c49ec8025",
+  "name": "cli_user_preference",
+  "party": "first",
+  "purpose": {
+    "en": "The cookie is set by the GDPR Cookie Consent plugin and is used to store whether or not user has consented to the use of cookies. It does not store any personal data."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CookieYes",
+  "verified": false
+}

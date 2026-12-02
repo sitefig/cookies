@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "10 years",
+  "id": "0e473ff4e5a285611e47200f84acf0debc12ede283af1a75bf97a64c677453ec",
+  "name": "tawkUUID",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to collect information about how the visitor handles the live chat function on the website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Tawk.to Chat",
+  "verified": false
+}

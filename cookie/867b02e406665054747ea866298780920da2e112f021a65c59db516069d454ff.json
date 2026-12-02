@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "867b02e406665054747ea866298780920da2e112f021a65c59db516069d454ff",
+  "name": "guest_uuid_essential_*",
+  "party": "first",
+  "purpose": {
+    "en": "Provides a unique ID for guest users in Salesforce Sites. Expires 1 year after the user’s last visit to the site."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

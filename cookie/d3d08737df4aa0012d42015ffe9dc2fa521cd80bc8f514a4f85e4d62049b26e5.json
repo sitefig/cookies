@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 days",
+  "id": "d3d08737df4aa0012d42015ffe9dc2fa521cd80bc8f514a4f85e4d62049b26e5",
+  "name": "wp_woocommerce_session_*",
+  "party": "third",
+  "purpose": {
+    "en": "Contains a unique code for each customer so that it knows where to find the cart data in the database for each customer."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WooCommerce",
+  "verified": false
+}

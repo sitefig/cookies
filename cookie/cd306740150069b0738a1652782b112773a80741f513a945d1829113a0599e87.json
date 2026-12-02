@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "12 months",
+  "id": "cd306740150069b0738a1652782b112773a80741f513a945d1829113a0599e87",
+  "name": "_gigRefUid_*",
+  "party": "first",
+  "purpose": {
+    "en": "Last referrer User ID."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

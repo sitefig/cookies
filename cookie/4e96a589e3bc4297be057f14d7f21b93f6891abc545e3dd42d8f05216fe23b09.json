@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "4e96a589e3bc4297be057f14d7f21b93f6891abc545e3dd42d8f05216fe23b09",
+  "name": "ttwid",
+  "party": "third",
+  "purpose": {
+    "en": "Used by the social networking service, TikTok, for tracking the use of embedded services."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "TikTok",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "180 days",
+  "id": "aa562fad24729c7c139a0f7f9077bb9992b53e4a7f74c1183eee4d0fc6025fac",
+  "name": "lhc_per",
+  "party": "first",
+  "purpose": {
+    "en": "Stores persistent information about chat id to be able to keep same chat while customer is navigating through pages."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Live helper chat",
+  "verified": false
+}

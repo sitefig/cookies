@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "84e44f3bdce8913ddd454811158b81c9e1b28159a54250865ccf58f361e1121b",
+  "name": "gltexp_*",
+  "party": "first",
+  "purpose": {
+    "en": "Login Token Expiration."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

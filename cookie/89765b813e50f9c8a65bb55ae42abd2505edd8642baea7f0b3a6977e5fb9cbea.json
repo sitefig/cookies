@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "5 years",
+  "id": "89765b813e50f9c8a65bb55ae42abd2505edd8642baea7f0b3a6977e5fb9cbea",
+  "name": "ad-privacy",
+  "party": "third",
+  "purpose": {
+    "en": "Provided by amazon-adsystem.com for tracking user actions on other websites to provide targeted content to the users."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Amazon",
+  "verified": false
+}

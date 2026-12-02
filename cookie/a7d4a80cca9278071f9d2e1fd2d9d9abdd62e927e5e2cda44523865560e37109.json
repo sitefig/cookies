@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 years",
+  "id": "a7d4a80cca9278071f9d2e1fd2d9d9abdd62e927e5e2cda44523865560e37109",
+  "name": "__sqrc",
+  "party": "first",
+  "purpose": {
+    "en": "Tracks the user's interaction with the website's search-bar-function. This data can be used to present the user with relevant products or services."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Sooqr",
+  "verified": false
+}

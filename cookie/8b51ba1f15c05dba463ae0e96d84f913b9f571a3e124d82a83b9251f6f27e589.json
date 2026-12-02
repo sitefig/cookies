@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "179 days",
+  "id": "8b51ba1f15c05dba463ae0e96d84f913b9f571a3e124d82a83b9251f6f27e589",
+  "name": "bku",
+  "party": "third",
+  "purpose": {
+    "en": "Registers anonymised user data, such as IP address, geographical location, visited websites, and what ads the user has clicked, with the purpose of optimising ad display based on the user's movement on websites that use the same ad network."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Oracle",
+  "verified": false
+}

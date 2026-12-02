@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "5314671a471f6442c0bc0ea9b019ac5bf8952fdad2a4bd469f8997771d030748",
+  "name": "ct_timezone",
+  "party": "first",
+  "purpose": {
+    "en": "Used in order to detect spam and improve the website's security."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CleanTalk",
+  "verified": false
+}

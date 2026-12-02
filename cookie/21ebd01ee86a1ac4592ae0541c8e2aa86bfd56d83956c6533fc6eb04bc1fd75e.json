@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 minutes",
+  "id": "21ebd01ee86a1ac4592ae0541c8e2aa86bfd56d83956c6533fc6eb04bc1fd75e",
+  "name": "_tb_sess_r",
+  "party": "third",
+  "purpose": {
+    "en": "Used on websites of our publisher Customers that utilize the Taboola Newsroom services. It maintains a session reference about the user’s visit to this particular website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "taboola.com",
+  "verified": false
+}

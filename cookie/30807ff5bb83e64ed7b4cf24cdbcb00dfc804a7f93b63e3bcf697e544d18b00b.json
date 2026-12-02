@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "300 days",
+  "id": "30807ff5bb83e64ed7b4cf24cdbcb00dfc804a7f93b63e3bcf697e544d18b00b",
+  "name": "_BEAMER_DATE_*",
+  "party": "third",
+  "purpose": {
+    "en": "Set by Beamer (hotjar.com). Stores the latest date in which the feed or page was opened."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

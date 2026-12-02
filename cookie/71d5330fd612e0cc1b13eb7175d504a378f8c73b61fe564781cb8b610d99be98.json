@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "71d5330fd612e0cc1b13eb7175d504a378f8c73b61fe564781cb8b610d99be98",
+  "name": "shbid",
+  "party": "third",
+  "purpose": {
+    "en": "This is a targeting cookie used to optimize advertising on Instagram."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Meta",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "db520c8d173357854ae344a7a9bd2e2c4fe07812855f4be48ca49c913f013a42",
+  "name": "attribution_user_id",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie helps us in attributing the conversion to the correct channel"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Typeform",
+  "verified": false
+}

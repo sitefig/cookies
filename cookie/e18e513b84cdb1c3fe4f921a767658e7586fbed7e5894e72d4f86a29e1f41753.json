@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Awin",
+  "id": "e18e513b84cdb1c3fe4f921a767658e7586fbed7e5894e72d4f86a29e1f41753",
+  "name": "AwinChannelCookie",
+  "party": "first",
+  "purpose": {
+    "en": "Tracks sales for bookings made via links provided by Awin."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "29 days",
+  "verified": false
+}

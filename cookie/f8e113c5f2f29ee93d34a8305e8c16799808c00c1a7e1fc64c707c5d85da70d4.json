@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "6 months after last activity",
+  "id": "f8e113c5f2f29ee93d34a8305e8c16799808c00c1a7e1fc64c707c5d85da70d4",
+  "name": "__utmz",
+  "party": "first",
+  "purpose": {
+    "en": "Contains information about the traffic source or campaign that directed user to the website. The cookie is set when the GA.js javascript is loaded and updated when data is sent to the Google Anaytics server"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

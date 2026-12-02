@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "6 months",
+  "id": "d4eb740f214297d27d797128664deed1761554e49fd64632e2901b401c1cfb79",
+  "name": "SNID",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to collect website statistics and track conversion rates and Google ad personalisation"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

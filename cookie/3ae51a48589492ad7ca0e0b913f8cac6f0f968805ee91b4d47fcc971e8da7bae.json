@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 days",
+  "id": "3ae51a48589492ad7ca0e0b913f8cac6f0f968805ee91b4d47fcc971e8da7bae",
+  "name": "mt_misc",
+  "party": "third",
+  "purpose": {
+    "en": "MediaMath uses this cookie to hold attributes about the browser for fraud prevention and other technical optimizations."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "MediaMath",
+  "verified": false
+}

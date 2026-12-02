@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "5 minutes",
+  "id": "638f644806d1a537214b2c6d1693e059891b3c39feb53e25543e1f1306d588ba",
+  "name": "VfAccess*",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to access identifier for authentication"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Viafoura",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "604f5097e1749846137761fbb6df71e26f1a1a3f5f80ab9eb9eecf2fc8de6dc7",
+  "name": "rl_anonymous_id",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the anonymous ID. By default, it would be the auto-generated unique ID by SDK for each visitor unless overridden via setAnonymousId API. All the subsequent event payloads will contain this data unless cleared from the storage."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Rudderstack",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "eff3ebe346a97fc38a957385ec8bb8cf2cc65b37e1844e41bde3cb290a4fa245",
+  "name": "_HPVN",
+  "party": "third",
+  "purpose": {
+    "en": "Analysis service that connects data from the Bing advertising network with actions performed on the website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

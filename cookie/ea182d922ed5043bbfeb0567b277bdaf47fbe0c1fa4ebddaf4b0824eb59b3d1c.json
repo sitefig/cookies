@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "ea182d922ed5043bbfeb0567b277bdaf47fbe0c1fa4ebddaf4b0824eb59b3d1c",
+  "name": "QSI_HistorySession",
+  "party": "first",
+  "purpose": {
+    "en": "Used in lieu of the “Site History” cookie, for the same purpose (keeping track of the number page views as well as how long the visitor has been on the site)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Qualtrics",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "e27ed2f20dcd89f3d9464f272f3fc365110e47b26e29d7240a8c2afbd471d95f",
+  "name": "svSession",
+  "party": "third",
+  "purpose": {
+    "en": "Identifies unique visitors and tracks a visitor’s sessions on a site"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wix.com",
+  "verified": false
+}

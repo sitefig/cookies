@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "6 months by default, modifiable",
+  "id": "522ae5d51ee4c30b7b6883d5307155fcb53b89b63f6da00c93e95424a8620e45",
+  "name": "atidvisitor",
+  "party": "first",
+  "purpose": {
+    "en": "List of numsites encountered by the visitor and storage of identified visitor information"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "AT Internet",
+  "verified": false
+}

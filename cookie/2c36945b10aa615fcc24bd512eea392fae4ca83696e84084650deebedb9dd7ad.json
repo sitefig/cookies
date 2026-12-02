@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "2c36945b10aa615fcc24bd512eea392fae4ca83696e84084650deebedb9dd7ad",
+  "name": "webact",
+  "party": "first",
+  "purpose": {
+    "en": "Used to collect metrics per page view for personalization."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

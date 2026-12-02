@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "4a146cf127a8a62563b6ac7e4d32eab834968cbcff6ef6e9b9ba2fb4995354ac",
+  "name": "_rxuuid",
+  "party": "third",
+  "purpose": {
+    "en": "Sets a unique ID for the visitor, with which external advertisers can target the visitor with relevant advertisements. This linking service is provided by third-party advertising hubs, facilitating real-time bidding for advertisers."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "1rx.io",
+  "verified": false
+}

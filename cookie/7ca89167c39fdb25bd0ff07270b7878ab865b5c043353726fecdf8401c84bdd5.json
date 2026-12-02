@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "14 days",
+  "id": "7ca89167c39fdb25bd0ff07270b7878ab865b5c043353726fecdf8401c84bdd5",
+  "name": "mc_eid",
+  "party": "first",
+  "purpose": {
+    "en": "Mailchimp email ID"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Mailchimp",
+  "verified": false
+}

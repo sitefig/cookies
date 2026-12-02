@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "31240c7824f8c790f72f18f2a192eaf0b0e8293c4ac31d8759b05b2f176de46e",
+  "name": "hazelchat-forget",
+  "party": "first",
+  "purpose": {
+    "en": "Session storage flag without an identifier, set by the Hazelchat chat widget when the website's cookie banner refuses or withdraws consent, so that the next chat window forgets the conversation."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hazelchat",
+  "verified": false
+}

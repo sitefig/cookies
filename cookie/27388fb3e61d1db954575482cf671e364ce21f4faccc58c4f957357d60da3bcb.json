@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "365 days",
+  "id": "27388fb3e61d1db954575482cf671e364ce21f4faccc58c4f957357d60da3bcb",
+  "name": "_ALGOLIA",
+  "party": "first",
+  "purpose": {
+    "en": "Identifies users for your Search Analytics and Personalization."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Algolia",
+  "verified": false
+}

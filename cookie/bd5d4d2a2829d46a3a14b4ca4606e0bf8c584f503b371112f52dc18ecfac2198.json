@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "bd5d4d2a2829d46a3a14b4ca4606e0bf8c584f503b371112f52dc18ecfac2198",
+  "name": "ckies_necessary",
+  "party": "first",
+  "purpose": {
+    "en": "Confirms that other necessary cookies get set"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Jimdo",
+  "verified": false
+}

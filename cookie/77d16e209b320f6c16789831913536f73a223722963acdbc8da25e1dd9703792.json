@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "5 years",
+  "id": "77d16e209b320f6c16789831913536f73a223722963acdbc8da25e1dd9703792",
+  "name": "s_fid",
+  "party": "first",
+  "purpose": {
+    "en": "Alternative cookie with unique user ID / timestamp when the s_vi cookie can not be set for technical reasons"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

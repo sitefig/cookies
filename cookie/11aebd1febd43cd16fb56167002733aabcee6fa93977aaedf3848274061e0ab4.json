@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "11aebd1febd43cd16fb56167002733aabcee6fa93977aaedf3848274061e0ab4",
+  "name": "tz",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie allows us to customize timestamps to your time zone."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Github",
+  "verified": false
+}

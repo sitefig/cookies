@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "017d138f1f59812452f8d02548eab156055a4013fdb8bf5469a03dc23d406c90",
+  "name": "li_sugr",
+  "party": "first",
+  "purpose": {
+    "en": "Used to make a probabilistic match of a user's identity outside the Designated Countries"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

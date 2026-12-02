@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "95ccd41785f6dcb03a088f0147f50e054e9775cef5aa4ee9c5969c1c174a4d41",
+  "name": "KelkooID",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie identifies the user for statistics and ad retargeting."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Kelkoo",
+  "verified": false
+}

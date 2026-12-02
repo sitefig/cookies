@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "3a34e1feca3a2c3e8d8d13ffa2f3b8381d2ec84ba6ced7b532fdbd7ee8477ad9",
+  "name": "li_feed_xray",
+  "party": "third",
+  "purpose": {
+    "en": "Used to show new items in developer option 'Feed X-ray'"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

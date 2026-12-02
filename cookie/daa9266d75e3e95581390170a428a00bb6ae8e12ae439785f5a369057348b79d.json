@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "daa9266d75e3e95581390170a428a00bb6ae8e12ae439785f5a369057348b79d",
+  "name": "ablyft_exps",
+  "party": "first",
+  "purpose": {
+    "en": "Is set and updated when a visitor is bucketed into an experiment/variation."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ABlyft",
+  "verified": false
+}

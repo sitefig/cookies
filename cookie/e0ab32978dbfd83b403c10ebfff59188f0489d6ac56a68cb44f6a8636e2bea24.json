@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "e0ab32978dbfd83b403c10ebfff59188f0489d6ac56a68cb44f6a8636e2bea24",
+  "name": "trkCode",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used by LinkedIn to support the functionality of adding a panel invite labeled 'Follow Us'"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

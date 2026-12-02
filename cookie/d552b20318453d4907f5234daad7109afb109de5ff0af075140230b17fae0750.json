@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 minutes",
+  "id": "d552b20318453d4907f5234daad7109afb109de5ff0af075140230b17fae0750",
+  "name": "hs-messages-is-open",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to determine and save whether the chat widget is open for future visits."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "HubSpot",
+  "verified": false
+}

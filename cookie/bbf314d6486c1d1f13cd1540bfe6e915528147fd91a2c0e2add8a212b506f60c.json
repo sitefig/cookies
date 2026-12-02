@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "14 days",
+  "id": "bbf314d6486c1d1f13cd1540bfe6e915528147fd91a2c0e2add8a212b506f60c",
+  "name": "mc_landing_site",
+  "party": "first",
+  "purpose": {
+    "en": "Page visitor entered your site on"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Mailchimp",
+  "verified": false
+}

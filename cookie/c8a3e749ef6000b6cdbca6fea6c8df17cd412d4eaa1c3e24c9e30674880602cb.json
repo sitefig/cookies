@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 hour",
+  "id": "c8a3e749ef6000b6cdbca6fea6c8df17cd412d4eaa1c3e24c9e30674880602cb",
+  "name": "CAKEPHP",
+  "party": "first",
+  "purpose": {
+    "en": "A cookie controller used to manage other Cookies"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CakePHP",
+  "verified": false
+}

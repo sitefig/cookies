@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session",
+  "id": "ff63b1081d822838ae636e0a66044281251b63f916c052c0b5b94e1ca94177f9",
+  "name": "wisepops_session",
+  "party": "first",
+  "purpose": {
+    "en": "Stores data during the session to define the context in which the pop-ups are displayed to the visitor: date of browsing, pop-ups seen during session, number of pages seen during session."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wisepops",
+  "verified": false
+}

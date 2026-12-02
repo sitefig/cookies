@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "80c86656947d56ead88b0d3eb1d2ff17876f6cc5da0846771eab6e904abb59c6",
+  "name": "cognito.services.a",
+  "party": "first",
+  "purpose": {
+    "en": "We use cookies to identify the user session when users log in to use the Website. This cookie is required for the secure operation of our Services."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CognitoForms",
+  "verified": false
+}

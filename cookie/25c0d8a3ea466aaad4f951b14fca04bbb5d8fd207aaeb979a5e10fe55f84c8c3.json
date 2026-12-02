@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "10 years",
+  "id": "25c0d8a3ea466aaad4f951b14fca04bbb5d8fd207aaeb979a5e10fe55f84c8c3",
+  "name": "igodigitaltc2",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to capture customer behavior to improve the quality of the experience of our online customers, including enhanced browsing experiences. It expires after 10 years or upon the withdrawal of your consent."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

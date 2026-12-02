@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "da925b2f16cb8c85f0bba95fe2bac8635f715fb0c1a6d0d1c763fbe770463d34",
+  "name": "compass_sid",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to store Marfeel session id."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Marfeel",
+  "verified": false
+}

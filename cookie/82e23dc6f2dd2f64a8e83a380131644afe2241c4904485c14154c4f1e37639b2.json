@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "82e23dc6f2dd2f64a8e83a380131644afe2241c4904485c14154c4f1e37639b2",
+  "name": "__insp_slim",
+  "party": "third",
+  "purpose": {
+    "en": "Inspectlet uses cookies to keep track of session information. These cookies are needed to accurately understand how visitors are navigating the website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Inspectlet",
+  "verified": false
+}

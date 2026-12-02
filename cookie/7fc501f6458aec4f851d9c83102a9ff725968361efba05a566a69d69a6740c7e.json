@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "365 days",
+  "id": "7fc501f6458aec4f851d9c83102a9ff725968361efba05a566a69d69a6740c7e",
+  "name": "stg_global_opt_out",
+  "party": "first",
+  "purpose": {
+    "en": "Helps to turn off all tracking tags on sites that belong to one Piwik PRO account."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piwik",
+  "verified": false
+}

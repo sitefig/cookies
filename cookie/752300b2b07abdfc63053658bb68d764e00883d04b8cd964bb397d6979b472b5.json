@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "752300b2b07abdfc63053658bb68d764e00883d04b8cd964bb397d6979b472b5",
+  "name": "cookie-consent-io-timestamp*",
+  "party": "first",
+  "purpose": {
+    "en": "Registers user activity timestamp"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CookieConsent.io",
+  "verified": false
+}

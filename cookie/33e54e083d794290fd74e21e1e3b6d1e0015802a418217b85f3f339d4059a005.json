@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "33e54e083d794290fd74e21e1e3b6d1e0015802a418217b85f3f339d4059a005",
+  "name": "messagesUtk",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to recognize visitors who chat with you via the chatflows tool. If the visitor leaves your site before they're added as a contact, they will have this cookie associated with their browser."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "HubSpot",
+  "verified": false
+}

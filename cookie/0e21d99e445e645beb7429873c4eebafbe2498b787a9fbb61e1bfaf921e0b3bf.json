@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "180 days",
+  "id": "0e21d99e445e645beb7429873c4eebafbe2498b787a9fbb61e1bfaf921e0b3bf",
+  "name": "___m_rec",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to store data about recirculation module"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Marfeel",
+  "verified": false
+}

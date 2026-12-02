@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3650 days",
+  "id": "7e6917fce775e1ac81c9580ac947d95d2aee2fccefc339069f8b820a8ad4a629",
+  "name": "algoliasearch-client-js",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for search optimization"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Twitch",
+  "verified": false
+}

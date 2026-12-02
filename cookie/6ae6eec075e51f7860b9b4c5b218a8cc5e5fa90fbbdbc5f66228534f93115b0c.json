@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session",
+  "id": "6ae6eec075e51f7860b9b4c5b218a8cc5e5fa90fbbdbc5f66228534f93115b0c",
+  "name": "_cc_cc",
+  "party": "third",
+  "purpose": {
+    "en": "Collects anonymous statistical data related to the user's website visits, such as the number of visits, average time spent on the website and what pages have been loaded. The purpose is to segment the website's users according to factors such as demographics and geographical location, in order to enable media and marketing agencies to structure and understand their target groups to enable customised online advertising."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Lotame",
+  "verified": false
+}

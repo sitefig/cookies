@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "c98aef6c97881cdd8d32fa47b89ab94dd8c356f5e3244463dfeacb21fc1eb2a7",
+  "name": "cref",
+  "party": "third",
+  "purpose": {
+    "en": "Contains data on user navigation, interaction and time spent on the website and its sub-pages – This data is used to optimise the relevance of advertisements and for statistical purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Quantcast",
+  "verified": false
+}

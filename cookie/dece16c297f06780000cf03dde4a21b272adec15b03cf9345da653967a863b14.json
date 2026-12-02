@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "6 months",
+  "id": "dece16c297f06780000cf03dde4a21b272adec15b03cf9345da653967a863b14",
+  "name": "_rdlps_pp",
+  "party": "third",
+  "purpose": {
+    "en": "Do not require the same visitor to answer the same questions in a smart form."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "RD Station",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "100 days",
+  "id": "d44138df4a387ba60a340102b2af3a468b9e67d097ea580237ff17d3f868a337",
+  "name": "_vis_opt_exp_*",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is generated when a goal is created."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Visual Website Optimizer",
+  "verified": false
+}

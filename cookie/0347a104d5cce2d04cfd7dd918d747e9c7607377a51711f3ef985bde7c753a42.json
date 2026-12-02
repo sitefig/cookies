@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Unknown",
+  "id": "0347a104d5cce2d04cfd7dd918d747e9c7607377a51711f3ef985bde7c753a42",
+  "name": "ab._gd",
+  "party": "first",
+  "purpose": {
+    "en": "Temporarily created (and then deleted) to determine the root-level cookie domain, which allows the SDK to work properly across sub-domains."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Braze",
+  "verified": false
+}

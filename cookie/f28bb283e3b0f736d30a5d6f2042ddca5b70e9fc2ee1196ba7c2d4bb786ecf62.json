@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 weeks",
+  "id": "f28bb283e3b0f736d30a5d6f2042ddca5b70e9fc2ee1196ba7c2d4bb786ecf62",
+  "name": "DSID",
+  "party": "first",
+  "purpose": {
+    "en": "Identifies signed-in users on non-Google sites to respect ad personalization settings"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

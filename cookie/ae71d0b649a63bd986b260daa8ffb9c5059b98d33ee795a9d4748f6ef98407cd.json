@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "5 minutes",
+  "id": "ae71d0b649a63bd986b260daa8ffb9c5059b98d33ee795a9d4748f6ef98407cd",
+  "name": "profile_preview_token",
+  "party": "third",
+  "purpose": {
+    "en": "Used in connection with checkout."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Shopify.com",
+  "verified": false
+}

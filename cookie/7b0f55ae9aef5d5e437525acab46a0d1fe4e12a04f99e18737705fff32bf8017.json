@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "Session",
+  "id": "7b0f55ae9aef5d5e437525acab46a0d1fe4e12a04f99e18737705fff32bf8017",
+  "name": "INDEED_CSRF_TOKEN",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used by Cloudflare to identify trusted web traffic."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Indeed",
+  "verified": false
+}

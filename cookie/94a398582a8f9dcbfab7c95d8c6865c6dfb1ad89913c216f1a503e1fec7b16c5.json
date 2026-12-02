@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3 years",
+  "id": "94a398582a8f9dcbfab7c95d8c6865c6dfb1ad89913c216f1a503e1fec7b16c5",
+  "name": "__lc_cst",
+  "party": "third",
+  "purpose": {
+    "en": "Necessary for the functionality of the website's chat-box function."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Livechat",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "d1dd892231bc19d10e2fc5bbe726b73e4a4c88022bde345ce5f0897fe8076cc8",
+  "name": "__Secure-1PAPISID",
+  "party": "third",
+  "purpose": {
+    "en": "Targeting cookie. Used to create a user profile and display relevant and personalised Google Ads to the user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

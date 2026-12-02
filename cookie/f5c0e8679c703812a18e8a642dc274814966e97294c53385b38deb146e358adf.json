@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 month",
+  "id": "f5c0e8679c703812a18e8a642dc274814966e97294c53385b38deb146e358adf",
+  "name": "woocommerce_dismissed_suggestions__*",
+  "party": "first",
+  "purpose": {
+    "en": "Count of suggestion dismissals, if enabled."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WooCommerce",
+  "verified": false
+}

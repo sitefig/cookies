@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "983e8950827d472185167bf08f4acb3df9e1a5ed268c093bca5c3b48eba08f3d",
+  "name": "usprivacy",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores the US privacy string."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "PrivacyPillar",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "19864dc2a320c4f03db0403f512a19ac6e504dc151dd3389ce429568599dcdf9",
+  "name": "_mailmunch_visitor_id",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is set by MailMunch which is email collection and email marketing platform."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "MailMunch",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "1f1388f729b5ba9fda79accfb404bfdb9aac30d201b0ced811f19dc89cb29be8",
+  "name": "__Host-3PLSID",
+  "party": "third",
+  "purpose": {
+    "en": "Used to sign in with Google account."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "11 months",
+  "id": "701977916157b6e5398f07ddd825b6c997f3626642d1af1ce61fdbb5a0c0cce4",
+  "name": "cookielawinfo-checkbox-others",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category 'Other'."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CookieYes",
+  "verified": false
+}

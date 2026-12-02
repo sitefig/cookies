@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "8 hours",
+  "id": "12a56ea863b9d8e6d5fb3732cd47f1385adc86ca91f44e2d4381de2f58172f00",
+  "name": "zendesk_thirdparty_test",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores account ID, route for internal service calls and the cross-site request forgery token."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zendesk",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "100 years",
+  "id": "c1817595db3c4bbc81e593ab3c57cce55313013ad895aae46e73bec53cb8501d",
+  "name": "waveUserPrefFinderListView",
+  "party": "first",
+  "purpose": {
+    "en": "Preference for displaying list views in CRM Analytics."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

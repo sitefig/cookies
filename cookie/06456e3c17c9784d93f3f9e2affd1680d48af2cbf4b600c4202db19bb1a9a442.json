@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "06456e3c17c9784d93f3f9e2affd1680d48af2cbf4b600c4202db19bb1a9a442",
+  "name": "SnapABugVisit",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is associated with live chat software from SnapEngage. It identifies a new user session."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SnapEngage",
+  "verified": false
+}

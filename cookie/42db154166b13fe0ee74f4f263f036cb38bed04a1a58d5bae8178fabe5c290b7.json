@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "42db154166b13fe0ee74f4f263f036cb38bed04a1a58d5bae8178fabe5c290b7",
+  "name": "csssid_Client",
+  "party": "first",
+  "purpose": {
+    "en": "Enables user switching."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

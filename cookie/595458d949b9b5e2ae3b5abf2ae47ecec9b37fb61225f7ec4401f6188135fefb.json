@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "session",
+  "id": "595458d949b9b5e2ae3b5abf2ae47ecec9b37fb61225f7ec4401f6188135fefb",
+  "name": "sbjs_migrations",
+  "party": "first",
+  "purpose": {
+    "en": "Technical data to help with migrations between different versions of the tracking feature"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WooCommerce",
+  "verified": false
+}

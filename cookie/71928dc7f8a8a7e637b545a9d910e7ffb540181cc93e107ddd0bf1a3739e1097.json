@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "71928dc7f8a8a7e637b545a9d910e7ffb540181cc93e107ddd0bf1a3739e1097",
+  "name": "li_alerts",
+  "party": "third",
+  "purpose": {
+    "en": "Used to track impressions of LinkedIn alerts, such as the Cookie Banner and to implement cool off periods for display of alerts"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

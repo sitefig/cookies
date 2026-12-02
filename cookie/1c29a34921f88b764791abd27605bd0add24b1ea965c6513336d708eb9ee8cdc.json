@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "29 days",
+  "id": "1c29a34921f88b764791abd27605bd0add24b1ea965c6513336d708eb9ee8cdc",
+  "name": "HAPLB5S",
+  "party": "third",
+  "purpose": {
+    "en": "Used to track visitors on multiple websites, in order to present relevant advertisement based on the visitor's preferences."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Sonobi",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "180 days",
+  "id": "9c844717aa8098b204b20bd300cb63a18da5adfbd85dd16d57f3d3f8b188fd94",
+  "name": "dpm",
+  "party": "first",
+  "purpose": {
+    "en": "DPM is an abbreviation for Data Provider Match. It tells internal, Adobe systems that a call from Audience Manager or the Adobe Experience Cloud ID Service is passing in customer data for synchronization or requesting an ID."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

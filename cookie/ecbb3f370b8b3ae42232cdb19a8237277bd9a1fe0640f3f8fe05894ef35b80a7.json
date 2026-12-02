@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "ecbb3f370b8b3ae42232cdb19a8237277bd9a1fe0640f3f8fe05894ef35b80a7",
+  "name": "__qca",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is set by Quantcast, who present targeted advertising. Stores browser and HTTP request information."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Quantcast",
+  "verified": false
+}

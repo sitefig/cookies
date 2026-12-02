@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "d05b77f108bc8c95e2cdb960a2ef1b071088a21f3f53e9d1c46bc4977ef9ac34",
+  "name": "SSSC",
+  "party": "first",
+  "purpose": {
+    "en": "A session-only cookie used to send the user's Campaign assignment information to the backend webserver."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SiteSpect",
+  "verified": false
+}

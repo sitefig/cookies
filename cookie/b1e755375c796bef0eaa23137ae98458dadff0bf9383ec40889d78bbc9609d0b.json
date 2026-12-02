@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "b1e755375c796bef0eaa23137ae98458dadff0bf9383ec40889d78bbc9609d0b",
+  "name": "spbc_firewall_pass_key",
+  "party": "first",
+  "purpose": {
+    "en": "The flag defines if the Security Firewall was passed."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CleanTalk",
+  "verified": false
+}

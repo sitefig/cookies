@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "7d51a6c52e200440872da56f615c77a683ae3571e958da4b9dfb02cf87c889b7",
+  "name": "swym-weml",
+  "party": "first",
+  "purpose": {
+    "en": "Related to user’s email address for Swym apps"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Swym",
+  "verified": false
+}

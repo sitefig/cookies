@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "7b2774f20ea69e399ee94f436dabd75459280c6876e0b5f4fceb5b9078185b95",
+  "name": "zuc",
+  "party": "third",
+  "purpose": {
+    "en": "User Identification"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zeotap",
+  "verified": false
+}

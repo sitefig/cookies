@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "bf243be851018a2417978d5096e81e9942e53167bbe3d87da7cef30b91ecd6ea",
+  "name": "MSPTC",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie registers data on the visitor. The information is used to optimize advertisement relevance."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

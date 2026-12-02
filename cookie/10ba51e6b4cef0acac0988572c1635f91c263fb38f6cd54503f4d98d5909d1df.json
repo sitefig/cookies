@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "10ba51e6b4cef0acac0988572c1635f91c263fb38f6cd54503f4d98d5909d1df",
+  "name": "at_check",
+  "party": "first",
+  "purpose": {
+    "en": "A simple test value used to determine if a visitor supports cookies. Set each time a visitor requests a page."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

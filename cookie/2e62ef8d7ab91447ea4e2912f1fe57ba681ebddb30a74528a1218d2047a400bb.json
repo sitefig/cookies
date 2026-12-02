@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "2e62ef8d7ab91447ea4e2912f1fe57ba681ebddb30a74528a1218d2047a400bb",
+  "name": "private_content_version",
+  "party": "first",
+  "purpose": {
+    "en": "Appends a random, unique number and time to pages with customer content to prevent them from being cached on the server."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

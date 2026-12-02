@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Varies",
+  "id": "fc677f0e9f089d83583c5e8397e6b17b90f1e78d53dbbb50530f423e2af676eb",
+  "name": "_fathom*",
+  "party": "first",
+  "purpose": {
+    "en": "Privacy-focused simple website analytics with minimal data collection."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Conva Ventures Inc",
+  "verified": false
+}

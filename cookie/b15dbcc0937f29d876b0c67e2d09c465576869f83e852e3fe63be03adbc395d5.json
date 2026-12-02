@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 days",
+  "id": "b15dbcc0937f29d876b0c67e2d09c465576869f83e852e3fe63be03adbc395d5",
+  "name": "v_usr",
+  "party": "third",
+  "purpose": {
+    "en": "Collects data about the user's visit to the site, such as the number of returning visits and which pages are read. The purpose is to deliver targeted ads."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "E-volution.ai",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "2 years",
+  "id": "83f00a6175293795e8bed7f099ffc146cb88c9e37477f09fa89366494778fae9",
+  "name": "s_vi*",
+  "party": "third",
+  "purpose": {
+    "en": "Contains a unique ID to identify a user"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

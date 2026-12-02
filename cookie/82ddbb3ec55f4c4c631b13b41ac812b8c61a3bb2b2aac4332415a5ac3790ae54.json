@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "82ddbb3ec55f4c4c631b13b41ac812b8c61a3bb2b2aac4332415a5ac3790ae54",
+  "name": "rl_group_id",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the user group ID set via the group API. All the subsequent group event payloads will contain this data unless cleared from the storage."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Rudderstack",
+  "verified": false
+}

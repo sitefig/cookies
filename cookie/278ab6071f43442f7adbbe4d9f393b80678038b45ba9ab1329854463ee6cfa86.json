@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1095 Days",
+  "id": "278ab6071f43442f7adbbe4d9f393b80678038b45ba9ab1329854463ee6cfa86",
+  "name": "permutive-id",
+  "party": "first",
+  "purpose": {
+    "en": "This ID is the same within a domain (not publisher-specific). The Permutive ID exists in all environments, including 3P cookie-blocked environments like Safari and Firefox. The ID is persistent for a user as long as the local storage isn’t refreshed on the user's device."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Permutive",
+  "verified": false
+}

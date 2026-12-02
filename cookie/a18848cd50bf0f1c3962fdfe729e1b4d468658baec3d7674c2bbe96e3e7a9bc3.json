@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Varies",
+  "id": "a18848cd50bf0f1c3962fdfe729e1b4d468658baec3d7674c2bbe96e3e7a9bc3",
+  "name": "__next_*",
+  "party": "first",
+  "purpose": {
+    "en": "Next.js framework cookies for routing and user preferences."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Vercel",
+  "verified": false
+}

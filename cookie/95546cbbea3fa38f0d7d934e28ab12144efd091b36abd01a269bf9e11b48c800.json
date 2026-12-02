@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "95546cbbea3fa38f0d7d934e28ab12144efd091b36abd01a269bf9e11b48c800",
+  "name": "FedAuth",
+  "party": "first",
+  "purpose": {
+    "en": "For the SharePoint connector, used to authenticate to the top-level site in SharePoint."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

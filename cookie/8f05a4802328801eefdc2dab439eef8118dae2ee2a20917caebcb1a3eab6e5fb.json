@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "24 hours",
+  "id": "8f05a4802328801eefdc2dab439eef8118dae2ee2a20917caebcb1a3eab6e5fb",
+  "name": "_gat_pro",
+  "party": "third",
+  "purpose": {
+    "en": "Allows Snapwidget to offer anonymous analytics about how the visitors are using your widgets"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Snapwidget",
+  "verified": false
+}

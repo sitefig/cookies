@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "9c7229e2f08088aaf0d4af33a0b9bb1ffee7c62bc1f8f0ce76e5e5408f708f2c",
+  "name": "client-session-bind",
+  "party": "first",
+  "purpose": {
+    "en": "Cookie for API protection"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wix.com",
+  "verified": false
+}

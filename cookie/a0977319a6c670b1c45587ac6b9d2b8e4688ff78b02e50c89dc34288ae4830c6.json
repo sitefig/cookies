@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "a0977319a6c670b1c45587ac6b9d2b8e4688ff78b02e50c89dc34288ae4830c6",
+  "name": "is_gdpr",
+  "party": "third",
+  "purpose": {
+    "en": "Detecting users from regions where the General Data Protection Regulation (GDPR) applies"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yandex",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "180 days",
+  "id": "20921995061fc1181343c2a74ca1337cc16dcd870b37e5396665456f7f1cb0f8",
+  "name": "loginnotify_prevlogins",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie verifies that you are logging in from a known device. This affects the threshold for how many unsuccessful login attempts trigger a notification to the user.."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wikipedia",
+  "verified": false
+}

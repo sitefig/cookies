@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "261ebc4382ac3cd8c5eb57575ec530f30c26d9a079505a23750db042074be89d",
+  "name": "_curtime",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie stores the current timestamp."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pubmatic",
+  "verified": false
+}

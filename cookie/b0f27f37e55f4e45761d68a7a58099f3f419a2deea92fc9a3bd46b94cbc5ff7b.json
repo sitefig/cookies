@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 Days",
+  "id": "b0f27f37e55f4e45761d68a7a58099f3f419a2deea92fc9a3bd46b94cbc5ff7b",
+  "name": "_dy_toffset",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie validates the user's clock drift (for computers that don't sync their clock with the internet)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynamic Yield",
+  "verified": false
+}

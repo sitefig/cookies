@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "90 days",
+  "id": "bc81d2dae9dc55157b0bd8f7eb60a5ce5ba2bb3093f162b9b88e1ecdf36ed495",
+  "name": "sso_user",
+  "party": "first",
+  "purpose": {
+    "en": "Determines if certain Enterprise respondents are authenticated if an account holder requires respondents to authenticate."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SurveyMonkey",
+  "verified": false
+}

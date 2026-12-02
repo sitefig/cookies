@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 minutes",
+  "id": "5420c235084df53b1ca1a570f50feda73f3fa16c0f2b60d6fe2fed421de31776",
+  "name": "sharing_*",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie stores the shared item code"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Crazy Egg",
+  "verified": false
+}

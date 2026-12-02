@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "984833500564d47b13abb085fd63ae4f24aae39b66d69925cb8fb41ef779a19f",
+  "name": "__gpi_optout",
+  "party": "first",
+  "purpose": {
+    "en": "Collects information on user behaviour on multiple websites. This information is used in order to optimize the relevance of advertisement on the website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

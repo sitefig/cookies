@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "6b6c95f578ba39452e6a6b61fc78716a1dbcd61e8260b169b699e69e4f5f1550",
+  "name": "sc_at",
+  "party": "third",
+  "purpose": {
+    "en": "Used to identify a visitor across multiple domains."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Snapchat",
+  "verified": false
+}

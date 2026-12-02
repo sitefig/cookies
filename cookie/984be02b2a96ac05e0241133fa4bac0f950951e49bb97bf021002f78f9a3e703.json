@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 days",
+  "id": "984be02b2a96ac05e0241133fa4bac0f950951e49bb97bf021002f78f9a3e703",
+  "name": "univ_id",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie collects information about the visitor for the purpose of serving advertisements."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "OpenX",
+  "verified": false
+}

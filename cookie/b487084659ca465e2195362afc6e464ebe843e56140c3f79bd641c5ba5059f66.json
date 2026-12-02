@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "14 days",
+  "id": "b487084659ca465e2195362afc6e464ebe843e56140c3f79bd641c5ba5059f66",
+  "name": "arcki2_adform",
+  "party": "third",
+  "purpose": {
+    "en": "Presents the user with relevant content and advertisement. The service is provided by third-party advertisement hubs, which facilitate real-time bidding for advertisers."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Audrte",
+  "verified": false
+}

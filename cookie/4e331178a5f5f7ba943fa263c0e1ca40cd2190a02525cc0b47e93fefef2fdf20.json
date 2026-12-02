@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "29 days",
+  "id": "4e331178a5f5f7ba943fa263c0e1ca40cd2190a02525cc0b47e93fefef2fdf20",
+  "name": "ac_enable_tracking",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is associated with Active Campaign and is set to confirm that tracking has been enabled for the website. Tracking is used to create reports of our web traffic and improve the user experience of the website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Active Campaign",
+  "verified": false
+}

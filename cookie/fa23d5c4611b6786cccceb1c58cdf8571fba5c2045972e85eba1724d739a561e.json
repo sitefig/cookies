@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "fa23d5c4611b6786cccceb1c58cdf8571fba5c2045972e85eba1724d739a561e",
+  "name": "_KnowledgePageFilter*",
+  "party": "first",
+  "purpose": {
+    "en": "In Salesforce Classic, used to remember the last user selection for the data category filter in Knowledge."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

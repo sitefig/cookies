@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "90 days",
+  "id": "ad901530ce14045220a81661aa6b6e1a9675b72877ad68d747e4951feffeba62",
+  "name": "recent_history",
+  "party": "third",
+  "purpose": {
+    "en": "Used to remember URLs visited by the guest to show the pages back where they left off"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

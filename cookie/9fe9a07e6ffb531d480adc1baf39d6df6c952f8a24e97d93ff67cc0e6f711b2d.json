@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 day",
+  "id": "9fe9a07e6ffb531d480adc1baf39d6df6c952f8a24e97d93ff67cc0e6f711b2d",
+  "name": "client_bslstsid",
+  "party": "first",
+  "purpose": {
+    "en": "Unique identifier of the user session."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Beslist.nl",
+  "verified": false
+}

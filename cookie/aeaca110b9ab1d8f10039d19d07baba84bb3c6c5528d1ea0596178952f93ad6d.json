@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "aeaca110b9ab1d8f10039d19d07baba84bb3c6c5528d1ea0596178952f93ad6d",
+  "name": "personalization_id",
+  "party": "third",
+  "purpose": {
+    "en": "Unique value with which users can be identified by X. Collected information is used to be personalize X services, including X trends, stories, ads and suggestions."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "X",
+  "verified": false
+}

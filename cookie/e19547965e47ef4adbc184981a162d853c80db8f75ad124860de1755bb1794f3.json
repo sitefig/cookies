@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "e19547965e47ef4adbc184981a162d853c80db8f75ad124860de1755bb1794f3",
+  "name": "__AntiXsrfToken",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to prevent Cross-site request forgery (often abbreviated as CSRF) attacks of the website. CSRF attacks exploit the trust that a site has in a user's browser."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

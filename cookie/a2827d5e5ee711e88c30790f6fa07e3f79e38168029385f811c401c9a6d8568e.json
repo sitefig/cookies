@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "6 months",
+  "id": "a2827d5e5ee711e88c30790f6fa07e3f79e38168029385f811c401c9a6d8568e",
+  "name": "codexUserId",
+  "party": "first",
+  "purpose": {
+    "en": "Used to check whether the current visitor is a logged-in WordPress.org user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

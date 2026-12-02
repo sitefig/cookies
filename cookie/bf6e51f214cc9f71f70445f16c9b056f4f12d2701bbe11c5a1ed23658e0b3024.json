@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session",
+  "id": "bf6e51f214cc9f71f70445f16c9b056f4f12d2701bbe11c5a1ed23658e0b3024",
+  "name": "__hssrc",
+  "party": "third",
+  "purpose": {
+    "en": "Whenever HubSpot changes the session cookie, this cookie is also set to determine if the visitor has restarted their browser."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "HubSpot",
+  "verified": false
+}

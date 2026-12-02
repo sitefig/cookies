@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "2 years",
+  "id": "ab338f28e454d2e566b120696c7fd4bf001b6408c1ac3740bcd8406686aa0e5a",
+  "name": "TATravelInfo",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to track visitors across websites to build a profile of search and browsing history."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Tripadvisor",
+  "verified": false
+}

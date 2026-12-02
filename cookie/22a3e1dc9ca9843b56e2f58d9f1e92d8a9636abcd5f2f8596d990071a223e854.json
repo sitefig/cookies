@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 days",
+  "id": "22a3e1dc9ca9843b56e2f58d9f1e92d8a9636abcd5f2f8596d990071a223e854",
+  "name": "Pwb",
+  "party": "third",
+  "purpose": {
+    "en": "Allows for the display of ads in the correct format based on browser, screen size, and OS."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Equativ.com",
+  "verified": false
+}

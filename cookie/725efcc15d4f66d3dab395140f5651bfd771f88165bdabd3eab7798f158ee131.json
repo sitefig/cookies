@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Session",
+  "id": "725efcc15d4f66d3dab395140f5651bfd771f88165bdabd3eab7798f158ee131",
+  "name": "_sp_root_domain_test_",
+  "party": "first",
+  "purpose": {
+    "en": "Checks the site's main domain. Does not store data."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "RD Station",
+  "verified": false
+}

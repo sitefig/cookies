@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "6 months",
+  "id": "ef69cb270002c7e5fb3d73644a0e176c3365b44f510e2d2cba7933ff28490238",
+  "name": "CookieScriptConsent",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used by Cookie-Script.com service to remember visitor cookie consent preferences. It is necessary for Cookie-Script.com cookie banner to work properly."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Cookie Script",
+  "verified": false
+}

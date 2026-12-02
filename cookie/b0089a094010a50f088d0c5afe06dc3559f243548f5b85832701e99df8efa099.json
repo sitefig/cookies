@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "5 seconds",
+  "id": "b0089a094010a50f088d0c5afe06dc3559f243548f5b85832701e99df8efa099",
+  "name": "denial-client-ip",
+  "party": "third",
+  "purpose": {
+    "en": "Stores user IP address for anti-scraping and DOS prevention"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

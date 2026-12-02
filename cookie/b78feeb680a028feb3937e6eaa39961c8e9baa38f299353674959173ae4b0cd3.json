@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "b78feeb680a028feb3937e6eaa39961c8e9baa38f299353674959173ae4b0cd3",
+  "name": "_gig_APIProxy_enabled",
+  "party": "first",
+  "purpose": {
+    "en": "Used to indicate whether to use APIProxy or not."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

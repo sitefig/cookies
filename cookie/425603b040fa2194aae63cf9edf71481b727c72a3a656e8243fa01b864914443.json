@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 days",
+  "id": "425603b040fa2194aae63cf9edf71481b727c72a3a656e8243fa01b864914443",
+  "name": "_chartbeat*",
+  "party": "first",
+  "purpose": {
+    "en": "Cookie is used to register if a person has visited the domain before (to calculate new vs returning users)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Chartbeat",
+  "verified": false
+}

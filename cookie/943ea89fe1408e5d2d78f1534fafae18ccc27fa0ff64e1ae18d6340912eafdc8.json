@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Unknown",
+  "id": "943ea89fe1408e5d2d78f1534fafae18ccc27fa0ff64e1ae18d6340912eafdc8",
+  "name": "ezoawesome_*",
+  "party": "first",
+  "purpose": {
+    "en": "Used for fraud and invalid activity detection."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Ezoic",
+  "verified": false
+}

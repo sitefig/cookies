@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "c50a573c5691eb7e63fcec5bdccb0e9b677dd8ecc8c0dda51bbc19d3d1202e08",
+  "name": "wp_lang",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the user's language preference in WordPress admin panel."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "9c4d0092d07b6ba059f8cb27d6dfe0644c5f739d3375894dd57ac2408259ae82",
+  "name": "hjViewportId",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores user viewport details such as size and dimensions."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

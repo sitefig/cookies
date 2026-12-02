@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "e5d8df7fbb35bfe2783d51c1fb8024e38215a3a8c8edecd50e728325434a3912",
+  "name": "COOKIELAW_STATS",
+  "party": "first",
+  "purpose": {
+    "en": "Keeps track of whether analytics cookies are allowed"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Lightspeed",
+  "verified": false
+}

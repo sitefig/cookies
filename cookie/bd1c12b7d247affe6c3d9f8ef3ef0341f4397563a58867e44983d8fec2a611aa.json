@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "bd1c12b7d247affe6c3d9f8ef3ef0341f4397563a58867e44983d8fec2a611aa",
+  "name": "stg_utm_campaign",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the name of the campaign that directed the visitor to your site."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piwik",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "dd1a5e192e1620d8fd3ed378a411c7026df25a1fc1690d5ab752a33cc888cee6",
+  "name": "KADUSERCOOKIE",
+  "party": "third",
+  "purpose": {
+    "en": "PubMatic UserId. this identifier to identify each user uniquely. Some of the uses of this anonymous identifier are to support frequency capping, perform UID sync ups with DSP's, DMP's. DMP's / DP's push audicne data against this ID. API publishers sends this ID while making API requests to PubMatic AdServer. UAS Ad Engine also uses this cookie for FCAP purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "PubMatic",
+  "verified": false
+}

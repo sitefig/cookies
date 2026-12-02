@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "2e442ecf136970276813bb089ce164f7396d02bc28516f1875c24adaac240430",
+  "name": "n360-smilewanted",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on Smilewanted by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

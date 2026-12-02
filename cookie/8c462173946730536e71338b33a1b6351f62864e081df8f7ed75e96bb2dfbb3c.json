@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "8c462173946730536e71338b33a1b6351f62864e081df8f7ed75e96bb2dfbb3c",
+  "name": "mics_vid",
+  "party": "third",
+  "purpose": {
+    "en": "This Cookie is required by mediarithmics third-party cookie identifier"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Mediarithmics",
+  "verified": false
+}

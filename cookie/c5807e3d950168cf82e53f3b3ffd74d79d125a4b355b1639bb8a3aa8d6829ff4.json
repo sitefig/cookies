@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "c5807e3d950168cf82e53f3b3ffd74d79d125a4b355b1639bb8a3aa8d6829ff4",
+  "name": "_cfuvid",
+  "party": "first",
+  "purpose": {
+    "en": "The _cfuvid cookie is only set when a site uses this option in a Rate Limiting Rule, and is only used to allow the Cloudflare WAF to distinguish individual users who share the same IP address."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Cloudflare",
+  "verified": false
+}

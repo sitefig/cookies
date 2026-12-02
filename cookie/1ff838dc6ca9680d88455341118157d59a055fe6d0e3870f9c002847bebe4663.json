@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "1ff838dc6ca9680d88455341118157d59a055fe6d0e3870f9c002847bebe4663",
+  "name": "VID",
+  "party": "third",
+  "purpose": {
+    "en": "ID associated with a visitor to a LinkedIn microsite which is used to determine conversions for lead gen purposes"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "7c4f3471a60a7d6821760b47b00c838ad8d447630b0f9ea3f91cfc4af2ad3de0",
+  "name": "REPID_*",
+  "party": "first",
+  "purpose": {
+    "en": "Used to track the current page of the respondent in a multi-page survey. If the respondent leaves the survey, it enables the respondent to resume on the page they were last on."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SurveyMonkey",
+  "verified": false
+}

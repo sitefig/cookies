@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "308e61cdbcfcd7cf0b4fcec43574e18fffe70ab4d2cc7a29123195699ed9d5f9",
+  "name": "gid",
+  "party": "third",
+  "purpose": {
+    "en": "Global unique ID cross domains associated with an end-user"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Equativ.com",
+  "verified": false
+}

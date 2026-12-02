@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 Weeks",
+  "id": "4c3b07f1986f0bb6e070b3e9f583fac807ea884d3fc8a2a5e3b3e9d538e0e05c",
+  "name": "user_session",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to log you in."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Github",
+  "verified": false
+}

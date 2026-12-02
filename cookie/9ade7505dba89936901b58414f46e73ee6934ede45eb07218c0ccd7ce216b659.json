@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 Year",
+  "id": "9ade7505dba89936901b58414f46e73ee6934ede45eb07218c0ccd7ce216b659",
+  "name": "ptrpp",
+  "party": "third",
+  "purpose": {
+    "en": "We use a cookie to create a unique ID for you. This allows advertisers (not affiliated with us) to show you relevant ads. Advertisers use platforms that connect them with potential customers in real-time."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yieldmo",
+  "verified": false
+}

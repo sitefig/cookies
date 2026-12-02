@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "4064e26ea50ddd02750956320d528ad64ed30e6665e36a336480bf4187794303",
+  "name": "last_visited_store",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie keeps track of the last website you visited. This is necessary to enable the correct language on the website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

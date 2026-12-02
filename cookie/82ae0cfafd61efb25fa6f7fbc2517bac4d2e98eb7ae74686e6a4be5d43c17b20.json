@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "82ae0cfafd61efb25fa6f7fbc2517bac4d2e98eb7ae74686e6a4be5d43c17b20",
+  "name": "ToptOut",
+  "party": "third",
+  "purpose": {
+    "en": "Records your decision not to receive interest-based advertising delivered by Microsoft."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

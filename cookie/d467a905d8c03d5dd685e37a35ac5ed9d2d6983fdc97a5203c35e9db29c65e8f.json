@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "45 days",
+  "id": "d467a905d8c03d5dd685e37a35ac5ed9d2d6983fdc97a5203c35e9db29c65e8f",
+  "name": "GRV_BHV_IDCC*",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to store the user's geographical location"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Groovinads",
+  "verified": false
+}

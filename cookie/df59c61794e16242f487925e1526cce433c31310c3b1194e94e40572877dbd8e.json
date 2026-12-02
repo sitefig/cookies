@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "df59c61794e16242f487925e1526cce433c31310c3b1194e94e40572877dbd8e",
+  "name": "MONITOR_WEB_ID",
+  "party": "third",
+  "purpose": {
+    "en": "Used by the social networking service, TikTok, for tracking the use of embedded services."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "TikTok",
+  "verified": false
+}

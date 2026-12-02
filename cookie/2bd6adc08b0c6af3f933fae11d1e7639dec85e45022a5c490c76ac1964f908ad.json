@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "2bd6adc08b0c6af3f933fae11d1e7639dec85e45022a5c490c76ac1964f908ad",
+  "name": "_gcl_dc",
+  "party": "first",
+  "purpose": {
+    "en": "Used by Google AdSense for experimenting with advertisement efficiency across websites using their services."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

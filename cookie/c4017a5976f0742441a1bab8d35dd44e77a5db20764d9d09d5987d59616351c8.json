@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "c4017a5976f0742441a1bab8d35dd44e77a5db20764d9d09d5987d59616351c8",
+  "name": "BrowserId_sec",
+  "party": "third",
+  "purpose": {
+    "en": "Used to log secure browser sessions/visits for internal-only product analytics."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

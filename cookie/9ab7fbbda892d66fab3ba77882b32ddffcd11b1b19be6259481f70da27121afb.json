@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "9ab7fbbda892d66fab3ba77882b32ddffcd11b1b19be6259481f70da27121afb",
+  "name": "CAID",
+  "party": "first",
+  "purpose": {
+    "en": "The CAID is the user identifier for cookie 1st"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 years",
+  "id": "6647dfa493bcb56397cdb580e39eb38e1721f02a925c981ea4f6bef29ffac2bf",
+  "name": "SSLB",
+  "party": "first",
+  "purpose": {
+    "en": "Indicates to a downstream load balancer that subsequent requests by a user should be routed to or away from SiteSpect, depending on the cookie's value."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SiteSpect",
+  "verified": false
+}

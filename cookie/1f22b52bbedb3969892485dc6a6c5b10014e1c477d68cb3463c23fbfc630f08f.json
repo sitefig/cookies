@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "1f22b52bbedb3969892485dc6a6c5b10014e1c477d68cb3463c23fbfc630f08f",
+  "name": "pc-unit",
+  "party": "first",
+  "purpose": {
+    "en": "Sets a preference for displaying platform cache units to either MB or KB."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

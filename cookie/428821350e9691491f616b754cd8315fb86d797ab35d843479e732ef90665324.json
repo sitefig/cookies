@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "60 Days",
+  "id": "428821350e9691491f616b754cd8315fb86d797ab35d843479e732ef90665324",
+  "name": "login",
+  "party": "first",
+  "purpose": {
+    "en": "If the user’s session has expired, used to fetch the username and populate it on the main login page when using the process builder app."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

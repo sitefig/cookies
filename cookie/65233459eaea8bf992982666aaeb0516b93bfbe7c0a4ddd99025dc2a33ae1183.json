@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "65233459eaea8bf992982666aaeb0516b93bfbe7c0a4ddd99025dc2a33ae1183",
+  "name": "AMP_MKTG_*",
+  "party": "third",
+  "purpose": {
+    "en": "Registers statistical data on users' behaviour on the website. Used for internal analytics by the website operator."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Amplitude",
+  "verified": false
+}

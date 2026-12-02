@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "",
+  "id": "bc74d429ba9cfdd502d5f9198b21d27711c23bccb51461ad75062c3ce5160719",
+  "name": "_hjLocalStorageTest",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to check if the Hotjar Tracking Script can use local storage. If it can, a value of 1 is set in this cookie. The data stored in_hjLocalStorageTest has no expiration time, but it is deleted immediately after creating it so the expected storage time is under 100ms."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

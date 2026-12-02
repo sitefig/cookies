@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 day",
+  "id": "e6f5a1c675f078b3ba3b7de18576c9b0ba3df9a435c429ddbf92fdc37d074bbb",
+  "name": "pvc_visits[0]",
+  "party": "first",
+  "purpose": {
+    "en": "It counts the number of visits to a post. The cookie is used to prevent repeat views of a post by a visitor."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Postviewscounter",
+  "verified": false
+}

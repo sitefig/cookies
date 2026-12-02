@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "31173217ed6bf07d6d0001ea4ddc30ed05f3f5892ed4cf56e8aeb3ac19ecd945",
+  "name": "JSESSIO",
+  "party": "first",
+  "purpose": {
+    "en": "JSESSIO is a platform session cookie and is used by sites with JavaServer Pages (JSP). The cookie is used to maintain an anonymous user session by the server."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Oracle",
+  "verified": false
+}

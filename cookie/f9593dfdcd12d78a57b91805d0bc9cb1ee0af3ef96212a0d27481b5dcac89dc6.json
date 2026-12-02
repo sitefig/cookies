@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "f9593dfdcd12d78a57b91805d0bc9cb1ee0af3ef96212a0d27481b5dcac89dc6",
+  "name": "nlbi_*",
+  "party": "first",
+  "purpose": {
+    "en": "Incapsula DDoS Protection and Web Application Firewall: Load balancing cookie. To ensure requests by a client are sent to the same origin server."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Imperva",
+  "verified": false
+}

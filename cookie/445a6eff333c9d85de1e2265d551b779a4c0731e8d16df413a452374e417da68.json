@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "15 minutes",
+  "id": "445a6eff333c9d85de1e2265d551b779a4c0731e8d16df413a452374e417da68",
+  "name": "_splunk_rum_sid",
+  "party": "first",
+  "purpose": {
+    "en": "This is a site observability cookie that identifies/monitors site issues."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SurveyMonkey",
+  "verified": false
+}

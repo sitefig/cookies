@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "14 days",
+  "id": "40c1114e2b33250c6b76e642bccd1f3d69d9350b55bf68a72890fcbc71a42f61",
+  "name": "__uir_mm",
+  "party": "third",
+  "purpose": {
+    "en": "These cookies are used to deliver adverts more relevant to you and your interests. They are also used to limit the number of times you see an advertisement as well as help measure the effectiveness of the advertising campaign."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Sonobi",
+  "verified": false
+}

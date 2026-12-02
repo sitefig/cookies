@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "291bb3c7f124c7e8ad86cb1fbaec6d044d0d27b825a9a868b1a65d6a202b5aa8",
+  "name": "jetpackState",
+  "party": "first",
+  "purpose": {
+    "en": "Used for maintaining Jetpack State"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 years",
+  "id": "fc44f9fc12b5ffd8ce9855a711d70661bbe90be65b42335506662aea22470fe2",
+  "name": "hs_langswitcher_choice",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to save the visitor's selected language choice when viewing pages in multiple languages."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "HubSpot",
+  "verified": false
+}

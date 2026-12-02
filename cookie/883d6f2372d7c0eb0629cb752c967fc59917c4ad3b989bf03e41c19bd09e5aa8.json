@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "883d6f2372d7c0eb0629cb752c967fc59917c4ad3b989bf03e41c19bd09e5aa8",
+  "name": "DotMetrics.SessionCookieTemp",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie DotMetrics obtain information about a general site visit collect in the DotMetrics Research Network."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dot Metrics",
+  "verified": false
+}

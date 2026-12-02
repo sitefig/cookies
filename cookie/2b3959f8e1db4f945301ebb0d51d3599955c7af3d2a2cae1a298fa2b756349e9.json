@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "2b3959f8e1db4f945301ebb0d51d3599955c7af3d2a2cae1a298fa2b756349e9",
+  "name": "_hjSessionResumed",
+  "party": "first",
+  "purpose": {
+    "en": "A cookie that is set when a session/recording is reconnected to Hotjar servers after a break in connection."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

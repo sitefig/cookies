@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "622f53192155fc5c993255d5964343b1f582034a6be5ea9cd4e19f26bb18a935",
+  "name": "swym-swymRegid",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to store an encrypted version of the user's device ID and information on the user’s session."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Swym",
+  "verified": false
+}

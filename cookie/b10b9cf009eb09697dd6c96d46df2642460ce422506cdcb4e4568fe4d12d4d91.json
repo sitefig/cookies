@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "b10b9cf009eb09697dd6c96d46df2642460ce422506cdcb4e4568fe4d12d4d91",
+  "name": "c-plan",
+  "party": "first",
+  "purpose": {
+    "en": "We use cookies to understand who referred users to our Website to support our referral program and provide referral discounts. We do not store user identifiable information in these cookies."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CognitoForms",
+  "verified": false
+}

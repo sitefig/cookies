@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "4032979d95994d6880665fe6822b71b3aa33b3c4af3fc17c388367729fad2921",
+  "name": "_pbjs_userid_consent_data",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to know if the user's consent choices have changed since the last page load. It is a hashed (cyrb53Hash) value of the consent string with a 30 day expiration."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Prebid",
+  "verified": false
+}

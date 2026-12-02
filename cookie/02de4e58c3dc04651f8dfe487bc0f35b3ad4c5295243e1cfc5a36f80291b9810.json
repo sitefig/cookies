@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "02de4e58c3dc04651f8dfe487bc0f35b3ad4c5295243e1cfc5a36f80291b9810",
+  "name": "pa_yahoo_ts",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set by Perfect Audience and is used for advertising purposes based on user behavior data."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Perfect Audience",
+  "verified": false
+}

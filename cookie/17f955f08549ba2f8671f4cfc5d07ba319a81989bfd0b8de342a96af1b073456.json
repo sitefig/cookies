@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "17f955f08549ba2f8671f4cfc5d07ba319a81989bfd0b8de342a96af1b073456",
+  "name": "COKENBLD",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie sets a flag to “true” if cookies are enabled on the user’s browser."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pubmatic",
+  "verified": false
+}

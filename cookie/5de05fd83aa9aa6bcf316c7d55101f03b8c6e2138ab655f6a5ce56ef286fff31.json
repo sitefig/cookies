@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "12 hours",
+  "id": "5de05fd83aa9aa6bcf316c7d55101f03b8c6e2138ab655f6a5ce56ef286fff31",
+  "name": "NSC_*",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie name is associated with the Netscaler load balancing service from Citrix. This is a pattern type cookie with the root being NSC_ and the rest of the name being a unique encrypted alpha numeric identifier for the virtual server it originated from. The cookie is used to ensure traffic and user data is routed to the correct locations where a site is hosted on multiple servers, so that the end user has a consistent experience."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Citrix",
+  "verified": false
+}

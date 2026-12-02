@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "13 months",
+  "id": "dc0615fcd6290e7bfda824e3c5a4d30ed51875eeb7b57453cfd2b8258ca27d27",
+  "name": "fpestid",
+  "party": "first",
+  "purpose": {
+    "en": "Fpestid is a ShareThis cookie ID set in the domain of the website operator."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ShareThis",
+  "verified": false
+}

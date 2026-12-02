@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 Year",
+  "id": "2e526743b89908cbeb72fb83f4978dec761c44d6e2b31d4f1edac3d37c05903b",
+  "name": "ptrpub",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie helps us personalize your ad experience. It creates a unique identifier that allows advertisers to show you relevant ads based on your browsing habits. Advertisers use real-time platforms to connect with viewers who might be interested in their products."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yieldmo",
+  "verified": false
+}

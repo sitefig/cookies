@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "12 months",
+  "id": "71583e7c0e5c551a729da9d62cf52a84242d8c58b5fe9598d8b576ad84ee167a",
+  "name": "pnespsdk_pnespid",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to connect a user visit coming from an email campaign click with a visitor on the website"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piano",
+  "verified": false
+}

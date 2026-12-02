@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "79f4d57a7c3e249b6d807761f109a78c7294d1fe256864f637e03973a11d4bd0",
+  "name": "_schn",
+  "party": "first",
+  "purpose": {
+    "en": "This cookies come from the Snapchat retargeting pixel. This pixel is used to retarget and attribute traffic coming from the social network."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Snapchat",
+  "verified": false
+}

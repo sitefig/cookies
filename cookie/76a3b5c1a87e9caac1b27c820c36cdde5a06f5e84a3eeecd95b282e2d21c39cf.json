@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "76a3b5c1a87e9caac1b27c820c36cdde5a06f5e84a3eeecd95b282e2d21c39cf",
+  "name": "caPanelState",
+  "party": "first",
+  "purpose": {
+    "en": "Saves the open, closed, and height percent states of the calendar panel."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

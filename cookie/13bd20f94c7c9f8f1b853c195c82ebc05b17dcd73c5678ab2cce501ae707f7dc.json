@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "13bd20f94c7c9f8f1b853c195c82ebc05b17dcd73c5678ab2cce501ae707f7dc",
+  "name": "gac",
+  "party": "first",
+  "purpose": {
+    "en": "Measure user activity and ad campaign performance for advertisers"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "51e97bfbcbc6c252ed0ef6423187ba6eec1454c93a699889dbdd28cd14423772",
+  "name": "bblastactivity",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the time of the last activity."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "vBulletin",
+  "verified": false
+}

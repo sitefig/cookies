@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "9e0c3c0c705387507bb0e9e7048adc7d9853980a940c352ab4e4e4157b423719",
+  "name": "rl_page_init_referring_domain",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the initial referring domain of the page when a user visits a site for the first time. All the subsequent event payloads will contain this data."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Rudderstack",
+  "verified": false
+}

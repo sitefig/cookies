@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "bd18ed6a8b35884d102df5858f6262194508dcc3f2bd6d502612732120e0a6e3",
+  "name": "CX_*",
+  "party": "first",
+  "purpose": {
+    "en": "Used for pop-up surveys to track whether the survey was already taken to avoid re-showing the pop-up."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SurveyMonkey",
+  "verified": false
+}

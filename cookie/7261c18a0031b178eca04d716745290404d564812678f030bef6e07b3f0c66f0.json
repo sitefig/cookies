@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "7261c18a0031b178eca04d716745290404d564812678f030bef6e07b3f0c66f0",
+  "name": "user_allowed_save_cookie",
+  "party": "first",
+  "purpose": {
+    "en": "Indicates if a customer is allowed to use cookies."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

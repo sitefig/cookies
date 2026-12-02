@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "1 minute",
+  "id": "09b30e4fe094f616b535bbc69e731dc1604d7670729f5d0f2c84aebac3492c76",
+  "name": "Host-ERIC_PROD-",
+  "party": "first",
+  "purpose": {
+    "en": "Enterprise Request Infrastructure Cookie (ERIC) carries the cross-site request forgery (CSRF) security token between the server and the client. The cookie name indicates the server mode (PROD or PRODDEBUG) and a random number. A different token is generated for each Lightning app."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

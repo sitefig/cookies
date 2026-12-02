@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "2d278bdc4fc4d313d36809989a285304b1d13023f088f241e5a3cdb6c740cc1a",
+  "name": "data-*",
+  "party": "third",
+  "purpose": {
+    "en": "Cookie used to record your browsing activity, with the purpose of displaying targeted ads."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Media.net",
+  "verified": false
+}

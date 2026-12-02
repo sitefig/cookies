@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "6 months",
+  "id": "756db1a9640e8ce5bd4f38d6b9fb88eae5eacbc49d875a9e1e17b118ff52abc0",
+  "name": "crisp-client/*",
+  "party": "first",
+  "purpose": {
+    "en": "Crisp live chat widget session and preferences cookies."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Crisp IM SAS",
+  "verified": false
+}

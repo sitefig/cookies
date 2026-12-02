@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "6 months",
+  "id": "be68d7120c706fd56821c0114fd210bac7cea3ae4956598fdfacf36c26a73dc6",
+  "name": "advst_uid_11",
+  "party": "third",
+  "purpose": {
+    "en": "Pending"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adxcore",
+  "verified": false
+}

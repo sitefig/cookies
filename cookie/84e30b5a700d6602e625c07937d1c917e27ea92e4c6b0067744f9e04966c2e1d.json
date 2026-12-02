@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 month",
+  "id": "84e30b5a700d6602e625c07937d1c917e27ea92e4c6b0067744f9e04966c2e1d",
+  "name": "rpb",
+  "party": "third",
+  "purpose": {
+    "en": "Records anonymous user data, such as IP, geographical location, websites visited and ads clicked on, in order to optimise visualisation of ads according to user movement around websites using the same advertising network."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Magnite",
+  "verified": false
+}

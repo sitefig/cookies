@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 Year",
+  "id": "45a1fc46943c8e6e44ae3d7cf3484162771c38ac76a4a8eba3a1fe82608409a2",
+  "name": "ptrbsw",
+  "party": "third",
+  "purpose": {
+    "en": "When you visit our site, a cookie is placed to identify you. This allows advertisers (separate companies) to target you with relevant ads. These ad platforms connect advertisers with potential customers in real-time, like an auction."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yieldmo",
+  "verified": false
+}

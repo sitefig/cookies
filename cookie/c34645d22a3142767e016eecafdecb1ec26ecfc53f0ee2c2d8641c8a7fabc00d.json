@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "c34645d22a3142767e016eecafdecb1ec26ecfc53f0ee2c2d8641c8a7fabc00d",
+  "name": "_epik",
+  "party": "third",
+  "purpose": {
+    "en": "Cookie is placed by the JavaScript tag based on information sent from Pinterest with promoted traffic to help identify the user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pinterest",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 day",
+  "id": "b00397acf2612a945ca54a9da686fd8db69a635f0a75fb559f898868daadaeed",
+  "name": "df_ts",
+  "party": "third",
+  "purpose": {
+    "en": "Device fingerprinting sampling for performance optimization"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

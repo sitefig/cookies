@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "3cb12c307c98e51f70c39107f28d157fa8b4f20cc03e8b1f14d0f1f77c47b91f",
+  "name": "TAReturnTo",
+  "party": "first",
+  "purpose": {
+    "en": "This cookies is used by TripAdvisor to track the return-to URL after authentication"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Tripadvisor",
+  "verified": false
+}

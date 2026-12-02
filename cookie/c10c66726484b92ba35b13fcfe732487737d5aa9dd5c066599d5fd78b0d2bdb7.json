@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "180 days",
+  "id": "c10c66726484b92ba35b13fcfe732487737d5aa9dd5c066599d5fd78b0d2bdb7",
+  "name": "UserID1",
+  "party": "third",
+  "purpose": {
+    "en": "Cookie sets a unique anonymous ID for a website visitor. This ID is used to recognize the user on different sessions and to track their activities on the website. The data collected is used for analysis purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adition",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "33b13cbb4e004a65fff94c2f12f619e82a1160d03f8b1df3efa43d5052bcabd3",
+  "name": "cookieconsent_seen",
+  "party": "first",
+  "purpose": {
+    "en": "Used to support the GDPR / AVG compliant cookie consent system"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Maxlead",
+  "verified": false
+}

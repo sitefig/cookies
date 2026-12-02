@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "13 months",
+  "id": "b92fba4968a957b2d0f7fec395a9ff08a81abb2a23b0b708b265f7474db034a7",
+  "name": "__gfp_64b",
+  "party": "third",
+  "purpose": {
+    "en": "Stores data on the time spent on the website and its sub-pages, during the current session."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Gemius",
+  "verified": false
+}

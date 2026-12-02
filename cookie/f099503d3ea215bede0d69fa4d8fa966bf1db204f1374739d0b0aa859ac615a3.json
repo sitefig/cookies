@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "f099503d3ea215bede0d69fa4d8fa966bf1db204f1374739d0b0aa859ac615a3",
+  "name": "xf_push_subscription_updated",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to determine if a user's push subscription preferences have been updated."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Xenforo",
+  "verified": false
+}

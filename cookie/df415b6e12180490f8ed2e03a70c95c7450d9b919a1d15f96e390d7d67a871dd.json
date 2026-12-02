@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "df415b6e12180490f8ed2e03a70c95c7450d9b919a1d15f96e390d7d67a871dd",
+  "name": "AWSALBTG",
+  "party": "first",
+  "purpose": {
+    "en": "For continued stickiness support with CORS use cases after the Chromium update, we are creating additional stickiness cookies for each of these duration-based stickiness features named AWSELBCORS (ALB)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Amazon Web Services",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "a9af92bba1c08e34b31723f464d2a43e2665c10fac27f7aa91cb0bd71b089c2b",
+  "name": "consentUUID",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used as a unique identification for the users who has accepted the cookie consent box."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Cookiebot",
+  "verified": false
+}

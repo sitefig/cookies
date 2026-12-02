@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "019bc551abb5557d433448a02fa012b4d9102bae4e5bf07be8cef9050b5cedd6",
+  "name": "CRAFT_CSRF_TOKEN",
+  "party": "first",
+  "purpose": {
+    "en": "Facilitates protection against cross-site request forgeries. This helps to safeguard data as it is submitted through forms on the website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CraftCMS",
+  "verified": false
+}

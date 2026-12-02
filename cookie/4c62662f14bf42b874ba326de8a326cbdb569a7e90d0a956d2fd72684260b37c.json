@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "365 days",
+  "id": "4c62662f14bf42b874ba326de8a326cbdb569a7e90d0a956d2fd72684260b37c",
+  "name": "_hjMinimizedTestersWidgets",
+  "party": "first",
+  "purpose": {
+    "en": "Hotjar cookie. This cookie is set once a visitor minimizes a Recruit User Testers widget. It is used to ensure that the widget stays minimizes when the visitor navigates through your site."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

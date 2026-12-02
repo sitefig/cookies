@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "a3156db49c912716d2724f548151a912f315e7042e2814ec0efaf88a353e6200",
+  "name": "a0_users:sess",
+  "party": "first",
+  "purpose": {
+    "en": "Used for CSRF protection in Classic Universal Login flows."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Auth0",
+  "verified": false
+}

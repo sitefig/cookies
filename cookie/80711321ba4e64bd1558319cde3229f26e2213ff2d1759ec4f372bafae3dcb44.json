@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "180 days",
+  "id": "80711321ba4e64bd1558319cde3229f26e2213ff2d1759ec4f372bafae3dcb44",
+  "name": "__lotr",
+  "party": "first",
+  "purpose": {
+    "en": "URL of the visitor's original referrer, if any."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Lucky Orange",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3652 days",
+  "id": "4f89c033b5ee1a094b6f16b5f315fe7ce180fd1512d9ab031848472e150095c0",
+  "name": "api_token",
+  "party": "third",
+  "purpose": {
+    "en": "This cookies is necessary for the implementation of video-content on the website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Twitch",
+  "verified": false
+}

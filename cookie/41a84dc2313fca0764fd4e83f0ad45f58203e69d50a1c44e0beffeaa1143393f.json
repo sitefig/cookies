@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "41a84dc2313fca0764fd4e83f0ad45f58203e69d50a1c44e0beffeaa1143393f",
+  "name": "excludecalltracking",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is set as soon as the visitor - for whatever reason - is not measured, so that we do not take any further actions."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adcalls",
+  "verified": false
+}

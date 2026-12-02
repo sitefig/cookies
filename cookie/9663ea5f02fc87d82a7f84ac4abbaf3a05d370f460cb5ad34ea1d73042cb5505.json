@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "5 years",
+  "id": "9663ea5f02fc87d82a7f84ac4abbaf3a05d370f460cb5ad34ea1d73042cb5505",
+  "name": "ki_u",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to store a unique user identifier."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Qualaroo",
+  "verified": false
+}

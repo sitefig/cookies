@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "d42741cd4ea76077b89cf2319af0ec14bf2cd240f4437c15b7b4d6325ab4f944",
+  "name": "_ssc",
+  "party": "third",
+  "purpose": {
+    "en": "This is a cookie used for generating access and internet traffic statistics."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Totvs",
+  "verified": false
+}

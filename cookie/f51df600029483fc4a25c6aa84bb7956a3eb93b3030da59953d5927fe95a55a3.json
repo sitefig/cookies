@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Session",
+  "id": "f51df600029483fc4a25c6aa84bb7956a3eb93b3030da59953d5927fe95a55a3",
+  "name": "DSP2F_*",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to store the user's unique identifier"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "AdKernel",
+  "verified": false
+}

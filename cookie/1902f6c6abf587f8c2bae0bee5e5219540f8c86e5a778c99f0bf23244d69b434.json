@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "1902f6c6abf587f8c2bae0bee5e5219540f8c86e5a778c99f0bf23244d69b434",
+  "name": "redirectFromM2MInviteAccept",
+  "party": "third",
+  "purpose": {
+    "en": "Determines the appropriate profile display logic when a user accepts an invitation to connect on LinkedIn from a LinkedIn member via email."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

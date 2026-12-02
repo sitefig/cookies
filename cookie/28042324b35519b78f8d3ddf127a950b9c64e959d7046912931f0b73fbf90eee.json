@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 days",
+  "id": "28042324b35519b78f8d3ddf127a950b9c64e959d7046912931f0b73fbf90eee",
+  "name": "pubfreq_*",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set for each advertising network and indicates the number of times (e.g., frequency) that a particular advertisement may have been shown on the applicable publisher site."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pubmatic",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "5320772f2259f23c608ae46bde054a7445c21c1a18328d508c439c368be48a93",
+  "name": "__cmpwel*",
+  "party": "first",
+  "purpose": {
+    "en": "Information on PUR (pay or accept) mode"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Consentmanager.net",
+  "verified": false
+}

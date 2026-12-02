@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "5 Years",
+  "id": "251164e6ed253d415bfe7ef980c469b8973437dc4f344b2bba6162aebaf3ead4",
+  "name": "tk_or",
+  "party": "first",
+  "purpose": {
+    "en": "Jetpack - Stores the unique identifier for the publisher to enable Jetpack to collect data."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

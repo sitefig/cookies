@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "99f49a323efc263313e6cf1978ef63703845a5e1b729769fd4b23b6902b6c494",
+  "name": "tc_sample_",
+  "party": "first",
+  "purpose": {
+    "en": "Used for visitor and session sampling in the TMSCommander rules."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

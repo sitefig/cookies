@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "a77a8236beb7e8c237fae05998481ee9cf5961ecbbc6288ad1e6c069f90d0c8f",
+  "name": "gcl",
+  "party": "first",
+  "purpose": {
+    "en": "Helps advertisers determine user actions on their site after clicking an ad"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

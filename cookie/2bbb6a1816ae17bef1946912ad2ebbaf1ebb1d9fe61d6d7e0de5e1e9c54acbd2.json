@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 Days",
+  "id": "2bbb6a1816ae17bef1946912ad2ebbaf1ebb1d9fe61d6d7e0de5e1e9c54acbd2",
+  "name": "_dy_cs_storage_items",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for proprietary custom implementation on your website, for Dynamic Yield campaigns to operate correctly."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynamic Yield",
+  "verified": false
+}

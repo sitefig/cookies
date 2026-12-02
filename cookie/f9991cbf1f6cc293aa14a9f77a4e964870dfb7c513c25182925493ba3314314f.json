@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "365 days",
+  "id": "f9991cbf1f6cc293aa14a9f77a4e964870dfb7c513c25182925493ba3314314f",
+  "name": "cookie.policy.banner.eu",
+  "party": "third",
+  "purpose": {
+    "en": "Used to display cookie banner in LinkedIn Lite"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session",
+  "id": "351f72c5f6aaa6a98af0fc901b0c5ad1e4f1e40af056c09e6b9c54014c83dad9",
+  "name": "FPAU",
+  "party": "first",
+  "purpose": {
+    "en": "Assigns a specific ID to the visitor. This allows the website to determine the number of specific user-visits for analysis and statistics."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

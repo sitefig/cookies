@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "7 days",
+  "id": "add53aff872db837f5b1efd1677e66ef06259808702cc1f0c0a20a08bb29ac30",
+  "name": "rubicon_uid",
+  "party": "third",
+  "purpose": {
+    "en": "When Adhese is used as server connection to SSPs or DSPs with whom the Account holder has a contract, a user syncing process can be installed where the SSP user_uid is stored in an Adhese cookie. This is dependent of consent for all parties involved (Accountholder, SSP, Adhese)"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adhese",
+  "verified": false
+}

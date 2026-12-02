@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "ab1d81093810772724866e45b91be2f6ed0e31e9574931c55947b4f7c338e1bb",
+  "name": "session_unique_id",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is use for Twitch.tv which is an online service used for watching or broadcasting live or prerecorded videos across topics such as cooking, travel, art, sports, and video games."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Twitch",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "365 days",
+  "id": "5b7777dafe869d27cb9391c89611b1f5ab543facf6e75c49b3619eeda4fa7a6f",
+  "name": "stg_returning_visitor",
+  "party": "first",
+  "purpose": {
+    "en": "Determines if the visitor has already been to your website — they are returning visitors."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piwik",
+  "verified": false
+}

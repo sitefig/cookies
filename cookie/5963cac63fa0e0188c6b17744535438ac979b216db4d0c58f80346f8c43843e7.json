@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "5963cac63fa0e0188c6b17744535438ac979b216db4d0c58f80346f8c43843e7",
+  "name": "searchReport-log",
+  "party": "first",
+  "purpose": {
+    "en": "Magento, used to log information about searching"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

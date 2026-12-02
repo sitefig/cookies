@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "225a4d3d57912d3c341a153d0c223cb589ab6af0fcae8cd2c2f4e08167a02c49",
+  "name": "tt_viewer",
+  "party": "third",
+  "purpose": {
+    "en": "Teads uses a “tt_viewer” cookie to help personalize the video ads you see on our partner websites."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Teads.com",
+  "verified": false
+}

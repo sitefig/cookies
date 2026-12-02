@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 Hour",
+  "id": "88da444c8fca2d0ece1479dfe37296cb863c461321ae41df7c44a8066d98cd7a",
+  "name": "has_recent_activity",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to prevent showing the security interstitial to users that have visited the app recently."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "GitHub",
+  "verified": false
+}

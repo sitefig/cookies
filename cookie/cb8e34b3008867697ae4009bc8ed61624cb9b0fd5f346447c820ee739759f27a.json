@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "119 days",
+  "id": "cb8e34b3008867697ae4009bc8ed61624cb9b0fd5f346447c820ee739759f27a",
+  "name": "udo",
+  "party": "third",
+  "purpose": {
+    "en": "Collects information on user behavior on multiple websites. This information is used in order to optimize the relevance of advertisement on the website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nielsen",
+  "verified": false
+}

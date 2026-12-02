@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Unknown",
+  "id": "6c660c5650daf381911cdb3e0b9c541c50b30fb0f6409731404e76be4df997ef",
+  "name": "BIGipServer*",
+  "party": "first",
+  "purpose": {
+    "en": "Used by the f5 BIG-IP load balancer to ensure one user's request is always handled by the same server to maintain a consistent user experience"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "f5",
+  "verified": false
+}

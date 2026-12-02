@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 days",
+  "id": "db2d28ed6a2796c425e465611bd8c665f54d18d5c045af4bfa4ca920411dc837",
+  "name": "adhese2",
+  "party": "third",
+  "purpose": {
+    "en": "Unique Reach reporting"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adhese",
+  "verified": false
+}

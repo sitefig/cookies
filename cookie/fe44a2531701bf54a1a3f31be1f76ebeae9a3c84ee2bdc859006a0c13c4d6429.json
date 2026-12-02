@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "12 months",
+  "id": "fe44a2531701bf54a1a3f31be1f76ebeae9a3c84ee2bdc859006a0c13c4d6429",
+  "name": "pnespsdk_push_subscription_added",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used only in case the Push notifications feature in ESP is activated and allows correct tracking of Push notification subscription events"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piano",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "cbad379f748ee5278040fea4d36a9192aa4810ebfc806fe7b50f2ed03bee5c4f",
+  "name": "CrossConsent",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the user's cookie consent state for the current domain"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Cookiebot",
+  "verified": false
+}

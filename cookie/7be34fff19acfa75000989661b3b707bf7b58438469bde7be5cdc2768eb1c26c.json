@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "session",
+  "id": "7be34fff19acfa75000989661b3b707bf7b58438469bde7be5cdc2768eb1c26c",
+  "name": "sbjs_current",
+  "party": "first",
+  "purpose": {
+    "en": "Traffic origin information for the visitor’s current visit to your store"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WooCommerce",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3 years",
+  "id": "7b019c08e5c55b5fe36e40ec97b1e2ed7d4dc3b6ec3a5b5cf638c2c09eb40831",
+  "name": "__lc2_cid",
+  "party": "third",
+  "purpose": {
+    "en": "Stores a unique ID string for each chat-box session. This allows the website-support to see previous issues and reconnect with the previous supporter."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Livechat",
+  "verified": false
+}

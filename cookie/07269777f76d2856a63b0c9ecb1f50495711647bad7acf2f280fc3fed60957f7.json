@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "12 months",
+  "id": "07269777f76d2856a63b0c9ecb1f50495711647bad7acf2f280fc3fed60957f7",
+  "name": "consent-policy",
+  "party": "first",
+  "purpose": {
+    "en": "Used for cookie banner parameters"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wix.com",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Unknown",
+  "id": "8ebd81d07993a0af13e7ffcc1cc8c6caef091ae6a379f42ad66ad82ce9bb5843",
+  "name": "bbpassword",
+  "party": "first",
+  "purpose": {
+    "en": "Used to store a hash of the logged in user's password."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "vBulletin",
+  "verified": false
+}

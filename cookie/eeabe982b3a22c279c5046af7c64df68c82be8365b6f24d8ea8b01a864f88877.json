@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "eeabe982b3a22c279c5046af7c64df68c82be8365b6f24d8ea8b01a864f88877",
+  "name": "n360-freewheel",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on Freewheel by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

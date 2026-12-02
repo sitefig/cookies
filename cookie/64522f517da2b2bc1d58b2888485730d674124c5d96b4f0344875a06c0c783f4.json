@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "8 hours",
+  "id": "64522f517da2b2bc1d58b2888485730d674124c5d96b4f0344875a06c0c783f4",
+  "name": "_zendesk_shared_session",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for authentication and set to be anonymous"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zendesk",
+  "verified": false
+}

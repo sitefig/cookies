@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "d6100ec10b28fc3805e4630ceddf686fd4201e3061593d6f90a830c161586476",
+  "name": "ajs_anonymous_id",
+  "party": "third",
+  "purpose": {
+    "en": "Used for Analytics and help count how many people visit a certain site by tracking if you have visited before"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Trustpilot",
+  "verified": false
+}

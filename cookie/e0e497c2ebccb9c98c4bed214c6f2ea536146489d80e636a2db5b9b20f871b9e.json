@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Unlimited",
+  "id": "e0e497c2ebccb9c98c4bed214c6f2ea536146489d80e636a2db5b9b20f871b9e",
+  "name": "digitalAudience",
+  "party": "third",
+  "purpose": {
+    "en": "Digital Audience uses cookies to improve the effectiveness of digital platforms, thanks to online recognition mechanisms."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Digital Audience",
+  "verified": false
+}

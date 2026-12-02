@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "90 days",
+  "id": "65234b1603bef174139d150f1343f80a672539a8da6f351fa6c88e177783b90c",
+  "name": "_gaexp",
+  "party": "first",
+  "purpose": {
+    "en": "Used to determine a user's inclusion in an experiment and the expiry of experiments a user has been included in."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

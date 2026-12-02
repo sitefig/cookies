@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Session",
+  "id": "58b8ea8607dae79ff8095098e2042ab22ad74bb468df97543379d492f0069ac6",
+  "name": "OAGEO*",
+  "party": "first",
+  "purpose": {
+    "en": "Used to avoid the repeated display of the same ad. Contains information about the users location."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "OpenX",
+  "verified": false
+}

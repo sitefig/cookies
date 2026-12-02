@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "365 days",
+  "id": "4bf4f065963f17235fc83bd5850e0eb3067cc20cd4b6c4690b3e6dbf9bcec2b3",
+  "name": "pushPermInfo",
+  "party": "third",
+  "purpose": {
+    "en": "Used across multiple LinkedIn services to determine cool off for push notification prompts"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

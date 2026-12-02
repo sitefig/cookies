@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "25a9bb78159a3e484a539007177a89a86b9c475e96233a7718948e02bd75045a",
+  "name": "spbc_is_logged_in",
+  "party": "first",
+  "purpose": {
+    "en": "Dashboard. Flag defines if a user was logged in."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CleanTalk",
+  "verified": false
+}

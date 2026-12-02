@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "0f854dcc8eef3a7ae126fb139c842eecb9cc1f81464608a352607f50accaad2b",
+  "name": "aum",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to identify the visitor and the company provides a range of cookie-tracking solutions and marketing and advertising services."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Acuity",
+  "verified": false
+}

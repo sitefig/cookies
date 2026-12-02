@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "18 months",
+  "id": "c1cef60a106b8ee66f84d11c932d32cdac2411a1fd5cffad7d8422e433aa2361",
+  "name": "__utmxx",
+  "party": "first",
+  "purpose": {
+    "en": "Used to determine when the A / B or Multivariate test in which the user participates ends"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "5 years",
+  "id": "09074041ce40d01bcfb20ded3262ef69b054eba2c41c264e8fccd11527faef66",
+  "name": "MSNRPSAuth",
+  "party": "third",
+  "purpose": {
+    "en": "Helps to authenticate you when you sign in with your Microsoft account."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

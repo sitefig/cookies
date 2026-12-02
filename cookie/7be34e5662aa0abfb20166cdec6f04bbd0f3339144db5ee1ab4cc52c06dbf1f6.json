@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 Year",
+  "id": "7be34e5662aa0abfb20166cdec6f04bbd0f3339144db5ee1ab4cc52c06dbf1f6",
+  "name": "checkout_queue_token",
+  "party": "third",
+  "purpose": {
+    "en": "Used in connection with checkout."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Shopify.com",
+  "verified": false
+}

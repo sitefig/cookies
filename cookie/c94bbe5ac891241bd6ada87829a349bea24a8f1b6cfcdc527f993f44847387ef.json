@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 month",
+  "id": "c94bbe5ac891241bd6ada87829a349bea24a8f1b6cfcdc527f993f44847387ef",
+  "name": "rpx",
+  "party": "third",
+  "purpose": {
+    "en": "Records anonymous user data, such as IP, geographical location, websites visited and ads clicked on, in order to optimise visualisation of ads according to user movement around websites using the same advertising network."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Magnite",
+  "verified": false
+}

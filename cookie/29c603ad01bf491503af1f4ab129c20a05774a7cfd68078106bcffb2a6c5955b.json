@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "20 Days",
+  "id": "29c603ad01bf491503af1f4ab129c20a05774a7cfd68078106bcffb2a6c5955b",
+  "name": "aniC",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used in context with video-advertisement. The cookie limits the number of times a user is shown the same advertisement. The cookie is also used to ensure relevance of the video-advertisement to the specific user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Aniview",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "00b5035eecaaf6dc025e72100a606ade1457ccbcb1a2a7e8810324417dd0e63c",
+  "name": "wa_ul",
+  "party": "third",
+  "purpose": {
+    "en": "Used to access the service it provides."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WhatsApp",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "162b714a06aa3d94132c88f56c4886903ecb658d810cd1ce80f0323722da06c8",
+  "name": "ezohw",
+  "party": "first",
+  "purpose": {
+    "en": "Used to store the pixel size of your browser to help personalize your experience and ensure content fits."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Ezoic",
+  "verified": false
+}

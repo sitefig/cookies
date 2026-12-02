@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "3c4ca3fb38a15985b3f9b316ed08540857f9f8701cd5999aaebe8e5fcce194e5",
+  "name": "__cmpiab*",
+  "party": "first",
+  "purpose": {
+    "en": "(only if simplified format is enabled) List of IAB vendor IDs separated by underscore"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Consentmanager.net",
+  "verified": false
+}

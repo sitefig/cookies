@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Unlimited",
+  "id": "536cfe29f3226e55c076ad27b6449b72a90368f65545c3dbc4c4ec551dddeeba",
+  "name": "picreel_tracker__first_visit",
+  "party": "first",
+  "purpose": {
+    "en": "Used for statistical purposes, keeping the date of the first visit"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Picreel",
+  "verified": false
+}

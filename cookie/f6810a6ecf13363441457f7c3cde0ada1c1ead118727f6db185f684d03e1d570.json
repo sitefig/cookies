@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "Session",
+  "id": "f6810a6ecf13363441457f7c3cde0ada1c1ead118727f6db185f684d03e1d570",
+  "name": "_rails_session",
+  "party": "first",
+  "purpose": {
+    "en": "Session management cookie for Ruby on Rails applications. Contains encrypted session data."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Ruby on Rails",
+  "verified": false
+}

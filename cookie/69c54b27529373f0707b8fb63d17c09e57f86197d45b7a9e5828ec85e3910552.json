@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "13 months",
+  "id": "69c54b27529373f0707b8fb63d17c09e57f86197d45b7a9e5828ec85e3910552",
+  "name": "pubconsent*",
+  "party": "third",
+  "purpose": {
+    "en": "ShareThis cookie set to indicate user has made a declaration about GDPR data collection for IAB TCF v1 format."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ShareThis",
+  "verified": false
+}

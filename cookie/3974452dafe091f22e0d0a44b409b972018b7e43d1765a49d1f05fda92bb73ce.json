@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 minutes",
+  "id": "3974452dafe091f22e0d0a44b409b972018b7e43d1765a49d1f05fda92bb73ce",
+  "name": "tk_qs",
+  "party": "first",
+  "purpose": {
+    "en": "JetPack sets this cookie to store a randomly-generated anonymous ID which is used only within the admin area and for general analytics tracking."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

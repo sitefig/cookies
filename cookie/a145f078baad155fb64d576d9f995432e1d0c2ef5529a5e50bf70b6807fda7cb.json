@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 minutes",
+  "id": "a145f078baad155fb64d576d9f995432e1d0c2ef5529a5e50bf70b6807fda7cb",
+  "name": "pm_sess_NNN",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for functionality allow users to interact with a service or site to access features that are fundamental to that service. Things considered fundamental to the service include preferences like the user's choice of language, product optimizations that help maintain and improve a service, and maintaining information relating to a user's session, such as the content of a shopping cart."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

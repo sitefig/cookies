@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "7 days",
+  "id": "afe495e9bee669fbd9d7c2f8a781640d8d70f7af23b630a5fa4210c7227fd6a1",
+  "name": "hubspotapi",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie allows the user to access the app with the correct permissions."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "HubSpot",
+  "verified": false
+}

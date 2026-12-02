@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "84d8e35e08e7944f81fcf9849f5a2d3cd6703cffb8befaba5c2d203ef877eab7",
+  "name": "pses",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to measure the time a user spends on a site."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Xandr",
+  "verified": false
+}

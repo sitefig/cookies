@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "3 days",
+  "id": "9be0a81a6105bd49211b8f4c4d5c3fcaaf29c7d0e1ffa775f268535ea331f89b",
+  "name": "tk_r3d",
+  "party": "first",
+  "purpose": {
+    "en": "JetPack installs this cookie to collect internal metrics for user activity and in turn improve user experience."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

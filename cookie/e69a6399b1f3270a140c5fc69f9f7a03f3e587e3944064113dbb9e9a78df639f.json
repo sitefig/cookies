@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 Year",
+  "id": "e69a6399b1f3270a140c5fc69f9f7a03f3e587e3944064113dbb9e9a78df639f",
+  "name": "rdtrk",
+  "party": "third",
+  "purpose": {
+    "en": "Save a list of all pages that the visitor accessed within your domain, even before conversion (only for accounts with access to Lead Tracking)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "RD Station",
+  "verified": false
+}

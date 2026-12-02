@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 minutes",
+  "id": "73d51c2475faaf3a1ca5b389a32bd61292462d517ad5751c30025ebd66b9617c",
+  "name": "obsessionid-*",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores a unique identifier of the session so that we don’t show only the same recommendations on the same session"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Outbrain",
+  "verified": false
+}

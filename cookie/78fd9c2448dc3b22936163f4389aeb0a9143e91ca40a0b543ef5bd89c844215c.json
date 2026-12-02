@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "undefined",
+  "id": "78fd9c2448dc3b22936163f4389aeb0a9143e91ca40a0b543ef5bd89c844215c",
+  "name": "datatrics_customData",
+  "party": "first",
+  "purpose": {
+    "en": "Saving defined custom data."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Datatrics",
+  "verified": false
+}

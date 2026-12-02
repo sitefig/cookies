@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "4a783ec6e23cacc6d6b357f4ddcbd2bef1e245d6579de815e3a2f8e23335a28a",
+  "name": "__cmpcvc*",
+  "party": "first",
+  "purpose": {
+    "en": "List of custom vendor IDs separated by underscore specific to a single account in our platform"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Consentmanager.net",
+  "verified": false
+}

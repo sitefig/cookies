@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "b55cc303dcb353e8f944285fda0ea001ea77d83d6239d8c3b358929232b64fa6",
+  "name": "SMSV",
+  "party": "third",
+  "purpose": {
+    "en": "Used to sign in with Google account."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

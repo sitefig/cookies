@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 days",
+  "id": "cde08553c8fc64431df3243e65aaa924700db52aeb192f5ed60b9b0d57cbf6a4",
+  "name": "AnalyticsSyncHistory",
+  "party": "third",
+  "purpose": {
+    "en": "Used to store information about the time a sync with the lms_analytics cookie took place for users in the Designated Countries"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

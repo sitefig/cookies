@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "12 months",
+  "id": "4d963129e303ad0e8086fcb9f5f2206be36b1492845a5c391b4284428e3b6685",
+  "name": "_gig_*",
+  "party": "first",
+  "purpose": {
+    "en": "Callback for listener."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

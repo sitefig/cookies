@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "40e4baae5403100850e9a29e8603acbc63d51e55538b5ab0f323ac6d0253adfa",
+  "name": "sm_ir",
+  "party": "first",
+  "purpose": {
+    "en": "Used by the instant results page so a survey creator can display data."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SurveyMonkey",
+  "verified": false
+}

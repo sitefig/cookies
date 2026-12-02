@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "000d02b18741ee45fd94e47a6b40978168a23337590ba9a81db0fba25967e5e2",
+  "name": "mailmunch_second_pageview",
+  "party": "first",
+  "purpose": {
+    "en": "Used for tracking by the Mailmunch mailing list software"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "MailMunch",
+  "verified": false
+}

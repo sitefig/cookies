@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "ff2db0025014b53368a84d43ce306b49641435f1a0db2c735dbdb2e63c3f0951",
+  "name": "cgq80xhu",
+  "party": "first",
+  "purpose": {
+    "en": "Contains an SHA-256 hash of a random UUID. When a user signs in via OpenID, this cookie is used to track the session state via the SSO OpenID iFrame and perform frontend logout if necessary."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynatrace",
+  "verified": false
+}

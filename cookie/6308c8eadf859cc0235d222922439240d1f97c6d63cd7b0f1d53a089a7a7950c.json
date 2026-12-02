@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "14 days",
+  "id": "6308c8eadf859cc0235d222922439240d1f97c6d63cd7b0f1d53a089a7a7950c",
+  "name": "matomo_sessid",
+  "party": "first",
+  "purpose": {
+    "en": "when you use the opt-out feature (this is called a nonce and helps prevent CSRF security issues)"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Matomo",
+  "verified": false
+}

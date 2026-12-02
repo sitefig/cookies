@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "d0cc9e5e64d31b21badc68d3c2b60d95a993d1ef64e9cffd84e855fc5a31bdbb",
+  "name": "G_AUTHUSER_H",
+  "party": "third",
+  "purpose": {
+    "en": "Google Authentication"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

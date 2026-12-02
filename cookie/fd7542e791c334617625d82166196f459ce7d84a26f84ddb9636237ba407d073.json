@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "fd7542e791c334617625d82166196f459ce7d84a26f84ddb9636237ba407d073",
+  "name": "camptix_client_stats",
+  "party": "first",
+  "purpose": {
+    "en": "Used to track unique visitors to tickets page on a WordCamp site"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

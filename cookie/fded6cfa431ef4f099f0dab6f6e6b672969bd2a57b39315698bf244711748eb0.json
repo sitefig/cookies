@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 weeks",
+  "id": "fded6cfa431ef4f099f0dab6f6e6b672969bd2a57b39315698bf244711748eb0",
+  "name": "remember_user_token",
+  "party": "first",
+  "purpose": {
+    "en": "Remember me functionality for Devise authentication gem in Rails applications."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Ruby on Rails",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "beba745afae8503925089cc2f3cc9b87e849e81c07531e83c5c341a63bcaaed9",
+  "name": "uh",
+  "party": "third",
+  "purpose": {
+    "en": "Used to set the user preference for the mobile web platform via a user's settings"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

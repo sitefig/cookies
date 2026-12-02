@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "e4d2cac16fe691a69d42d3630c2da18be4aed4754e0c92c61efba9f3f6258b0d",
+  "name": "li_ep_auth_context",
+  "party": "third",
+  "purpose": {
+    "en": "User to authenticate LinkedIn enterprise customers"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

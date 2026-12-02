@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "35bd8949c3bf1354f3e367ad3efd304c23164bcdd6488068006ac6917ce937f8",
+  "name": "n360-tappx",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on TappX by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

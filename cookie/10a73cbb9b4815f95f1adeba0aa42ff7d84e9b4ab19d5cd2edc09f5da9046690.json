@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "10a73cbb9b4815f95f1adeba0aa42ff7d84e9b4ab19d5cd2edc09f5da9046690",
+  "name": "section_data_ids",
+  "party": "first",
+  "purpose": {
+    "en": "Stores customer-specific information related to shopper-initiated actions such as display wish list, checkout information, etc."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

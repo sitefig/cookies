@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Seesion",
+  "id": "134639c15d0a3876479a3adc8c248b80479bcd4a263b0d9c2ef0832d4b015cfe",
+  "name": "unifiedPixel",
+  "party": "first",
+  "purpose": {
+    "en": "Collects data on the user’s navigation and behavior on the website. This is used to compile statistical reports and heatmaps for the website owner."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Outbrain",
+  "verified": false
+}

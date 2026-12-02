@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "17 days",
+  "id": "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb",
+  "name": "A",
+  "party": "third",
+  "purpose": {
+    "en": "Google uses this cookies to make advertising more engaging to users and more valuable to publishers and advertisers"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 days",
+  "id": "c22bda9c7ce79e754ece288354a45675c2503671dc7ff280a0ecc41e4289c58a",
+  "name": "ttca",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for deliver ads with users'conversion data"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Totvs",
+  "verified": false
+}

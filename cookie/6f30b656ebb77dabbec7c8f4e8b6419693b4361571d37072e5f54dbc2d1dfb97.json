@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 Years",
+  "id": "6f30b656ebb77dabbec7c8f4e8b6419693b4361571d37072e5f54dbc2d1dfb97",
+  "name": "li_odapfcc",
+  "party": "third",
+  "purpose": {
+    "en": "Used to control the number of abuse prevention features collected from member device."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

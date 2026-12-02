@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "7fbd0854100c275516025ed2338e1f6083ca06dbae8a69d5ddfba260fb49583e",
+  "name": "b925d32c",
+  "party": "first",
+  "purpose": {
+    "en": "Indicates if a user is logged in or not."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynatrace",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Unknown",
+  "id": "4c1cfd966e8251da7b29ac6b11c87c7aa3c758f164e8000d2bedd7e5877e48c5",
+  "name": "ezouid_*",
+  "party": "first",
+  "purpose": {
+    "en": "Used to uniquely identify you as a visitor on this website. Used for analytics and personalization of your experience."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Ezoic",
+  "verified": false
+}

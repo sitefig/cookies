@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "3ae21dbb6119f68dfdca070e6a234ff1cc6dff3afe24ec44cbd8bdc0126db78f",
+  "name": "a69k21bb",
+  "party": "first",
+  "purpose": {
+    "en": "Stores redirect_uri upon successful sign-in when SSO acts as a relying party, for example, for signing in with Microsoft using OpenID."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynatrace",
+  "verified": false
+}

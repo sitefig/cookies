@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "Local Storage",
+  "id": "0c08a5efc249de7ea6abbc0c88ef51a407ae0a157024c1f5f31bac1814d311fd",
+  "name": "__cmpQQ_consentID",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used as a unique identification for the users who has accepted the cookie consent box."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Qodli AB",
+  "verified": false
+}

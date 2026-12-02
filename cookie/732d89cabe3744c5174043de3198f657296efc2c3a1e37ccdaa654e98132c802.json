@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "732d89cabe3744c5174043de3198f657296efc2c3a1e37ccdaa654e98132c802",
+  "name": "_dsp_uid*",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to store unique identifiers"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Bidence",
+  "verified": false
+}

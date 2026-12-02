@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 month",
+  "id": "4f2ffda6a78750edba164380cdbad4121cabb83598ca1ecd6b2a6cc73ef9fcd4",
+  "name": "buid",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used by Microsoft to securely verify your login information"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

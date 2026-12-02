@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "384390111680f6454c3e945282a759d7856e56f9ef26c186cf1d2e68ea662a5e",
+  "name": "BFBUSR",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for advertisement tracking purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session (at most 24 hours)",
+  "id": "196b78ea73fd12b2d2ffbbb98c031fa5660ad9918074de68519553ce35cf762d",
+  "name": "hazelchat-chat:*",
+  "party": "third",
+  "purpose": {
+    "en": "Session storage of the Hazelchat chat window (iframe from app.hazelchat.co). After the visitor's first message it keeps a reference to the conversation (its id, access key, expiry and website; no message content), so the chat continues on the next page in the same tab. The suffix is the website's chat key."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hazelchat",
+  "verified": false
+}

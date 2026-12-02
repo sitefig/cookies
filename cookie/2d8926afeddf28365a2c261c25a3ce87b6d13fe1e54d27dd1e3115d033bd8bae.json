@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "2d8926afeddf28365a2c261c25a3ce87b6d13fe1e54d27dd1e3115d033bd8bae",
+  "name": "html-classes",
+  "party": "third",
+  "purpose": {
+    "en": "Remembering how the website is displayed to adjust the appearance of the site to the environment and browser used by the user. This ensures that the site loads faster on a subsequent visit."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Funda",
+  "verified": false
+}

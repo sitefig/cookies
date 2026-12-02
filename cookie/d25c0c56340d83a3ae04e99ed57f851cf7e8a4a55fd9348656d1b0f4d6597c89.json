@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "d25c0c56340d83a3ae04e99ed57f851cf7e8a4a55fd9348656d1b0f4d6597c89",
+  "name": "TDID",
+  "party": "third",
+  "purpose": {
+    "en": "Registers a unique ID that identifies a returning user's device. The ID is used for targeted ads."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "The Tradedesk",
+  "verified": false
+}

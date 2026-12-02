@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "b88c30e4256d08aefc7b72e5a9944b7be2e714819aa259761579070c0a1e3faa",
+  "name": "lissc",
+  "party": "third",
+  "purpose": {
+    "en": "Pending"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

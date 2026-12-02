@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "3a05c58c792722dbebc856a10c12936bf813bb0b81f683a7609e1e2afd3b44e3",
+  "name": "_sn_n",
+  "party": "first",
+  "purpose": {
+    "en": "This is the necessary cookie set by Sleeknote, as it contains technical information so that the campaigns can show properly and tracking works properly."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Sleeknote",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "100 years",
+  "id": "6372d74ef80ac58633bdf0298e0ad58096a71893a06e1d51afba149079a6032b",
+  "name": "waveUserPrefFinderLeftNav",
+  "party": "first",
+  "purpose": {
+    "en": "Preference for left navigation UI in CRM Analytics."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

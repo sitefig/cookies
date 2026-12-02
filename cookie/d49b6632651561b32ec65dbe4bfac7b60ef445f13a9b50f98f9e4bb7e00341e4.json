@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 Days",
+  "id": "d49b6632651561b32ec65dbe4bfac7b60ef445f13a9b50f98f9e4bb7e00341e4",
+  "name": "_dycnst",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to remember user cookie consent preferences."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynamic Yield",
+  "verified": false
+}

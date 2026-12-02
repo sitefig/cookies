@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "90 days",
+  "id": "75e3109156408bb97c3983a244c2a2e820e8868621533af15068207bb5982868",
+  "name": "KTPCACOOKIE",
+  "party": "third",
+  "purpose": {
+    "en": "We use this cookie to check if third-party cookies are enabled on the user’s browser."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pubmatic",
+  "verified": false
+}

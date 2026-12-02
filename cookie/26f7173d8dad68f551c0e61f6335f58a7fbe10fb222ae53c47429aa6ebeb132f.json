@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "10 years",
+  "id": "26f7173d8dad68f551c0e61f6335f58a7fbe10fb222ae53c47429aa6ebeb132f",
+  "name": "iotcontextsplashdisable",
+  "party": "first",
+  "purpose": {
+    "en": "For the IoT product, stores user preference of whether to show Context Splash popup."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

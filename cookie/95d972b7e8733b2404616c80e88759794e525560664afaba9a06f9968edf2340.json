@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "95d972b7e8733b2404616c80e88759794e525560664afaba9a06f9968edf2340",
+  "name": "tuuid",
+  "party": "third",
+  "purpose": {
+    "en": "Unique value to identify individual users."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Platform161",
+  "verified": false
+}

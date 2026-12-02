@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 Days",
+  "id": "ec4a837e618193ed476ce8d156e4d5386d73276460eda36a5bacad3b25454752",
+  "name": "_dy_geo",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is for audience creation purposes to store geographical location data (country, continent, area, city)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynamic Yield",
+  "verified": false
+}

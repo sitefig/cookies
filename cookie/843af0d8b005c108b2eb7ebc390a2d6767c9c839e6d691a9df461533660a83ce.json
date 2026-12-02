@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "843af0d8b005c108b2eb7ebc390a2d6767c9c839e6d691a9df461533660a83ce",
+  "name": "n360-richaudience",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on RichAudience by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

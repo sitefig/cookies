@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "cd726f5b771547475666da93d5ad76ee2be18c09548e484b9cf0c47d59ee6d86",
+  "name": "x-ms-cpim-dc",
+  "party": "first",
+  "purpose": {
+    "en": "Used for Azure AD B2C network routing."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

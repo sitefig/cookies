@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 minutes after last activity",
+  "id": "da32b86abf9a4b695cfc8bd94dc013530850219fd4a25f71348e49c2197d6a14",
+  "name": "__utmb",
+  "party": "first",
+  "purpose": {
+    "en": "Used to distinguish new sessions and visits. This cookie is set when the GA.js javascript library is loaded and there is no existing __utmb cookie. The cookie is updated every time data is sent to the Google Analytics server."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "d53916052c904cea5cc4ca6742ab8f7209268f77a688fe28d357b3b1e0ff6d02",
+  "name": "ckies_functional",
+  "party": "first",
+  "purpose": {
+    "en": "Opt-out for functional cookies"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Jimdo",
+  "verified": false
+}

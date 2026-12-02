@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "396 days",
+  "id": "cb9a684b736bb555313cc0caf0d07f705a4b35f5e4c3889a1d8d2bbd1c7370d5",
+  "name": "tc_ss*",
+  "party": "first",
+  "purpose": {
+    "en": "Used for restore deleted cookies by ITP In case your cookie tc_ss contains more than 2048 characters, cookies will be created with incremented names (ex. tc_ss1, tc_ss2, ...)"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

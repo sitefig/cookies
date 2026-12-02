@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "651dcda71250830d1bbc62bcd0984ad4564bb95aadbaddaac7644fdacdae20e1",
+  "name": "ct_has_scrolled",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to distinguish between humans and bots."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CleanTalk",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "0baaa575e5df595ec9f5830c353c8abca6f3f54b7bb410f5bcee69f47e09835a",
+  "name": "cookie-consent-io-gdpr",
+  "party": "first",
+  "purpose": {
+    "en": "Register anonymous consent identifier for GDPR consent compliance"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CookieConsent.io",
+  "verified": false
+}

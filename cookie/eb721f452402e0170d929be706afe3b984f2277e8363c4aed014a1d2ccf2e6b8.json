@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "eb721f452402e0170d929be706afe3b984f2277e8363c4aed014a1d2ccf2e6b8",
+  "name": "li_gp",
+  "party": "third",
+  "purpose": {
+    "en": "Stores privacy preferences for guests to LinkedIn"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

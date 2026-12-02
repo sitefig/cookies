@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 minutes",
+  "id": "2f31833971ed156c319bd302d9c6f39b56767d5da5f6e7430e0c0728586f1559",
+  "name": "_cs_mk_ga",
+  "party": "first",
+  "purpose": {
+    "en": "Ensures Google dimensions and eVars are set only once every 30 minutes. Stores the value of the csMatchingKey which is a random number plus timestamp in milliseconds."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ContentSquare",
+  "verified": false
+}

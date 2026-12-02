@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "6249a4310b7734838479ddf4d5ab8fc84c03d8369b6758861b8fbf5f6b741e7d",
+  "name": "ASPSESSIO*",
+  "party": "first",
+  "purpose": {
+    "en": "Browsing session: the asterisks identify an alphanumerical code that varies from session to session in automatic mode."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

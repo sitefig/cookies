@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "11 months",
+  "id": "2e4e726a215928e6b90591d8c55db1546253f2b44ed476ab3074f2973e6c9fe4",
+  "name": "cookielawinfo-checkbox-non-necessary",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is set by GDPR Cookie Consent plugin. The cookies is used to store the user consent for the cookies in the category 'Non Necessary'."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CookieYes",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "10 years",
+  "id": "7b226af098ce2baf7e85124973dbc2dfd630bad425425c702e8f31b48eaae8c9",
+  "name": "recent_history_status",
+  "party": "third",
+  "purpose": {
+    "en": "Used to determine whether a user enabled or disabled the Guest Recent History Setting"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

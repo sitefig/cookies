@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "20 minutes",
+  "id": "04145a5e5ffbeecd9107afa97feedeefb6311086b234b70b12958e834b279372",
+  "name": "_BEAMER_FILTER_BY_URL_*",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set by Beamer to store whether to apply URL filtering on the feed"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

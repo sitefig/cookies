@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "53423cb9661c9419ada22856c7053555a2ce4e11be200125f7a8487e480f4aa5",
+  "name": "DV",
+  "party": "third",
+  "purpose": {
+    "en": "This cookies is used to collect website statistics and track conversion rates and Google ad personalisation"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "3 years",
+  "id": "970cb5a3c08ebdb39a9cd531c36e2e832f41aac38056d0aec98cc926e4125606",
+  "name": "_pk_cvar",
+  "party": "first",
+  "purpose": {
+    "en": "Short lcts data on visitors behavior and interaction - This is used to optimize the website and make advertisement on the website more relevant."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Sharpspring",
+  "verified": false
+}

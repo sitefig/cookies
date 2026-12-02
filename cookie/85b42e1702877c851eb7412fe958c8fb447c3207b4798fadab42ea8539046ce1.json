@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "85b42e1702877c851eb7412fe958c8fb447c3207b4798fadab42ea8539046ce1",
+  "name": "pi",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie enables us to determine which set of pixels needs to be executed on the browser."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pubmatic",
+  "verified": false
+}

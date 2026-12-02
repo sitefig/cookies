@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "026ff9128be1b066b38158b099544e8e634c51a0359c124ec5743688cef833fc",
+  "name": "li_a",
+  "party": "third",
+  "purpose": {
+    "en": "Used to authenticate enterprise users on Sales Navigator and Recruiter"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

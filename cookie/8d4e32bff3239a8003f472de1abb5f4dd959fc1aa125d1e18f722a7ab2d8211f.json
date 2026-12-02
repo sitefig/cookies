@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "8d4e32bff3239a8003f472de1abb5f4dd959fc1aa125d1e18f722a7ab2d8211f",
+  "name": "IDSYNC",
+  "party": "third",
+  "purpose": {
+    "en": "Identifies if the cookie-data needs to be updated in the visitor's browser - This is determined through third-party ad-serving-companies."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yahoo",
+  "verified": false
+}

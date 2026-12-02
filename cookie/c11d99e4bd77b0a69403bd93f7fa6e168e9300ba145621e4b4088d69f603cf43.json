@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "c11d99e4bd77b0a69403bd93f7fa6e168e9300ba145621e4b4088d69f603cf43",
+  "name": "PLAY_LANG",
+  "party": "third",
+  "purpose": {
+    "en": "Used by some LinkedIn services to remember a user's language preference"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

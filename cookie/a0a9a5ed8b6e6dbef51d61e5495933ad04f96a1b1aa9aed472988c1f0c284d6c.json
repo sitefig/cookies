@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 Year",
+  "id": "a0a9a5ed8b6e6dbef51d61e5495933ad04f96a1b1aa9aed472988c1f0c284d6c",
+  "name": "_device_id",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to track recognized devices for security purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "GitHub",
+  "verified": false
+}

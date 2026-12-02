@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "efadc5bd2e32585c9108021c2f1a90018a6351593871842523ab14d70c7d0648",
+  "name": "preview_theme",
+  "party": "third",
+  "purpose": {
+    "en": "Used in connection with the theme editor"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Shopify.com",
+  "verified": false
+}

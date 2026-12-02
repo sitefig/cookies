@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "10 hours",
+  "id": "d0285229099dbf56ebabe42886e4a9773caebabe7204548606db20c26036b801",
+  "name": "li_apfcdc",
+  "party": "third",
+  "purpose": {
+    "en": "Used for triggering the abuse prevention features on member device."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

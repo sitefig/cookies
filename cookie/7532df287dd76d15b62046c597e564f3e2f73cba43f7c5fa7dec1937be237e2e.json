@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "7532df287dd76d15b62046c597e564f3e2f73cba43f7c5fa7dec1937be237e2e",
+  "name": "pl_user_id",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie registers data on the visitor. The information is used to optimize advertisement relevance."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "PowerLinks",
+  "verified": false
+}

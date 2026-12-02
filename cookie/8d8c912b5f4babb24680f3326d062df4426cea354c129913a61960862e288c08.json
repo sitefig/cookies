@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "18 months",
+  "id": "8d8c912b5f4babb24680f3326d062df4426cea354c129913a61960862e288c08",
+  "name": "__utmx",
+  "party": "first",
+  "purpose": {
+    "en": "Used to determine whether a user is included in an A / B or Multivariate test."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

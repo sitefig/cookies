@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "ff06f407dfa18908b10732c27f188a6da40cefa876e80e212008756fe1b47cb3",
+  "name": "sp_landing",
+  "party": "third",
+  "purpose": {
+    "en": "Required to ensure the functionality of the integrated Spotify plugin. This does not result in any cross-site functionality."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Spotify",
+  "verified": false
+}

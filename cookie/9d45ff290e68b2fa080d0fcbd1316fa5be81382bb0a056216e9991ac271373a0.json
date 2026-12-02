@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 years",
+  "id": "9d45ff290e68b2fa080d0fcbd1316fa5be81382bb0a056216e9991ac271373a0",
+  "name": "wisepops_props",
+  "party": "first",
+  "purpose": {
+    "en": "Stores custom properties across sessions (shopping cart composition, purchase history) to define the context in which the pop-ups are displayed."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wisepops",
+  "verified": false
+}

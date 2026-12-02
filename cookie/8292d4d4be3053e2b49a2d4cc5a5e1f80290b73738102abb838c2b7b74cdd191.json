@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "6 months",
+  "id": "8292d4d4be3053e2b49a2d4cc5a5e1f80290b73738102abb838c2b7b74cdd191",
+  "name": "__adal_ca",
+  "party": "first",
+  "purpose": {
+    "en": "Stores which advertising campaign drove a user to visit, stores traffic source and campaign data."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adalyser.com",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "d1e97c9943222bc544b5a0b49598bb1c169ff527281c4324f04f59cea30cf19e",
+  "name": "WelcomePanel",
+  "party": "first",
+  "purpose": {
+    "en": "Stores Salesforce preferences."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

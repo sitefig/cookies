@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "6ee60d021292ba205a91e0f4859d594955b449f8b6bcde8f60dd9b496a3a14e2",
+  "name": "st_cnt",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to store low precision geolocation (Country, City)"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "seedtag.com",
+  "verified": false
+}

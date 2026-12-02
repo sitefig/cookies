@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "7e6fe6a0ef5b19a9066fbba9cc70ec57fc5d9c80c131574757d6d3a2b82f1081",
+  "name": "apbct_cookies_test",
+  "party": "first",
+  "purpose": {
+    "en": "Сookie to validate other cookies, so they can’t be spoofed."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CleanTalk",
+  "verified": false
+}

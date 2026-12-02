@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Unknown",
+  "id": "0ed6b9b333642773b47e5272ce7230c4d149ae0a561885434276f3090c361ecc",
+  "name": "bbuserid",
+  "party": "first",
+  "purpose": {
+    "en": "Used to store the ID of the logged in user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "vBulletin",
+  "verified": false
+}

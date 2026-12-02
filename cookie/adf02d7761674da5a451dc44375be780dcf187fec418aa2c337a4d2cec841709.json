@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3650 days",
+  "id": "adf02d7761674da5a451dc44375be780dcf187fec418aa2c337a4d2cec841709",
+  "name": "twitch.lohp.countryCode",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for country determination"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Twitch",
+  "verified": false
+}

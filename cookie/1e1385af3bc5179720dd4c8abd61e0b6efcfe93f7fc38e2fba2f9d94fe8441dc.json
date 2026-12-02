@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "1e1385af3bc5179720dd4c8abd61e0b6efcfe93f7fc38e2fba2f9d94fe8441dc",
+  "name": "n360-smartadserver",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on Smart (Equativ) by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 years",
+  "id": "b9c22873e3460d0de0d59a28c4b1776c4c6bd7fe94326e0055addb96f8de2297",
+  "name": "__ut",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to Store on your website, the User Token Cookie stores encrypted data used by all Piano User Accounts"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piano",
+  "verified": false
+}

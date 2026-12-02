@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "64f521863c9669a0749ffdf1708c777f0bf1d5c7c2cf35572baa792668890395",
+  "name": "SetupDomainProbePassed",
+  "party": "first",
+  "purpose": {
+    "en": "Indicates whether the web client successfully accessed the new *.salesforce-setup.com domain. If the cookie value is true, then Setup pages are served from *.salesforce-setup.com. If false, Setup pages are served from *.force.com. In this case, users are sometimes required to view Setup pages in Salesforce Classic instead of in Lightning Experience."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

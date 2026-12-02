@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "c5f68dba9bcbfa4db1c4449d8fd4527cbc026e1ee9fcf4751714a27a643f02cc",
+  "name": "mics_uaid",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is an Legacy cookie added by mediarithmics that will be deprecated"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Mediarithmics",
+  "verified": false
+}

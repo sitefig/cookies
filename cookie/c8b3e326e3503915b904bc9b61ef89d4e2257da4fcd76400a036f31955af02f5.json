@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "14 days",
+  "id": "c8b3e326e3503915b904bc9b61ef89d4e2257da4fcd76400a036f31955af02f5",
+  "name": "cart_ts",
+  "party": "third",
+  "purpose": {
+    "en": "Used in connection with checkout."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Shopify.com",
+  "verified": false
+}

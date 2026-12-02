@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "3 Months",
+  "id": "0511adfcf359fe3ca187f4a216ba2ef21734b7d63db7d91def50d3a96996630e",
+  "name": "__eoi",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for security authenticate users, prevent fraud, and protect users as they interact with a service."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

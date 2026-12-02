@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session",
+  "id": "2101a855509a412b2ea608b3e28781e3c309cf561af8421f8de36394b4a8e709",
+  "name": "BVSID",
+  "party": "third",
+  "purpose": {
+    "en": "Allows internal Bazaarvoice web analytics to be correlated to the same user browsing session for interactions across the Bazaarvoice network."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Bazaar Voice",
+  "verified": false
+}

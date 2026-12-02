@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "5c23a3491f9ad8ab8d7a22bec1f6c78c942636b2844d2a6fcd152ff112e5ac99",
+  "name": "RpsContextCookie",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used by Microsoft to securely verify your Sharepoint login information"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

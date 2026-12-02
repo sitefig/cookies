@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "4 months",
+  "id": "dd0ddfceddd2ad4d464e18cec0b89537931b72fefe4fc543ed9b999f8d847277",
+  "name": "adrl",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set by Outbrain and it is used to analyse technical data about the website"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Outbrain",
+  "verified": false
+}

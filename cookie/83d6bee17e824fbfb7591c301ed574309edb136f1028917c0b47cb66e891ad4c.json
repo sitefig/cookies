@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "750 days",
+  "id": "83d6bee17e824fbfb7591c301ed574309edb136f1028917c0b47cb66e891ad4c",
+  "name": "wisepops_visitor",
+  "party": "first",
+  "purpose": {
+    "en": "Assigns data (collected via Wisepops' cookies: history of pages viewed, pop-ups/notifications history, last connection to the Client website) issued from several devices to a single visitor."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wisepops",
+  "verified": false
+}

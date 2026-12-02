@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3650 days",
+  "id": "cb235f79d1ed2e4f997b1e339c00a37ebf8eea4bd5be6437fa9db2999fa82bd5",
+  "name": "referrer_url",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie detects how the user reached the website by registering their last URL-address."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Twitch",
+  "verified": false
+}

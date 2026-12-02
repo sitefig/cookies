@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "7 days",
+  "id": "1cb3c96d36a1edd80304df50d6651167a813ec10cce7c26e3d2f0636a81907e5",
+  "name": "li_giant",
+  "party": "first",
+  "purpose": {
+    "en": "Indirect indentifier for groups of LinkedIn Members used for conversion tracking"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "399 days",
+  "id": "cdffd5dd8ca8126c0482ba994814b9014cc9e973435d399f1cf1f69479e6b907",
+  "name": "RT",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to identify the visitor through an application. This allows the visitor to login to a website through their LinkedIn application for example."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Tripadvisor",
+  "verified": false
+}

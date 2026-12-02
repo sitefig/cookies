@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "3c61bf20c67db435e2667e84c3b12f1602d12285765c53898345b80042fc71aa",
+  "name": "_ym_debug",
+  "party": "third",
+  "purpose": {
+    "en": "Indicates that debug mode is active"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yandex",
+  "verified": false
+}

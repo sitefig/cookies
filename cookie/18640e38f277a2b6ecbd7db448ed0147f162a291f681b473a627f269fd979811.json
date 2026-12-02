@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "18640e38f277a2b6ecbd7db448ed0147f162a291f681b473a627f269fd979811",
+  "name": "ipc",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is a short-lived cookie that stores information needed to coordinate cookie syncing."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pubmatic",
+  "verified": false
+}

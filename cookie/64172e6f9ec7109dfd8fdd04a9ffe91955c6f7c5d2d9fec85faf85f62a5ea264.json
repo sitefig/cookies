@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "64172e6f9ec7109dfd8fdd04a9ffe91955c6f7c5d2d9fec85faf85f62a5ea264",
+  "name": "OIDR",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used by the Bing advertising network for advertising tracking purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

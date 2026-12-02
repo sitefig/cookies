@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 Year",
+  "id": "a21c59ce627c535c0b6538e78689082ba3d0ef8363fe3aec459232d014bce70b",
+  "name": "X-FD-FEATURES*",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for tracking analytics and evenly spreading load on the website"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

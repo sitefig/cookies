@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "0d9fc73c61ff15e797c7025435c9b543e10def21898dfc8a20976f15cf936f68",
+  "name": "hideDevelopmentTools",
+  "party": "first",
+  "purpose": {
+    "en": "Used to determine whether to show the developer tools."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

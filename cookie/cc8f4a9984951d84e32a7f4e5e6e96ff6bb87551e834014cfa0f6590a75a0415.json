@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "14 days",
+  "id": "cc8f4a9984951d84e32a7f4e5e6e96ff6bb87551e834014cfa0f6590a75a0415",
+  "name": "arcki2*",
+  "party": "third",
+  "purpose": {
+    "en": "Collects data on user behaviour and interaction in order to optimize the website and make advertisement on the website more relevant."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Audrte",
+  "verified": false
+}

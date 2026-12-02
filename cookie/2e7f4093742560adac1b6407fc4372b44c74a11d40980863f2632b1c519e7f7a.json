@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "2e7f4093742560adac1b6407fc4372b44c74a11d40980863f2632b1c519e7f7a",
+  "name": "uuidc",
+  "party": "third",
+  "purpose": {
+    "en": "Collects data on the user's visits to the website, such as what pages have been loaded. The registered data is used for targeted ads."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "MediaMath",
+  "verified": false
+}

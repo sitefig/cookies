@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "cc41f8750ec4e933e85137062717fce4393d617a96a3bbefbdd301828f2724e4",
+  "name": "Typo3InstallTool",
+  "party": "first",
+  "purpose": {
+    "en": "Used to validate a session for the System Maintenance Area / Install Tool"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "TYPO3",
+  "verified": false
+}

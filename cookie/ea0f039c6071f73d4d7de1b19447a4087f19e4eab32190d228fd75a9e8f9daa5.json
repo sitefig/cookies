@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "50 years",
+  "id": "ea0f039c6071f73d4d7de1b19447a4087f19e4eab32190d228fd75a9e8f9daa5",
+  "name": "CurrentContact",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the GUID of the contact related to the current site visitor. Used to track activities on the website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Kentico",
+  "verified": false
+}

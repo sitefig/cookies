@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "0065d4dd0983569abf111b32c1410aa81e893e140f1ed6bcbb5be658926619d8",
+  "name": "n360-moneytag",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on Moneytag by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

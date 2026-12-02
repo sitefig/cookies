@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "session",
+  "id": "33200a5250446e195e99a78f30191b09f16c2a84159df5178a38a3807d473db7",
+  "name": "GeoIP",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to try and understand the user's geographical location (country) based on their IP address."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wikipedia",
+  "verified": false
+}

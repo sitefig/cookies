@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session",
+  "id": "eca4303ec0b22277969e48f8dcd1072960cc79eb0e0e92e941ca0d633ea0bdf7",
+  "name": "initref",
+  "party": "third",
+  "purpose": {
+    "en": "Used by Reddit to deliver advertising"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Reddit",
+  "verified": false
+}

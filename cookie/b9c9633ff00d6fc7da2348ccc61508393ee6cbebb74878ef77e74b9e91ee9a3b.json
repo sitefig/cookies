@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "5 years",
+  "id": "b9c9633ff00d6fc7da2348ccc61508393ee6cbebb74878ef77e74b9e91ee9a3b",
+  "name": "kcru",
+  "party": "third",
+  "purpose": {
+    "en": "Contains information that Microsoft account uses within its pages in relation to child accounts."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

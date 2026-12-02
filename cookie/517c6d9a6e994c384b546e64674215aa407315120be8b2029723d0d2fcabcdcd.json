@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "session",
+  "id": "517c6d9a6e994c384b546e64674215aa407315120be8b2029723d0d2fcabcdcd",
+  "name": "pctrk",
+  "party": "third",
+  "purpose": {
+    "en": "Used to count page views by unauthenticated users against license usage."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

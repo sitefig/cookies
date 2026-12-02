@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "d3604b10c53b15c907eedbaccb34f7b8e2ea2d6cb4aa4f9afc6ccb81f275970e",
+  "name": "bc_tstgrp",
+  "party": "first",
+  "purpose": {
+    "en": "Gathers information on the user’s behavior, preferences and other personal data, which is sent to a third-party marketing and analysis service, for optimization of the website’s advertisement, analysis and general traffic."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Blueconic.com",
+  "verified": false
+}

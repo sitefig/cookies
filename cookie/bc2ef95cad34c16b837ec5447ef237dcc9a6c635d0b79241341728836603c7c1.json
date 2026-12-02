@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "bc2ef95cad34c16b837ec5447ef237dcc9a6c635d0b79241341728836603c7c1",
+  "name": "_gtmeec",
+  "party": "first",
+  "purpose": {
+    "en": "Used by Meta to store user data for reuse, enabling more efficient and accurate tracking and targeting."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Stape",
+  "verified": false
+}

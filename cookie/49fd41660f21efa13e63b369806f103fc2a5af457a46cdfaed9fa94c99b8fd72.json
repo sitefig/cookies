@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "49fd41660f21efa13e63b369806f103fc2a5af457a46cdfaed9fa94c99b8fd72",
+  "name": "jpp_math_pass",
+  "party": "first",
+  "purpose": {
+    "en": "Verifies that a user answered the math problem correctly while logging in."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

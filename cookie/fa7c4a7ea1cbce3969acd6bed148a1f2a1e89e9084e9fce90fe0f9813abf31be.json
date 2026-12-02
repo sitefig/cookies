@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 Year",
+  "id": "fa7c4a7ea1cbce3969acd6bed148a1f2a1e89e9084e9fce90fe0f9813abf31be",
+  "name": "MSO*",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie identifies a session"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

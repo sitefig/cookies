@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 Minutes",
+  "id": "b408f4a34b41276155c0beb05ca85bfb06718a5e5b372b5ad8d0af69c16b3011",
+  "name": "gst",
+  "party": "first",
+  "purpose": {
+    "en": "Server ticket for second phase of login."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "Varies",
+  "id": "90aee839e40be5058b7834d564edc2d25806b5c65bc6d55fb8242ef0b8559a3d",
+  "name": "clerk_*",
+  "party": "first",
+  "purpose": {
+    "en": "Clerk authentication service session and user management cookies."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Clerk",
+  "verified": false
+}

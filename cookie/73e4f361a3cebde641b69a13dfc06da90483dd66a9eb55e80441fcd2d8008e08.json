@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 Year",
+  "id": "73e4f361a3cebde641b69a13dfc06da90483dd66a9eb55e80441fcd2d8008e08",
+  "name": "ptrc",
+  "party": "third",
+  "purpose": {
+    "en": "This website utilizes a cookie to assign a unique visitor ID. This ID is used by external advertising networks (third-party) to deliver targeted advertising based on your browsing behavior. These ad networks function as real-time marketplaces where advertisers compete for your attention."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yieldmo",
+  "verified": false
+}

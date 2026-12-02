@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "97271963eea0e171c782f1574a14e54198de424b36497952d98555db66799dd2",
+  "name": "privacypillar-cookie-consent",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the user's current consent status."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "PrivacyPillar",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "396 days",
+  "id": "2559ffb54293b3e0581ef7b6916d6992ca681bf78d9229b13921e8071ecc83a9",
+  "name": "TC_OUTPUT_categories",
+  "party": "first",
+  "purpose": {
+    "en": "Used to display the optin/optout categories in the Privacy Center if the user re-open it."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

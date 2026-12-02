@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "201a9236016db4172089a8edbe95c446fe507efa22b770e95545d3463f2f9d22",
+  "name": "gTalkCollapsed",
+  "party": "first",
+  "purpose": {
+    "en": "Controls whether the sidebar in Salesforce Classic is open for a user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 Day",
+  "id": "db14de0b00488d964c4e62afbebf4bf81bb78ef4d0bcd7f7338fa45271155871",
+  "name": "_ce.clock_event",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie prevents repeated requests to the Clock API."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Crazy Egg",
+  "verified": false
+}

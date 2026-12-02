@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "11 Months",
+  "id": "acce8da5cc3e293fbd589e66ba925a28624e6b4629018c0a88496c385570359d",
+  "name": "__Secure-ENID",
+  "party": "third",
+  "purpose": {
+    "en": "Used by Google to prevent fraudulent login attempts. This also contains a Google user ID which can be used for statistics and marketing purposes following a successful login"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

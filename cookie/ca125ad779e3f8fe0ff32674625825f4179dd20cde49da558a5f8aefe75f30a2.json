@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "180 days",
+  "id": "ca125ad779e3f8fe0ff32674625825f4179dd20cde49da558a5f8aefe75f30a2",
+  "name": "__hs_gpc_banner_dismiss",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used when the Global Privacy Control banner is dismissed."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "HubSpot",
+  "verified": false
+}

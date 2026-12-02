@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Unknown",
+  "id": "a5fe3c7c5c7f7805735bf4bf0856981df638418bc8a2aafe83deb9d137f822a1",
+  "name": "bbsitebuilder_active",
+  "party": "first",
+  "purpose": {
+    "en": "Used to designate whether the Site Builder is active."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "vBulletin",
+  "verified": false
+}

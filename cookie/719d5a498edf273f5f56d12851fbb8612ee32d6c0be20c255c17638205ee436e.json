@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "719d5a498edf273f5f56d12851fbb8612ee32d6c0be20c255c17638205ee436e",
+  "name": "tt_neustar",
+  "party": "third",
+  "purpose": {
+    "en": "Avoid calling to Nuestar. This avoids unnecessary calls to Neustar."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Teads.com",
+  "verified": false
+}

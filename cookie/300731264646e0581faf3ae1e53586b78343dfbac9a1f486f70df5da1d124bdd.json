@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "2 years",
+  "id": "300731264646e0581faf3ae1e53586b78343dfbac9a1f486f70df5da1d124bdd",
+  "name": "ki_r",
+  "party": "third",
+  "purpose": {
+    "en": "Shopify analytics."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Shopify.com",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "55c515ca985b1b154f55a9cad1ad4b1782a4e70fcb62e1d67c338816a623312d",
+  "name": "ccec_user",
+  "party": "first",
+  "purpose": {
+    "en": "Contains information about the customer to allow retargeting."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CookieConsent.io",
+  "verified": false
+}

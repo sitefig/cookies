@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "4d7e7cb2df1a90c314a254c208b008f2d041d4fada3d66df647f8aae33c2a7fd",
+  "name": "uuid2",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie contains a unique randomly-generated value that enables the Platform to distinguish browsers and devices."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Xandr",
+  "verified": false
+}

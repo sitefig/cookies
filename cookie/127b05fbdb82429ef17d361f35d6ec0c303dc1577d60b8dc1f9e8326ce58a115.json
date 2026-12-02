@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "127b05fbdb82429ef17d361f35d6ec0c303dc1577d60b8dc1f9e8326ce58a115",
+  "name": "spbc_2fa_passed",
+  "party": "first",
+  "purpose": {
+    "en": "Dashboard. Flag defines if Two-Factor Authentication was passed."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CleanTalk",
+  "verified": false
+}

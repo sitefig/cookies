@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Unknown",
+  "id": "6b6d9901f6e0d38197995339da2aae32049e5187e02876bd5039c96bdd7a1fb4",
+  "name": "ab.storage.deviceId.*",
+  "party": "first",
+  "purpose": {
+    "en": "Randomly-generated string used to identify anonymous users, and to differentiate users’ devices and enables device-based messaging."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Braze",
+  "verified": false
+}

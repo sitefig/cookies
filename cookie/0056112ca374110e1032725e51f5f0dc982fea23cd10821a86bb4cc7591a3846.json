@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 months",
+  "id": "0056112ca374110e1032725e51f5f0dc982fea23cd10821a86bb4cc7591a3846",
+  "name": "ADS_VISITOR_ID",
+  "party": "third",
+  "purpose": {
+    "en": "Cookie required to use the options and on-site web services"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

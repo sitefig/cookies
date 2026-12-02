@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "0f66c8c62629094657ffb7df738f8a85e09660dd70bac31ee634c7e3c190bfdd",
+  "name": "plesk-sort-field",
+  "party": "first",
+  "purpose": {
+    "en": "Save the state of UI elements in Plesk"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Plesk",
+  "verified": false
+}

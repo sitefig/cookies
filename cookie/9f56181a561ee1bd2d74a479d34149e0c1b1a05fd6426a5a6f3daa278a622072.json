@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "5 Years",
+  "id": "9f56181a561ee1bd2d74a479d34149e0c1b1a05fd6426a5a6f3daa278a622072",
+  "name": "p23mn32t",
+  "party": "first",
+  "purpose": {
+    "en": "Contains a unique Base32 identifier that indicates to SSO that a user is logging in from a new device. The identifier is created based on the user login, browser, and user agent."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynatrace",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "070b5719995cdb7877f151ac5ffbcb917b8f4a88f1f604c4d4c638fdb0da0162",
+  "name": "_lo_bn",
+  "party": "first",
+  "purpose": {
+    "en": "Indicated this visitor has been banned from tracking."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Lucky Orange",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "12 months",
+  "id": "0cf73449857595621bf74b3cbd486c7139d0f9d0f0b7a793270a023935ac957f",
+  "name": "gckp",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for building user profile information across sites of a single customer where cx.js is implemented"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piano",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "session",
+  "id": "6947d2aa3c3ce04f4ff078f30387b1e5cb23b5bbcc01dc7dd9a4ed5fd268e21b",
+  "name": "_vwo_referrer",
+  "party": "first",
+  "purpose": {
+    "en": "Registers data on visitors' website-behaviour. This is used for internal analysis and website optimization."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Visual Website Optimizer",
+  "verified": false
+}

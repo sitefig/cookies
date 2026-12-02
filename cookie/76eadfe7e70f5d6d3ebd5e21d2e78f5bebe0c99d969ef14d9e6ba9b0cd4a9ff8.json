@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Session",
+  "id": "76eadfe7e70f5d6d3ebd5e21d2e78f5bebe0c99d969ef14d9e6ba9b0cd4a9ff8",
+  "name": "_twitter_sess",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set due to X integration and sharing capabilities for the social media."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "X",
+  "verified": false
+}

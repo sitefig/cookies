@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "28 days",
+  "id": "544b120b89ceb642153818dafb3bebd73d841d641b41e14dd153888c24c443db",
+  "name": "ddid",
+  "party": "third",
+  "purpose": {
+    "en": "Used to open a specific location in an advertiser's app upon installation"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Facebook",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "0c604ddc0dc10d25ec7291b7a2817718178037d8e016ce4ab4093fde8e68e6d3",
+  "name": "visitor_id*",
+  "party": "first",
+  "purpose": {
+    "en": "The visitor cookie includes a unique visitor ID and the unique identifier for your account."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

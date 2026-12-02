@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "c9251383472df5bb837e1eff82ba692cda4831ac48d0df573309dbce2627df3e",
+  "name": "recently_viewed_product*",
+  "party": "first",
+  "purpose": {
+    "en": "Stores product IDs of recently viewed products for easy navigation."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

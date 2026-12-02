@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "72111c3b7af469539cb31527ceb73d98275099c4492f12c7cc8ebac11fac33b6",
+  "name": "CookieConsentPolicy*",
+  "party": "third",
+  "purpose": {
+    "en": "Used to apply end-user cookie consent preferences set by our client-side utility."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

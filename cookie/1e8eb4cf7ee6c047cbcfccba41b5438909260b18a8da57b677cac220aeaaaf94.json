@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "1e8eb4cf7ee6c047cbcfccba41b5438909260b18a8da57b677cac220aeaaaf94",
+  "name": "__trf.src",
+  "party": "first",
+  "purpose": {
+    "en": "Registers how the user has reached the website to enable pay-out of referral commission fees to partners."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Amazon",
+  "verified": false
+}

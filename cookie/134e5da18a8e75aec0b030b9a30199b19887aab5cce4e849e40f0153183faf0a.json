@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 Weeks",
+  "id": "134e5da18a8e75aec0b030b9a30199b19887aab5cce4e849e40f0153183faf0a",
+  "name": "wistia-http2-push-disabled",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie supports performance tracking by Wistia for their Analytics, so we can see how often videos were watched and how users interacted with video functionality."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wistia",
+  "verified": false
+}

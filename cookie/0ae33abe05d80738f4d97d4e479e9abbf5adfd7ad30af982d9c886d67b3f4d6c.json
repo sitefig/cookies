@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 month",
+  "id": "0ae33abe05d80738f4d97d4e479e9abbf5adfd7ad30af982d9c886d67b3f4d6c",
+  "name": "cean_assoc",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie stores the associates Anonymous ID with logged-in user"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Crazy Egg",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "c4246e328579a92006f713e24a08a706431687a851595664437d26c48f17cbc1",
+  "name": "__insp_uid",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie contains random ID assigned to a visitor."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Inspectlet",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "37589338fa471376868785b332e5bfc8938e830e870798da9a82c10ef05598f5",
+  "name": "zsc",
+  "party": "third",
+  "purpose": {
+    "en": "Frequency capping for cookie syncing"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zeotap",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "5864e685d69c0bf79f486a5762c93a84f55903fa0d53554c605c1f203e69b991",
+  "name": "xf_inline_mod_*",
+  "party": "first",
+  "purpose": {
+    "en": "These cookies are used to store a user's currently selected inline moderation items."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Xenforo",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 days",
+  "id": "df98f71d820647692333747b57b72f1784fd4287dc080816e1905107de0f8f7b",
+  "name": "__kmp",
+  "party": "first",
+  "purpose": {
+    "en": "Used to attribute bookings referred to the visited website via Kompare's comparison and distribution services (conversion measurement). Set as a first-party cookie on the visited website; only a new referred click starts a new 30-day window, ordinary page views do not extend it."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Kompare ApS",
+  "verified": false
+}

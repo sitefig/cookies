@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "End of session (browser)",
+  "id": "ec68a0fa9c8cab8e129013e56bba192f56fcd5a958ea4d20854b5bb50ba19e4f",
+  "name": "__insp_ref",
+  "party": "third",
+  "purpose": {
+    "en": "The cookie contains the referrer source/URL"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Inspectlet",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "12 months",
+  "id": "1f797a33caafece9641a5ca2b36ef06d2fde2f3de445fee78730e05b210c0952",
+  "name": "gig_canary_ver*",
+  "party": "first",
+  "purpose": {
+    "en": "The version name of the WebSDK's canary version."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

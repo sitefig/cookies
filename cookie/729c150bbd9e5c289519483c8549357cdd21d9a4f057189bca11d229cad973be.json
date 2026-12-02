@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "729c150bbd9e5c289519483c8549357cdd21d9a4f057189bca11d229cad973be",
+  "name": "ucid",
+  "party": "first",
+  "purpose": {
+    "en": "Unique computer identifier used for generating reports, and used by the Web SDK to get saved response."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

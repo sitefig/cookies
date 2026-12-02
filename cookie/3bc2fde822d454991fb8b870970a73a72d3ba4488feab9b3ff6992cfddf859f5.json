@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "3bc2fde822d454991fb8b870970a73a72d3ba4488feab9b3ff6992cfddf859f5",
+  "name": "esctx-*",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set by Microsoft for secure authentication of the users' login details"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

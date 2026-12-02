@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "36eaeb310767b6a40b83202673f37ba162f3b9293df31b611e1aa0a667ba131b",
+  "name": "__cmpld",
+  "party": "first",
+  "purpose": {
+    "en": "Timestamp. Contains the time when the visitor last saw the consent layer."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Consentmanager.net",
+  "verified": false
+}

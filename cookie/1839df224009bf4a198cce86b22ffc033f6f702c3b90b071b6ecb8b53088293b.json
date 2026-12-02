@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "1839df224009bf4a198cce86b22ffc033f6f702c3b90b071b6ecb8b53088293b",
+  "name": "plesk-items-per-page",
+  "party": "first",
+  "purpose": {
+    "en": "Save the state of UI elements in Plesk"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Plesk",
+  "verified": false
+}

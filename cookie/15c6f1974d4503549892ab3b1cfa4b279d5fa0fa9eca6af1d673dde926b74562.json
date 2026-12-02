@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "15c6f1974d4503549892ab3b1cfa4b279d5fa0fa9eca6af1d673dde926b74562",
+  "name": "avcid-*",
+  "party": "third",
+  "purpose": {
+    "en": "ID Syncing with DSP / SSP for communications using Open RTB protocol"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "richAudience",
+  "verified": false
+}

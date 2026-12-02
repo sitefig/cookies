@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "e3cfad21695ce95e66efd5ae978d3b2c00d7711ae27d01c366e9e34f2b467b4a",
+  "name": "__tluid",
+  "party": "first",
+  "purpose": {
+    "en": "Assigns a random ID number to each visitor so that their policy consent and cookie consent preferences can be saved."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Termly",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 Days",
+  "id": "a161643c2edcd56c2d57d2bf1cf9813b4b3d00021d1e4723ff1eab71c2d5eb44",
+  "name": "_dycmc",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie maintains a simple heuristic that detects users who actively delete cookies (cookie deleters). The 'cookie deleter' markup is collected within the reported page visit data."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynamic Yield",
+  "verified": false
+}

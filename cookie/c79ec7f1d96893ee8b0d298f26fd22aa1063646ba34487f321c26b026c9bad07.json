@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "c79ec7f1d96893ee8b0d298f26fd22aa1063646ba34487f321c26b026c9bad07",
+  "name": "ATN",
+  "party": "third",
+  "purpose": {
+    "en": "Collects information on visitor behaviour on multiple websites. This information is used on the website, in order to optimize the relevance of advertisement."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Atlas",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year (in some countries, the period may be longer)",
+  "id": "0be70a485f240e5fd95238d0c3359128fad4f19c2eaa47ed775a9509391750f0",
+  "name": "yandexuid",
+  "party": "third",
+  "purpose": {
+    "en": "Registers data on visitors' website-behaviour. This is used for internal analysis and website optimization."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yandex",
+  "verified": false
+}

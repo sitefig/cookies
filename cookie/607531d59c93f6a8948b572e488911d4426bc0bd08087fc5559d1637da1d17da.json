@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 days",
+  "id": "607531d59c93f6a8948b572e488911d4426bc0bd08087fc5559d1637da1d17da",
+  "name": "_cs_ex",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores if the user is excluded from tracking. Contains the timestamp of the last time this visitor was drawn."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ContentSquare",
+  "verified": false
+}

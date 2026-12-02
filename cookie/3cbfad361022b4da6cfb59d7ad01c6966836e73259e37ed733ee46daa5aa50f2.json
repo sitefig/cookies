@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "13 months",
+  "id": "3cbfad361022b4da6cfb59d7ad01c6966836e73259e37ed733ee46daa5aa50f2",
+  "name": "cX_P",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie contains the browserId that is used in Piano products for reporting and tracking purposes"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piano",
+  "verified": false
+}

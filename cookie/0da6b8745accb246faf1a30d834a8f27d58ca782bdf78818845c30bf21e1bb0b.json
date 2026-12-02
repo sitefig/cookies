@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "0da6b8745accb246faf1a30d834a8f27d58ca782bdf78818845c30bf21e1bb0b",
+  "name": "zc_cu_exp",
+  "party": "first",
+  "purpose": {
+    "en": "Contains the expiration date for the cookie with its name."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ZOHO",
+  "verified": false
+}

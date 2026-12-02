@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "12 months",
+  "id": "cdc65a3d59c0efa5e248e8ef8af69cedba9e6aaac12285c0d3f65fde5a93e0b3",
+  "name": "gig_loginToken_*",
+  "party": "third",
+  "purpose": {
+    "en": "SAP Customer Data Cloud's Single Sign On (SSO) group login token."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

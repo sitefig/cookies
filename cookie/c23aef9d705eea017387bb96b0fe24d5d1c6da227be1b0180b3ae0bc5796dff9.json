@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3650 days",
+  "id": "c23aef9d705eea017387bb96b0fe24d5d1c6da227be1b0180b3ae0bc5796dff9",
+  "name": "session_storage_last_visited_twitch_url",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie stores the user's video player preferences using embedded Twitch video"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Twitch",
+  "verified": false
+}

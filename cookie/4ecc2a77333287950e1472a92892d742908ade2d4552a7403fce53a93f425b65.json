@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "4ecc2a77333287950e1472a92892d742908ade2d4552a7403fce53a93f425b65",
+  "name": "mage-cache-storage*",
+  "party": "first",
+  "purpose": {
+    "en": "Local storage of visitor-specific content that enables ecommerce functions."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "44d8d57d5bf062b169f9ad9b014f831818963cc468ad8231cf9855c8f9f52a0f",
+  "name": "__cmpccx",
+  "party": "first",
+  "purpose": {
+    "en": "Integer. Test if visitor left the website after seeing the consent layer."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Consentmanager.net",
+  "verified": false
+}

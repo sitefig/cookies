@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "05afda26aef999d097a8b3c1599e65e188715fb65c000d4b32d475fd81006be7",
+  "name": "moove_gdpr_popup",
+  "party": "first",
+  "purpose": {
+    "en": "When this Cookie is enabled, these Cookies are used to save your Cookie Setting Preferences."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Moove",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "e90884e7f5494bac9e3aaa33242f9b7e60b25d3ae859bc9e047e70574be0329a",
+  "name": "DYSES",
+  "party": "third",
+  "purpose": {
+    "en": "A Dynamic Yield unique identifier that operates as a key for personalization."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynamic Yield",
+  "verified": false
+}

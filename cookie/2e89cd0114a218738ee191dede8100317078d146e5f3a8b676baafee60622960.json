@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session",
+  "id": "2e89cd0114a218738ee191dede8100317078d146e5f3a8b676baafee60622960",
+  "name": "everest_session_v2",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie stores the session ID"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

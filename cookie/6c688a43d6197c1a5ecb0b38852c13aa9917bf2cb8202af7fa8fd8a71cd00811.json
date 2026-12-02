@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "6c688a43d6197c1a5ecb0b38852c13aa9917bf2cb8202af7fa8fd8a71cd00811",
+  "name": "SSPV",
+  "party": "first",
+  "purpose": {
+    "en": "Used by the Preview feature and used when the Logging Level field on the Logging & Performance tab for the Domain is set to Debug."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SiteSpect",
+  "verified": false
+}

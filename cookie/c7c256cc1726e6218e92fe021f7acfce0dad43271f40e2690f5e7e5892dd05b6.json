@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 years",
+  "id": "c7c256cc1726e6218e92fe021f7acfce0dad43271f40e2690f5e7e5892dd05b6",
+  "name": "li_gc",
+  "party": "third",
+  "purpose": {
+    "en": "Used to store guest consent to the use of cookies for non-essential purposes"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 months",
+  "id": "94ec30fbfe7d692575032bc77544f608000724a53e2cdc1b214ed3d2433d2d61",
+  "name": "sp_t",
+  "party": "third",
+  "purpose": {
+    "en": "Required to ensure the functionality of the integrated Spotify plugin. This does not result in any cross-site functionality."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Spotify",
+  "verified": false
+}

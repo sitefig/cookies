@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "15 minutes",
+  "id": "8a5bc21e824f366e703dd4bd53602f5392967407b985253f28258a29d54c17c9",
+  "name": "_lcc",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie stores IDs and time stamps (in the format yyyymmdd) of display clicks. It is a third-party cookie used to determine if a click event on a display ad applies to an Adobe Analytics hit"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

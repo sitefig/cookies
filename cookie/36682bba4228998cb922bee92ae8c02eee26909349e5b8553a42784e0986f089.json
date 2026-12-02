@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "36682bba4228998cb922bee92ae8c02eee26909349e5b8553a42784e0986f089",
+  "name": "cookieconsent_variant",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the variant of shown cookie banner"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Maxlead",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "af1f315afac35b8237cbca3248064af0be1c9120a3fc4d8151b048fa71407e40",
+  "name": "sessionFunnelEventLogged",
+  "party": "third",
+  "purpose": {
+    "en": "A generic technical cookie used for storing user session identifier in web applications"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pinterest",
+  "verified": false
+}

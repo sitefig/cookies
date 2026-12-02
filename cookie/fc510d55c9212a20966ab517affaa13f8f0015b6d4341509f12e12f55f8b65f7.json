@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "fc510d55c9212a20966ab517affaa13f8f0015b6d4341509f12e12f55f8b65f7",
+  "name": "FPtrust",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is a session cookie used to  support the opt-out process via the Network Advertising Initiative."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pubmatic",
+  "verified": false
+}

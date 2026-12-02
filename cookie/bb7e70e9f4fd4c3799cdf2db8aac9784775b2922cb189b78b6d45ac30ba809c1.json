@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "bb7e70e9f4fd4c3799cdf2db8aac9784775b2922cb189b78b6d45ac30ba809c1",
+  "name": "pid_short",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used by Xplosion/emetriq. Used to analyze the behavior of visitors to the website and derive preferences. These allow for interest-based advertising on third party websites."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Emetric",
+  "verified": false
+}

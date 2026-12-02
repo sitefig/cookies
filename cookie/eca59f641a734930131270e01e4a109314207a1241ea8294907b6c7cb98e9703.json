@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "13 months",
+  "id": "eca59f641a734930131270e01e4a109314207a1241ea8294907b6c7cb98e9703",
+  "name": "ELOQUA",
+  "party": "third",
+  "purpose": {
+    "en": "This cookies allow better understand how visitors use the website. This cookie data may be used to personalise the content or design of the website"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Oracle",
+  "verified": false
+}

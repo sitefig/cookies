@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 days",
+  "id": "3387c80594ce773fa2e3ce5ddbed1e6d713830850aaaf1be5a0ad4a96b04bf94",
+  "name": "active_template::*",
+  "party": "first",
+  "purpose": {
+    "en": "Used to store which template you are viewing on this website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Ezoic",
+  "verified": false
+}

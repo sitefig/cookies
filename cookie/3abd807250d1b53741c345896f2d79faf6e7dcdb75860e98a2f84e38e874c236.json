@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "14 days",
+  "id": "3abd807250d1b53741c345896f2d79faf6e7dcdb75860e98a2f84e38e874c236",
+  "name": "tp",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to target the audience"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Bombora",
+  "verified": false
+}

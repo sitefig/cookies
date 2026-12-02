@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 minutes, 3w or 1y depending on value",
+  "id": "1ce2511a32a68687b1a98ebd088ea99eec977757080325b566dd799fcb41f6be",
+  "name": "shopify_pay_redirect",
+  "party": "third",
+  "purpose": {
+    "en": "Used in connection with checkout."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Shopify.com",
+  "verified": false
+}

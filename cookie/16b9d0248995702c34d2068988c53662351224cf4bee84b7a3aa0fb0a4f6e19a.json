@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "16b9d0248995702c34d2068988c53662351224cf4bee84b7a3aa0fb0a4f6e19a",
+  "name": "fonts-loaded",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie checks and remembers whether you have the font used by funda. Remembering this check makes visiting the website faster."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Funda",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 minutes",
+  "id": "17c846d90c846b2e4fd37554f74de5fae6d0483def7554801eac79fcde57d1e0",
+  "name": "ezoadgid_*",
+  "party": "first",
+  "purpose": {
+    "en": "Stores an ID that connects you to an age and gender category."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Ezoic",
+  "verified": false
+}

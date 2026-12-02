@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 Days",
+  "id": "65579f1198890fb203b291bc83a5e83ff7eed22ff97e7039411dfa59d3466912",
+  "name": "ADKUID",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to store the user's unique identifier"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "AdKernel",
+  "verified": false
+}

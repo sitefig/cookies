@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "7a232cdc30cdbd421c8aa5e36327f60b60d091f1e6a7fa69a301dbf0fc4c077a",
+  "name": "n360-fueldigitalmedia",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on Fuel Digital Media by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

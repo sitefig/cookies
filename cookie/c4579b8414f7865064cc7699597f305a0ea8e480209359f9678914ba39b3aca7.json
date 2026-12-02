@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "6 months",
+  "id": "c4579b8414f7865064cc7699597f305a0ea8e480209359f9678914ba39b3aca7",
+  "name": "_bit",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is a unique identifier assigned to the user to track your use of bit.ly. Information collected includes your IP address."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Bit.ly",
+  "verified": false
+}

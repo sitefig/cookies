@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "18f0ccbc259f5364078e2f16abe40a81289585c3ced767f8bf4635a1fede9cb4",
+  "name": "tPHG-PS",
+  "party": "third",
+  "purpose": {
+    "en": "Partnerize’s tracking cookie, deployed either upon a user’s clicking of a link on a partner website, or upon the loading of a customer's image to a partner website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Partnerize",
+  "verified": false
+}

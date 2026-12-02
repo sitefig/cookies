@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "398584b3714e37cc1bd5f2133f0b08202e83f431313737a166c57002bd1ea724",
+  "name": "INGRESSCOOKIE",
+  "party": "first",
+  "purpose": {
+    "en": "Registers which server-cluster is serving the visitor. This is used in context with load balancing, in order to optimize user experience."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "NGINX",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "341130a76d3efb742a0e7710fd21f1704f7649262ea292409eff40f3e1d0fcc9",
+  "name": "_parsely_slot_click",
+  "party": "first",
+  "purpose": {
+    "en": "explicitly cleared on some tracker loads, JSON document storing positional information about a clicked internal link"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Parse.ly",
+  "verified": false
+}

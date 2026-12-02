@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "9 days",
+  "id": "cf649e526b0a4b0332d25c67b1beb0905a4f679a012c7bba4bef0a11e2946fdd",
+  "name": "msToken",
+  "party": "third",
+  "purpose": {
+    "en": "Collects information on user behaviour on multiple websites. This information is used in order to optimize the relevance of advertisement on the website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "TikTok",
+  "verified": false
+}

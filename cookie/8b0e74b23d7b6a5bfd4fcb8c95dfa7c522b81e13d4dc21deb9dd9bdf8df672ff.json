@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "8b0e74b23d7b6a5bfd4fcb8c95dfa7c522b81e13d4dc21deb9dd9bdf8df672ff",
+  "name": "SERVERID",
+  "party": "first",
+  "purpose": {
+    "en": "Load balancer cookie"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "HAProxy",
+  "verified": false
+}

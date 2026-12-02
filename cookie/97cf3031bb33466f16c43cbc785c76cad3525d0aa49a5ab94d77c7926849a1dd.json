@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Session",
+  "id": "97cf3031bb33466f16c43cbc785c76cad3525d0aa49a5ab94d77c7926849a1dd",
+  "name": "SSPR_*",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to store the user's unique identifier"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "AdKernel",
+  "verified": false
+}

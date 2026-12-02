@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "da3c5e358250b42ea5ed61f248ed0910db62c8a15e5b78c690e064e7d6e2b2c0",
+  "name": "cioLT",
+  "party": "first",
+  "purpose": {
+    "en": "Used to identify visitors in order to send transactional and targeted email messages."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Customer.io",
+  "verified": false
+}

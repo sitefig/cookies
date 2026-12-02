@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "2551a0fc21cc86b9dc52bd4ceda0fa263fcbf035acb62b11b562c77a0c6e4e71",
+  "name": "devicePixelRatio",
+  "party": "first",
+  "purpose": {
+    "en": "Used to make the site responsive to the visitor’s screen size."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

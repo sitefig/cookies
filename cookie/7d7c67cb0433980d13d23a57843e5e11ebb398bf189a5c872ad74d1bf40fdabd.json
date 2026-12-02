@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 Year",
+  "id": "7d7c67cb0433980d13d23a57843e5e11ebb398bf189a5c872ad74d1bf40fdabd",
+  "name": "WRBlock",
+  "party": "third",
+  "purpose": {
+    "en": "If a visitor to client’s website does not wish to be tracked by the software, Clicking this link shall place a cookie on the visitor’s machine for the purpose of blocking any recording by the Contentsquare software of this visitor’s session."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ContentSquare",
+  "verified": false
+}

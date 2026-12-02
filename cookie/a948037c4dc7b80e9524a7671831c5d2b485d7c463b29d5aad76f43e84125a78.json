@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "a948037c4dc7b80e9524a7671831c5d2b485d7c463b29d5aad76f43e84125a78",
+  "name": "ai_user",
+  "party": "first",
+  "purpose": {
+    "en": "This is a unique user identifier cookie enabling counting of the number of users accessing the application over time."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

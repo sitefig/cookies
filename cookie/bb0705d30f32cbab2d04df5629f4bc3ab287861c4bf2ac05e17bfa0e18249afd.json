@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "90 days",
+  "id": "bb0705d30f32cbab2d04df5629f4bc3ab287861c4bf2ac05e17bfa0e18249afd",
+  "name": "_zdshared_user_session_analytics",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is Used to track information about visits for analytics purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zendesk",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "a229fbe145721f964a8428f9eef7360deef2909fc6c3e2f4921bb600d465832c",
+  "name": "_KnowledgePageFilterMyDraftValidationStatus*",
+  "party": "first",
+  "purpose": {
+    "en": "In Salesforce Classic, used to remember the last user selection for the validation status filter for My Drafts view in Knowledge."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

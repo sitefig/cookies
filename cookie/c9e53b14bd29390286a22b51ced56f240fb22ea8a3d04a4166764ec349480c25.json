@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "20 years",
+  "id": "c9e53b14bd29390286a22b51ced56f240fb22ea8a3d04a4166764ec349480c25",
+  "name": "VisitorStatus",
+  "party": "first",
+  "purpose": {
+    "en": "Indicates if the visitor is new or returning. Used for tracking the visitors statistic in Web analytics."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Kentico",
+  "verified": false
+}

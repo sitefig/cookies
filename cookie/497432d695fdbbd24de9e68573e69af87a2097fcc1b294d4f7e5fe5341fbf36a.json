@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "End of session (browser)",
+  "id": "497432d695fdbbd24de9e68573e69af87a2097fcc1b294d4f7e5fe5341fbf36a",
+  "name": "__insp_wid",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie contains an uniqe user ID provided by the website if set up."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Inspectlet",
+  "verified": false
+}

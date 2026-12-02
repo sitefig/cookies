@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "c865678be4b229d14ae6373e353af3ff47a1c760ce63b45d5197de37990c63c1",
+  "name": "cmplz_preferences",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the setting of the preferences level of the cookie agreement."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Complianz",
+  "verified": false
+}

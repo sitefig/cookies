@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "91 days",
+  "id": "8d290972eb6f6a35bbd8b02cb3c11d660e33fb1df0aa4c43ae4f7cc19610520b",
+  "name": "id_adcloud",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores the surfer ID"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

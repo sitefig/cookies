@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "8a37f1a5c0bbc9f862bae11562a69e253438a862221efc27e13342423e439311",
+  "name": "wwwchannelme_z_sid",
+  "party": "first",
+  "purpose": {
+    "en": "The cookie is used when using the co-browsing feature."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Channel.me",
+  "verified": false
+}

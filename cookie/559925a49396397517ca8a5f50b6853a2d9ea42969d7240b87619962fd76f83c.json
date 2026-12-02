@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "559925a49396397517ca8a5f50b6853a2d9ea42969d7240b87619962fd76f83c",
+  "name": "ce_signup_partner",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie remembers the signup partner you were referred from"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Crazy Egg",
+  "verified": false
+}

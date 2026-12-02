@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 month",
+  "id": "71bc976bf51793ac001b33399c52a463edcfc45c0cd4948d7842d2f86832b5b2",
+  "name": "__uin_bw",
+  "party": "third",
+  "purpose": {
+    "en": "Collects information on visitor behaviour on multiple websites. This information is used on the website, in order to optimize the relevance of advertisement."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Sonobi",
+  "verified": false
+}

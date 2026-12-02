@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "3b106f313ee2ff432b6e00ef80f3b39a16437f76a82fe9cf0dedca18ca4af1f4",
+  "name": "sasd2",
+  "party": "third",
+  "purpose": {
+    "en": "Geolocation collection"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Equativ.com",
+  "verified": false
+}

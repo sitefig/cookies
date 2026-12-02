@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "f700e1a869c34c94577633e1980f409a9544b0b6250e5e2f9864354e258d0a93",
+  "name": "xf_toggle",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie and local storage item are used to store a user's preferences for toggling various controls open or closed."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Xenforo",
+  "verified": false
+}

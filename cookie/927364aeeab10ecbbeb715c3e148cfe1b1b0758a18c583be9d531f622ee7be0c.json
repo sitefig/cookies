@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session",
+  "id": "927364aeeab10ecbbeb715c3e148cfe1b1b0758a18c583be9d531f622ee7be0c",
+  "name": "HAPLB8*",
+  "party": "third",
+  "purpose": {
+    "en": "Sonobi sets this cookie for advertising purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Sonobi",
+  "verified": false
+}

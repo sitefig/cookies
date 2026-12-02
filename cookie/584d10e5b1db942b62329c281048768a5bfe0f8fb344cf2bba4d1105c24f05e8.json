@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "20 minutes",
+  "id": "584d10e5b1db942b62329c281048768a5bfe0f8fb344cf2bba4d1105c24f05e8",
+  "name": "pay_update_intent_id",
+  "party": "third",
+  "purpose": {
+    "en": "Used in connection with checkout."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Shopify.com",
+  "verified": false
+}

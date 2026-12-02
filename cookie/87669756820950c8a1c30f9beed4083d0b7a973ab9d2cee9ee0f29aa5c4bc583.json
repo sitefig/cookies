@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "12 months",
+  "id": "87669756820950c8a1c30f9beed4083d0b7a973ab9d2cee9ee0f29aa5c4bc583",
+  "name": "ppms_privacy_*",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the visitor’s consent to data collection and usage."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piwik",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "3853e811b79c6ab7241c1d9a68535a856177d4ec63e3eefba7b3e0405d667ddf",
+  "name": "ForceFlashSite",
+  "party": "third",
+  "purpose": {
+    "en": "When viewing a mobile site (old mobile under m.domain.com) it will force the server to display the non-mobile version and avoid redirecting to the mobile site"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wix.com",
+  "verified": false
+}

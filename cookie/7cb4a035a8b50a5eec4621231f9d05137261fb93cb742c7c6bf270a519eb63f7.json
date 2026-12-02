@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 weeks",
+  "id": "7cb4a035a8b50a5eec4621231f9d05137261fb93cb742c7c6bf270a519eb63f7",
+  "name": "smSession",
+  "party": "third",
+  "purpose": {
+    "en": "Identifies logged in site members"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wix.com",
+  "verified": false
+}

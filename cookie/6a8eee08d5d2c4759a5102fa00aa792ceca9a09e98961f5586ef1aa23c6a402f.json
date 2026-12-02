@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "6a8eee08d5d2c4759a5102fa00aa792ceca9a09e98961f5586ef1aa23c6a402f",
+  "name": "_pinterest_ct_rt",
+  "party": "first",
+  "purpose": {
+    "en": "They contain a user ID and the timestamp at which the cookie was created."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pinterest",
+  "verified": false
+}

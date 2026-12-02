@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "0c385502c8e012dde1391144af10bb72e830f422c8f902daa46d2e1a430aa823",
+  "name": "PUBRETARGET",
+  "party": "third",
+  "purpose": {
+    "en": "Pixel expiry. Used to indicate if user must be considered for various re-targeting ad campaigns running in PubMatic system."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "PubMatic",
+  "verified": false
+}

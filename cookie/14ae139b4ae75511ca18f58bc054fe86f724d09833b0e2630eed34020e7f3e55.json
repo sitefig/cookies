@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "179 days",
+  "id": "14ae139b4ae75511ca18f58bc054fe86f724d09833b0e2630eed34020e7f3e55",
+  "name": "bkpa",
+  "party": "third",
+  "purpose": {
+    "en": "Used to present the visitor with relevant content and advertisement - The service is provided by third party advertisement hubs, which facilitate real-time bidding for advertisers."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Oracle",
+  "verified": false
+}

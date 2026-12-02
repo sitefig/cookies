@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "99448e82a0388c5d432e8045ea30cb2dc693ecf32eb8a2465663608d9356c53d",
+  "name": "_UR",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used by the Bing advertising network for advertising tracking purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

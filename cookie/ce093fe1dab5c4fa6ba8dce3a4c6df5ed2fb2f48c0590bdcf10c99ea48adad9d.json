@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "ce093fe1dab5c4fa6ba8dce3a4c6df5ed2fb2f48c0590bdcf10c99ea48adad9d",
+  "name": "external_no_cache",
+  "party": "first",
+  "purpose": {
+    "en": "A flag that indicates if caching is disabled."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

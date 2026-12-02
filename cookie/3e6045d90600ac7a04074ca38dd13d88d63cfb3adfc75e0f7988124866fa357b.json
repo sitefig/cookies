@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "3e6045d90600ac7a04074ca38dd13d88d63cfb3adfc75e0f7988124866fa357b",
+  "name": "ljt_reader",
+  "party": "first",
+  "purpose": {
+    "en": "Collects data related to reader interests, context, demographics and other information on behalf of the Lijit platform with the purpose of finding interested users on websites with related content."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Federated Media Publishing",
+  "verified": false
+}

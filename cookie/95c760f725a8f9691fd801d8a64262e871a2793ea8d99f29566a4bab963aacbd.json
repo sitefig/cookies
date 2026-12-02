@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 Year",
+  "id": "95c760f725a8f9691fd801d8a64262e871a2793ea8d99f29566a4bab963aacbd",
+  "name": "CookieConsentBulkSetting-*",
+  "party": "first",
+  "purpose": {
+    "en": "Enables cookie consent across multiple websites"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Cookiebot",
+  "verified": false
+}

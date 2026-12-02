@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3 months",
+  "id": "dda74db7eefe37522d712a8bf494aff1fb821d4cec9745b9cf2b0986d8fb4b8c",
+  "name": "chkChromeAb67",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set on Google Chrome browsers that have a version above 67 and is used for testing purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pubmatic",
+  "verified": false
+}

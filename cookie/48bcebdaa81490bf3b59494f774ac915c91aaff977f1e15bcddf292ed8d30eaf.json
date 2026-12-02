@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "180 days",
+  "id": "48bcebdaa81490bf3b59494f774ac915c91aaff977f1e15bcddf292ed8d30eaf",
+  "name": "VISITOR_PRIVACY_METADATA",
+  "party": "third",
+  "purpose": {
+    "en": "Youtube visitor privacy metadata cookie"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

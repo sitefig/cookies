@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 minute",
+  "id": "5629097c4bd1918d669dc7dfe9e355f2fab538608cf1bb70ac76a80143cf0ac6",
+  "name": "_dc_gtm_*",
+  "party": "first",
+  "purpose": {
+    "en": "Used to monitor number of Google Analytics server requests"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "41633c2fad415c10a1542c5231ed2517e040ad2e650441708ddf654324db0821",
+  "name": "__Secure-authjs.session-token",
+  "party": "first",
+  "purpose": {
+    "en": "Holds the signed-in user's session (Auth.js v5, formerly NextAuth.js), set with the __Secure- prefix on HTTPS sites."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "NextAuth.js",
+  "verified": false
+}

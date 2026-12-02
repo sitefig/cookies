@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "78e0cd6dd4c17154f0100b6897452e3e895dd836a68b23fdee5cb6e64418baa6",
+  "name": "__adm_ui",
+  "party": "third",
+  "purpose": {
+    "en": "Used to track visitors on multiple websites, in order to present relevant advertisement based on the visitor's preferences."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Admatic",
+  "verified": false
+}

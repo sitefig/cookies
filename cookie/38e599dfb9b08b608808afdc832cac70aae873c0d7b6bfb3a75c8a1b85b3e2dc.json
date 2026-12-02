@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "38e599dfb9b08b608808afdc832cac70aae873c0d7b6bfb3a75c8a1b85b3e2dc",
+  "name": "cb-currency",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the user's currency preference"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Cookiebot",
+  "verified": false
+}

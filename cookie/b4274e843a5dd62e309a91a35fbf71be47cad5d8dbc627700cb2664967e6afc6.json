@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "b4274e843a5dd62e309a91a35fbf71be47cad5d8dbc627700cb2664967e6afc6",
+  "name": "x-ms-cpim-trans",
+  "party": "first",
+  "purpose": {
+    "en": "Used for tracking the transactions (number of authentication requests to Azure AD B2C) and the current transaction."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

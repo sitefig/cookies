@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "d3030dc2a84359e099225c39b1136f6f1197b7130a170167616e9869c714ddaa",
+  "name": "bscookie",
+  "party": "third",
+  "purpose": {
+    "en": "Used by LinkedIn to track the use of embedded services."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "190 days",
+  "id": "7219f2f26869d8aa1be0764710ce5637a4c53301236ce0ac7354f65045e4d66f",
+  "name": "ad-id",
+  "party": "third",
+  "purpose": {
+    "en": "Clickthroughs to Amazon websites: Noting how the user got to Amazon via this website"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Amazon",
+  "verified": false
+}

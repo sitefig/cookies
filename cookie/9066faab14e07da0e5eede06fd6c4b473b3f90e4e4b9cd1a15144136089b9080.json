@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 secs",
+  "id": "9066faab14e07da0e5eede06fd6c4b473b3f90e4e4b9cd1a15144136089b9080",
+  "name": "KCCH",
+  "party": "third",
+  "purpose": {
+    "en": "To avoid race condition in PubMatic userId generation, showad.js / universalpixel.js set this cookie first. if and only if not set already. Existence of this cookie means that current flow of the execution should not generate PubMatic userId cookie, as its already being set by other flow which has set KCCH."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "PubMatic",
+  "verified": false
+}

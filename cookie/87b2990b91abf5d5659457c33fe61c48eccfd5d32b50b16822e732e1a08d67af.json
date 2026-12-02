@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "87b2990b91abf5d5659457c33fe61c48eccfd5d32b50b16822e732e1a08d67af",
+  "name": "_hp2_hld",
+  "party": "first",
+  "purpose": {
+    "en": "Used to determine the highest-level domain a cookie can be set on (since public suffix domains block setting cookies on the top level)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ContentSquare",
+  "verified": false
+}

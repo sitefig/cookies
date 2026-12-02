@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "5aa578c31e23a26f8ea12aa39d5b69f9036188bbb53021de598ae08fabca8ed3",
+  "name": "__cmpccc*",
+  "party": "first",
+  "purpose": {
+    "en": "Consent information in custom consent format"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Consentmanager.net",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "355 days",
+  "id": "96684569c8ee6b38deec60a80d51de532e8076a36398ba05f952d2c7889b4570",
+  "name": "ja_purity_ii_tpl",
+  "party": "first",
+  "purpose": {
+    "en": "Indicates the website uses a JoomlArt template"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "JoomlArt",
+  "verified": false
+}

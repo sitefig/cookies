@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "347 days",
+  "id": "e4503efa2c4bfba829e58a5d6a39711e98f8f11afcb9a764059d74f938b89261",
+  "name": "_pinterest_cm",
+  "party": "third",
+  "purpose": {
+    "en": "Pinterest cookie ensures that you can share our website pages via Pinterest by means of the 'share' button"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pinterest",
+  "verified": false
+}

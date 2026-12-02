@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "78d5f12eac177f5a01730204a89907ca861d7e475db09fa8605b13e8fde9d708",
+  "name": "abiRedirect",
+  "party": "third",
+  "purpose": {
+    "en": "Enables import of address book during onboarding flow for users who choose to import their address book"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

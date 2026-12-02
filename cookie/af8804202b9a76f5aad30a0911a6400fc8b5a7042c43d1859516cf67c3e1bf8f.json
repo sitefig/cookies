@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "af8804202b9a76f5aad30a0911a6400fc8b5a7042c43d1859516cf67c3e1bf8f",
+  "name": "_biz_su",
+  "party": "first",
+  "purpose": {
+    "en": "Universal user ID to identify a user across multiple domains, only applicable to tenants with integration bypassing ITP limitations."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "3ce8039d38de32637f98666c14dde2e4686fdbd74469317203589531272871bf",
+  "name": "li_fat_id",
+  "party": "first",
+  "purpose": {
+    "en": "Member indirect identifier for Members for conversion tracking, retargeting, analytics"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

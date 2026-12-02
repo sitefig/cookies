@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "e286edf61c934bb5deca9cb82395778de0a0a69cd9f982616094c16010607b12",
+  "name": "SnapABugUserAlias",
+  "party": "first",
+  "purpose": {
+    "en": "Stores a unique ID string for each chat-box session. This allows the website-support to see previous issues and reconnect with the previous supporter."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SnapEngage",
+  "verified": false
+}

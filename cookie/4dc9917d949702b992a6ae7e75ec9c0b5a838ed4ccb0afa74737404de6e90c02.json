@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "4dc9917d949702b992a6ae7e75ec9c0b5a838ed4ccb0afa74737404de6e90c02",
+  "name": "DotMetrics.UniqueUserIdentityCookie",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie contains information about the current user (unique ID, creation time, current tracking mode and version)"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dot Metrics",
+  "verified": false
+}

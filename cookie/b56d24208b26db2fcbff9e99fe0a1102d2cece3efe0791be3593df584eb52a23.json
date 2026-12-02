@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "b56d24208b26db2fcbff9e99fe0a1102d2cece3efe0791be3593df584eb52a23",
+  "name": "has_js",
+  "party": "first",
+  "purpose": {
+    "en": "Drupal uses this cookie to indicate whether or not the visitors browser has JavaScript enabled."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Drupal CMS",
+  "verified": false
+}

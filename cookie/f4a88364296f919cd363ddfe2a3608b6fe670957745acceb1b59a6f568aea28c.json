@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "f4a88364296f919cd363ddfe2a3608b6fe670957745acceb1b59a6f568aea28c",
+  "name": "pxcelAcc3PC",
+  "party": "first",
+  "purpose": {
+    "en": "ShareThis Tag Management System cookie to check whether third party cookies are accepted by the browser. This is only set if there is no incoming cookie in the request."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ShareThis",
+  "verified": false
+}

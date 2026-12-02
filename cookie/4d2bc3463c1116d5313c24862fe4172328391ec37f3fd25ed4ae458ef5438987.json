@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 days",
+  "id": "4d2bc3463c1116d5313c24862fe4172328391ec37f3fd25ed4ae458ef5438987",
+  "name": "PugT",
+  "party": "third",
+  "purpose": {
+    "en": "It is used to track when the cookies were updated on the browser. It is used to limit the number of calls to server side cookie store"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "PubMatic",
+  "verified": false
+}

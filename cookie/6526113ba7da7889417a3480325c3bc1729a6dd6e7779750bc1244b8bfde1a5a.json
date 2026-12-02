@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "6526113ba7da7889417a3480325c3bc1729a6dd6e7779750bc1244b8bfde1a5a",
+  "name": "BCSessionID",
+  "party": "first",
+  "purpose": {
+    "en": "Unique identifier for the BlueConic profile."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Blueconic.com",
+  "verified": false
+}

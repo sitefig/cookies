@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "1daeddb12daee9b63f4e7faf1112c0f372febd87b2eb5f4b530933478aacb046",
+  "name": "incap_ses_*",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is set to allow a visitor to receive site content from one out of multiple servers as the visitor browses the site. This allows the visitor's session to be maintained."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Imperva",
+  "verified": false
+}

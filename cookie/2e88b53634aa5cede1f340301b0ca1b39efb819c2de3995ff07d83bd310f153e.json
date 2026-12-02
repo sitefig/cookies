@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "2e88b53634aa5cede1f340301b0ca1b39efb819c2de3995ff07d83bd310f153e",
+  "name": "SnapABugHistory",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is associated with live chat software from SnapEngage. It identifies a visitor to enable a history of engagement to be recorded."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SnapEngage",
+  "verified": false
+}

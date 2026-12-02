@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "35f38c6007c0bf0f12d1516aa3ceeb09329d3b61972d803354023e8e20987a44",
+  "name": "RUL",
+  "party": "third",
+  "purpose": {
+    "en": "Used by DoubleClick to determine if the website ad was properly displayed. This is done to make their marketing efforts more efficient."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

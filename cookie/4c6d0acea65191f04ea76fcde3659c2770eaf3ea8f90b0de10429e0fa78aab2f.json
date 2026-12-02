@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "4c6d0acea65191f04ea76fcde3659c2770eaf3ea8f90b0de10429e0fa78aab2f",
+  "name": "tc_cj_v2_cmp.",
+  "party": "third",
+  "purpose": {
+    "en": "Used for user customer journey storage for TMS deduplication (campaign storage)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

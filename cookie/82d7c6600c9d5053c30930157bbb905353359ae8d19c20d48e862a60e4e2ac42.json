@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 month",
+  "id": "82d7c6600c9d5053c30930157bbb905353359ae8d19c20d48e862a60e4e2ac42",
+  "name": "hu-consent",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the permission to use cookies for the current domain by the user"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hu-manity.co",
+  "verified": false
+}

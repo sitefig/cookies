@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "360 minutes",
+  "id": "513dc7360ce7c6c945f61d56f22875816e5917286b7575aec9f4f52aebed52a9",
+  "name": "cnfq",
+  "party": "third",
+  "purpose": {
+    "en": "Technical cookie used to trigger the injection of monitoring scripts from a CNAME"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Equativ.com",
+  "verified": false
+}

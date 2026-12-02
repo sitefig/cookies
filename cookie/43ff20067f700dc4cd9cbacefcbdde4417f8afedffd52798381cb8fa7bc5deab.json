@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "43ff20067f700dc4cd9cbacefcbdde4417f8afedffd52798381cb8fa7bc5deab",
+  "name": "c_user",
+  "party": "third",
+  "purpose": {
+    "en": "Used in conjunction with the xs cookie to authenticate your identity to Facebook. Contents: User ID"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Facebook",
+  "verified": false
+}

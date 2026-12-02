@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 Year",
+  "id": "dcedcec20dec18034a9f4f121d3bc3ad7d8d799acf5e9930964bd4e9f69fd615",
+  "name": "aws-target-visitor-id",
+  "party": "first",
+  "purpose": {
+    "en": "Used to collect anonymised information about how which web pages are visited, how long users spend on pages and what users search for."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Amazon Web Services",
+  "verified": false
+}

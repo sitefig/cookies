@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "966c9c7443d76b929a1beece761aee0267cf1e3632e2dab3450bd7ea4bb3061e",
+  "name": "pushPermState",
+  "party": "third",
+  "purpose": {
+    "en": "Used across multiple LinkedIn services to determine the user's push notification permission preference"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

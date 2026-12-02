@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "14 days",
+  "id": "bb9459dbdbbe3ee9ff06abe5a6baa51d0e3b8541a12165837430501d8256bc69",
+  "name": "am_tokens",
+  "party": "third",
+  "purpose": {
+    "en": "Presents the user with relevant content and advertisement. The service is provided by third-party advertisement hubs which facilitate real-time bidding for advertisers."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "MediaVine",
+  "verified": false
+}

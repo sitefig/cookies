@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "954e6e61378f8c174480e2ab2a971fb2419b3c5094c59a61497df88c268acdad",
+  "name": "_li_id*",
+  "party": "first",
+  "purpose": {
+    "en": "These cookies enable us to get insights about the business use of our website, based on IP addresses of the website visitors."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Leadinfo",
+  "verified": false
+}

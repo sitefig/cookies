@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 days",
+  "id": "c3d2168a13d8551ebb490e6d5f3589a5e48980b89975ccb41e76dc68ef760ccc",
+  "name": "DG_IID",
+  "party": "third",
+  "purpose": {
+    "en": "Pending"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Funda",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "End of session (browser)",
+  "id": "24504df2ebc5aa340ba57cfbdddfbfd5c67d49d4d9984781bf97ba55d1d82b73",
+  "name": "__insp_nv",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie contains a value that allows Inspectlet to know if this user is a new visitor or a returning visitor."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Inspectlet",
+  "verified": false
+}

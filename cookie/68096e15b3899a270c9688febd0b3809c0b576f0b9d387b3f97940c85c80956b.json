@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "68096e15b3899a270c9688febd0b3809c0b576f0b9d387b3f97940c85c80956b",
+  "name": "x-ms-cpim-rc",
+  "party": "first",
+  "purpose": {
+    "en": "Used for storing the relay cookie."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

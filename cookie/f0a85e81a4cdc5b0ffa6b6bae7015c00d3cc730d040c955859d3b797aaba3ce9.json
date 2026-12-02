@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "119 days",
+  "id": "f0a85e81a4cdc5b0ffa6b6bae7015c00d3cc730d040c955859d3b797aaba3ce9",
+  "name": "ud",
+  "party": "third",
+  "purpose": {
+    "en": "Collects data related to the user’s visits to the website, such as the number of visits, average time spent on the website and what pages have been loaded, with the purpose of displaying targeted ads."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nielsen",
+  "verified": false
+}

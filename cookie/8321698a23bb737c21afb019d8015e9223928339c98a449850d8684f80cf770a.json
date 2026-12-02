@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "60 minutes",
+  "id": "8321698a23bb737c21afb019d8015e9223928339c98a449850d8684f80cf770a",
+  "name": "_ym_metrika_enabled",
+  "party": "first",
+  "purpose": {
+    "en": "Checks whether other Yandex.Metrica cookies are installed correctly"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yandex",
+  "verified": false
+}

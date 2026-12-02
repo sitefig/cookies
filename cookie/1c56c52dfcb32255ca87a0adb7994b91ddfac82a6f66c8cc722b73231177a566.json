@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "1c56c52dfcb32255ca87a0adb7994b91ddfac82a6f66c8cc722b73231177a566",
+  "name": "WRIgnore",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is created to indicate that the user was not selected during random ratio check. This user will not participate again in the random ratio check for as long as the life time of the cookie."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ContentSquare",
+  "verified": false
+}

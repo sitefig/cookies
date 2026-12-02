@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "13 months",
+  "id": "e13f84e18e481df60c07f8d3dc448dd9574108abbdb268f134e082d25440ad22",
+  "name": "pbw",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie collects cached data by browser ID, operating system ID and screen size"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Equativ.com",
+  "verified": false
+}

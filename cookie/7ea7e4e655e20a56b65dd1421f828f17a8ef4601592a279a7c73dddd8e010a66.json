@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "7ea7e4e655e20a56b65dd1421f828f17a8ef4601592a279a7c73dddd8e010a66",
+  "name": "pmaAuth-*",
+  "party": "first",
+  "purpose": {
+    "en": "Per server authentication"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "phpMyAdmin",
+  "verified": false
+}

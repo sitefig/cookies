@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "448e11d2b23127e509177a2a5b4118096208be4bbea2a2ae62838699de1d6f1c",
+  "name": "_spring_KmMlArchivedArticlesList*",
+  "party": "first",
+  "purpose": {
+    "en": "In Salesforce Classic, used to configure layout properties for Archived Articles in Article Management."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "fefbdb67a3b2d570a0c29fd64907931f9340cc93cdf53b2f724c0674ac8a6024",
+  "name": "dt",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set by AddThis to allow website visitors to share content on various social networks."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Underdog Media",
+  "verified": false
+}

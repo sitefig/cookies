@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "30d8030057a915357f86d5730acfaf4c034b12575706f8f2301a167a0bca7872",
+  "name": "fbm_*",
+  "party": "third",
+  "purpose": {
+    "en": "This is a targeting cookie used to track Instagram user visits."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Meta",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "5 seconds",
+  "id": "08b7bff8ddce43cd2e708a80fce7843d82a4aaef139ae3aca8d618705499d342",
+  "name": "optimizelyRedirectData",
+  "party": "first",
+  "purpose": {
+    "en": "After Optimizely has executed a redirect experiment, stores various data from the original page so that Optimizely still has access to it on the new page."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Optimizely",
+  "verified": false
+}

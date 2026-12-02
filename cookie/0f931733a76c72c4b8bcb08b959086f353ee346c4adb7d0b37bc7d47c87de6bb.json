@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "0f931733a76c72c4b8bcb08b959086f353ee346c4adb7d0b37bc7d47c87de6bb",
+  "name": "_rp_uid",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to track users, and helps identify suspicious browsing and/or purchasing activity."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adyen",
+  "verified": false
+}

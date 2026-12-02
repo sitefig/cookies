@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "9b818c5e754b5276602ea97f29f8a233400d0ae494f5fd2bf190b23bb9569c46",
+  "name": "NEXT_LOCALE",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie can be set using a language switcher and then when a user comes back to the site it will leverage the locale specified in the cookie when redirecting from / to the correct locale location."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "NextJS",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "0c1eeccce6f114bf627c03a403d7c6e52e5b201ff1be893410a507066c9cc16b",
+  "name": "idp",
+  "party": "third",
+  "purpose": {
+    "en": "User Identification"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zeotap",
+  "verified": false
+}

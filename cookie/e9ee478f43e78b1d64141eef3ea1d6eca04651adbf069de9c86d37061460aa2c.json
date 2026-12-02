@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "e9ee478f43e78b1d64141eef3ea1d6eca04651adbf069de9c86d37061460aa2c",
+  "name": "ozone_uid",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie contains unique randomly-generated values that enable the Ozone Project to distinguish browsers and mobile devices."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "The Ozone Project",
+  "verified": false
+}

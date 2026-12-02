@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "7 days",
+  "id": "3dfa4f8a2e1ff5ce012b391d3789bceddb80f653ab5fa32838e6e926f59223fa",
+  "name": "fcookie",
+  "party": "third",
+  "purpose": {
+    "en": "Used for bot detection."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

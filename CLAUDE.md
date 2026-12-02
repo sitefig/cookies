@@ -16,3 +16,4 @@ A public database of known cookies: one JSON file per cookie under `cookie/`, a 
 - Python is always `python3 -I`, standard library only. No formatter run over `cookie/`; write files with `dumps` from the tool.
 - Run `python3 -I -m unittest discover -s tests` and `python3 -I tools/cookies.py check` before any commit. Commit only when asked. No remote exists yet; do not push.
 - Prose: plain words, short sentences, no em dashes, absolute dates.
+- `tools/import_ocd.py` (2026-12-02, ticket 187) imports the Open Cookie Database CSV as unverified entries; attribution is in `NOTICE.md`. It never overwrites a file. Rules of the import are in `README.md`.

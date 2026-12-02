@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "396 days",
+  "id": "abe9fedfbd982881c4d8d2c91f43d6edbd7f50976aea6d9f1c0ecc56d9dfbe1a",
+  "name": "TC_OUTPUT",
+  "party": "first",
+  "purpose": {
+    "en": "Used for user status storage (optin or optout) and Privacy banner display."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "3c92ddbb371f9e6b0cd89a1d30234274c386cb8f0ff7290bf72a4f96c7725c21",
+  "name": "section_data_clean",
+  "party": "first",
+  "purpose": {
+    "en": "Determines which products the user has viewed, allowing the website to promote related products."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

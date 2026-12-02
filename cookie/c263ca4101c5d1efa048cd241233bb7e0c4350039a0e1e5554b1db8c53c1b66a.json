@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "c263ca4101c5d1efa048cd241233bb7e0c4350039a0e1e5554b1db8c53c1b66a",
+  "name": "cip",
+  "party": "third",
+  "purpose": {
+    "en": "Used to present the visitor with relevant content and advertisement - The service is provided by third party advertisement hubs, which facilitate real-time bidding for advertisers."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ID5",
+  "verified": false
+}

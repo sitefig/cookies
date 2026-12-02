@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "39ed7d3d88be0d8ad778fcceb14b4a37ae816a2cd2f8c6380c93629df026c200",
+  "name": "adsrcvw1",
+  "party": "third",
+  "purpose": {
+    "en": "These cookies are only used with your consent. You can give or withdraw your consent on the third party's site or app."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yahoo",
+  "verified": false
+}

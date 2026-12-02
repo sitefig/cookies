@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "60 days",
+  "id": "5424626b932a2ff9d191f0982447a979fddd8b4be251e924370cb66900df018e",
+  "name": "cid",
+  "party": "third",
+  "purpose": {
+    "en": "Unique value to be able to identify cookies from users (same as uid)"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adform",
+  "verified": false
+}

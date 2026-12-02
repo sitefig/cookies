@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "9f36e8f677625c6edeef5eb055ff9d0b0805953617c7d096ebd691777a446fa5",
+  "name": "ckies_marketing",
+  "party": "first",
+  "purpose": {
+    "en": "Opt-out for marketing/third party/consent based cookies"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Jimdo",
+  "verified": false
+}

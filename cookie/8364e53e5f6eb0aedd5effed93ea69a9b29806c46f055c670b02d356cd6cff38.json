@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "8364e53e5f6eb0aedd5effed93ea69a9b29806c46f055c670b02d356cd6cff38",
+  "name": "CMSPreferredCulture",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the visitor's preferred content culture."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Kentico",
+  "verified": false
+}

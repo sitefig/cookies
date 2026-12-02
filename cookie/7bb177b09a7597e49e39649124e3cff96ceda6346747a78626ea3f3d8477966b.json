@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 days",
+  "id": "7bb177b09a7597e49e39649124e3cff96ceda6346747a78626ea3f3d8477966b",
+  "name": "tix_view_token",
+  "party": "first",
+  "purpose": {
+    "en": "Used for session managing private CampTix content"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

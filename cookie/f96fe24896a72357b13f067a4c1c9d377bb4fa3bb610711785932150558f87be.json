@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "5 seconds",
+  "id": "f96fe24896a72357b13f067a4c1c9d377bb4fa3bb610711785932150558f87be",
+  "name": "denial-reason-code",
+  "party": "third",
+  "purpose": {
+    "en": "Used for anti-scraping and DOS prevention"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "12 months",
+  "id": "85ce4a9fae468988f406ad3e240dc8aeca5d24f406bac49d527da6f3b112e90f",
+  "name": "wixLanguage",
+  "party": "first",
+  "purpose": {
+    "en": "Used on multilingual websites to save user language preference"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wix.com",
+  "verified": false
+}

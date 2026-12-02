@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "60 minutes",
+  "id": "324aaae440b2771fdd95ab16ad34f5791d30bf7280156c2280e1add91c5f1473",
+  "name": "acalltrackerreferrer",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is set as soon as the AdCalls JavaScript is loaded. The cookie is used to store the referrer of the visitor as quickly as possible, so that it cannot be lost. As soon as the JavaScript has been executed, this cookie is immediately deleted."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adcalls",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "10 years",
+  "id": "16d4b026062c6008cbd50d88be5194a9a3ab68a38c469ac7f71665d72a7fd027",
+  "name": "__stidv",
+  "party": "third",
+  "purpose": {
+    "en": "ShareThis cookie ID version."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ShareThis",
+  "verified": false
+}

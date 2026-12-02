@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "3bfd69427c22215d2f8c0f92311550c220634efba32cac5d236adc925148a08b",
+  "name": "xf_consent",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to store a user's cookie consent preferences."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Xenforo",
+  "verified": false
+}

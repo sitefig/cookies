@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "061d974918fbf7696bb57c10a70ede4565382a8e21895bcbc56e2c1c3e699ea0",
+  "name": "_pcus",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to User segmentation"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piano",
+  "verified": false
+}

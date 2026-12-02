@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "90 days",
+  "id": "3eb9e3c4b013ef458bf70ec144d2ae5853b32b494a65c976df230c3658796cb0",
+  "name": "DcLcid",
+  "party": "third",
+  "purpose": {
+    "en": "Saves language preference."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

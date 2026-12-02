@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "4c6a1d25ab2341cff81c224eb4aefb2a1acc19eb6192573b9291c313b3706130",
+  "name": "__txn_*",
+  "party": "first",
+  "purpose": {
+    "en": "The __txn_ cookie is an Auth0 transaction cookie used during the login process to securely manage the authentication flow between your application and Auth0"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Auth0",
+  "verified": false
+}

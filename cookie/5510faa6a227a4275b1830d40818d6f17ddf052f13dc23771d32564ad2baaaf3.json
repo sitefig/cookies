@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "5510faa6a227a4275b1830d40818d6f17ddf052f13dc23771d32564ad2baaaf3",
+  "name": "vglnk.PartnerRfsh.p",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to collect data from various website in order to present more relevant advertisement."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Disqus",
+  "verified": false
+}

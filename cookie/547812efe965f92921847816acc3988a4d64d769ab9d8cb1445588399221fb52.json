@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 minute",
+  "id": "547812efe965f92921847816acc3988a4d64d769ab9d8cb1445588399221fb52",
+  "name": "_storefront_u",
+  "party": "third",
+  "purpose": {
+    "en": "Used to facilitate updating customer account information."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Shopify.com",
+  "verified": false
+}

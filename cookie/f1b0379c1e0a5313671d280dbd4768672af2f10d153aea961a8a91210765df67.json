@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 hour",
+  "id": "f1b0379c1e0a5313671d280dbd4768672af2f10d153aea961a8a91210765df67",
+  "name": "li_gpc",
+  "party": "third",
+  "purpose": {
+    "en": "Used to remember a user's preferences on LinkedIn's Global Privacy Control"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

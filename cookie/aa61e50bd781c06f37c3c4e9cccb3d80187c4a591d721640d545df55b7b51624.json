@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 years",
+  "id": "aa61e50bd781c06f37c3c4e9cccb3d80187c4a591d721640d545df55b7b51624",
+  "name": "continuous_play_v3",
+  "party": "third",
+  "purpose": {
+    "en": "Used to keep track of whether continuous play is on or not for a user"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Vimeo",
+  "verified": false
+}

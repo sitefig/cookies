@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "e26011f48dcd3b46514b8579f449685802f72e14b86833143a35147a0134590c",
+  "name": "outbrain_dicbo_id",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie Used for conversion attribution when a browser does not allow third party cookies"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Outbrain",
+  "verified": false
+}

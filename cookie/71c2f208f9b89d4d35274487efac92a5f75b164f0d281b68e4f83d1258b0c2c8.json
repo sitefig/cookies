@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "71c2f208f9b89d4d35274487efac92a5f75b164f0d281b68e4f83d1258b0c2c8",
+  "name": "bblastvisit",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the time of the last page view."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "vBulletin",
+  "verified": false
+}

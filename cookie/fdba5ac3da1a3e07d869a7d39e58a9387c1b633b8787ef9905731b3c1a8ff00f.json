@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "fdba5ac3da1a3e07d869a7d39e58a9387c1b633b8787ef9905731b3c1a8ff00f",
+  "name": "ct_sfw_",
+  "party": "first",
+  "purpose": {
+    "en": "Group of cookies used for our SpamFireWall technology."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CleanTalk",
+  "verified": false
+}

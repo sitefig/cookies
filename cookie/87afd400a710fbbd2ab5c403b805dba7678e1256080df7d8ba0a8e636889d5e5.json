@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "87afd400a710fbbd2ab5c403b805dba7678e1256080df7d8ba0a8e636889d5e5",
+  "name": "33x_ps",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used targeted and behavioural advertising services."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "33Across",
+  "verified": false
+}

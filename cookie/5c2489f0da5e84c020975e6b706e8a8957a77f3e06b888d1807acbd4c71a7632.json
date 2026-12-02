@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "5c2489f0da5e84c020975e6b706e8a8957a77f3e06b888d1807acbd4c71a7632",
+  "name": "ymex",
+  "party": "third",
+  "purpose": {
+    "en": "Stores auxiliary information for Yandex.Metrica performance: ID creation time and their alternative values."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yandex",
+  "verified": false
+}

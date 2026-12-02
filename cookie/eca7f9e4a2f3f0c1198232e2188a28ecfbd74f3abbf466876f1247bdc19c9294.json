@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "389 days",
+  "id": "eca7f9e4a2f3f0c1198232e2188a28ecfbd74f3abbf466876f1247bdc19c9294",
+  "name": "_tt_enable_cookie",
+  "party": "first",
+  "purpose": {
+    "en": "Tracking cookie used by TikTok to identify a visitor"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "TikTok",
+  "verified": false
+}

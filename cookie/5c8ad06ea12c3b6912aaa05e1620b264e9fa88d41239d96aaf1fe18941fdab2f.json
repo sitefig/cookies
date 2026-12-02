@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "5c8ad06ea12c3b6912aaa05e1620b264e9fa88d41239d96aaf1fe18941fdab2f",
+  "name": "wires",
+  "party": "first",
+  "purpose": {
+    "en": "ProcessWire session identifier."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Processwire",
+  "verified": false
+}

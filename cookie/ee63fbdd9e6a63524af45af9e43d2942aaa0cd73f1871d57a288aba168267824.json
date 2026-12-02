@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "ee63fbdd9e6a63524af45af9e43d2942aaa0cd73f1871d57a288aba168267824",
+  "name": "KEYCLOAK_REMEMBER_ME",
+  "party": "first",
+  "purpose": {
+    "en": "Internal cookie from Keycloak."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Keycloak",
+  "verified": false
+}

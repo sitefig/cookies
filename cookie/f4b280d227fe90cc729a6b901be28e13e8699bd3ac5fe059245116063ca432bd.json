@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session",
+  "id": "f4b280d227fe90cc729a6b901be28e13e8699bd3ac5fe059245116063ca432bd",
+  "name": "dtm_tcdata_exp",
+  "party": "first",
+  "purpose": {
+    "en": "Logs timestamp for dtm_tcdata cookie"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Epsilon",
+  "verified": false
+}

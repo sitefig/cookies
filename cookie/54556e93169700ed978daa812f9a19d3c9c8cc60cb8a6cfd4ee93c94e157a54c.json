@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "54556e93169700ed978daa812f9a19d3c9c8cc60cb8a6cfd4ee93c94e157a54c",
+  "name": "partner-*",
+  "party": "third",
+  "purpose": {
+    "en": "Labeling end-users with keywords defined by a client."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Equativ.com",
+  "verified": false
+}

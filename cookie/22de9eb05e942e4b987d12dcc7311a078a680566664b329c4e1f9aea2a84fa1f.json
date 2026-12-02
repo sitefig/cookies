@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "3 years",
+  "id": "22de9eb05e942e4b987d12dcc7311a078a680566664b329c4e1f9aea2a84fa1f",
+  "name": "nmstat",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to help record the visitor's use of the website. It is used to collect statistics about site usage such as when the visitor last visited the site. This information is then used to improve the user experience on the website. This Siteimprove Analytics cookie contains a randomly generated ID used to recognize the browser when a visitor reads a page. The cookie contains no personal information and is used only for web analytics. It is also used to track the sequence of pages a visitor looks at during a visit to the site. This information can be used to reduce user journeys, and enable visitors to find relevant information quicker."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Siteimprove",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "eb04c17b377b9c099e3918c982d50e1d939de21869209870fb432f17cc24a70f",
+  "name": "_spring_KmMlMyDraftTranslationsList*",
+  "party": "first",
+  "purpose": {
+    "en": "In Salesforce Classic, used to configure layout properties for Draft Translations in Article Management."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "20 minutes",
+  "id": "90743fe25cc48f04d00a23e2e3690c14dbec8d2d7e5ea983c4d684bb0f86ed29",
+  "name": "CMSLandingPageLoaded",
+  "party": "first",
+  "purpose": {
+    "en": "Indicates that the landing page has already been visited and the Landing page activity is not logged again for the current visitor. Expires after 20 minutes and the expiration period of the key is renewed every time the website is accessed again."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Kentico",
+  "verified": false
+}

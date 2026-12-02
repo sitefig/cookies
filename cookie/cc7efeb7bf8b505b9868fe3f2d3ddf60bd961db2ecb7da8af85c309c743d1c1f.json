@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "6 months",
+  "id": "cc7efeb7bf8b505b9868fe3f2d3ddf60bd961db2ecb7da8af85c309c743d1c1f",
+  "name": "__Secure-OSID",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to collect website statistics and track conversion rates and Google ad personalisation"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

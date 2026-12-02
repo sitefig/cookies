@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "49891a5d1dddac1c53bc1c2da73a276023d22d1f82417d30b47a5eab754f1238",
+  "name": "Kiyohnl",
+  "party": "third",
+  "purpose": {
+    "en": "Cookies are associated with the use of Kiyoh to collect and display customer reviews"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Kiyoh",
+  "verified": false
+}

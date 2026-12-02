@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "031881a048259ba06c4848e667272d13bd23c1b25ff79992186e0f862283dbf0",
+  "name": "be_lastLoginProvider",
+  "party": "first",
+  "purpose": {
+    "en": "Stores information about the last login provider when logging into TYPO3 Backend"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "TYPO3",
+  "verified": false
+}

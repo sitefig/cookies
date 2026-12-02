@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "9 years",
+  "id": "8782cdb5392dd64a7f764af9ddb2e7e8440e6374d1927b9d9fe273d87684a818",
+  "name": "ig_cb",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie enables the correct functionality of the Instagram plugins, such as embedded Instagram posts"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Meta",
+  "verified": false
+}

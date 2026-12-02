@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "89 Days",
+  "id": "aed4d031bfa969bd04808bef4406a24d8618b9f9b7d91a370cd28709a2895962",
+  "name": "pxid",
+  "party": "first",
+  "purpose": {
+    "en": "Typically, it is enabled when a Publisher owned multiple domains and has an interest in identifying their users consistently across their domains. The URL of the referrer header has to match a pre-configured list of domains (configured in the Permutive dashboard). We refer to this service as the “Secure Permutive 3P cookie”, and will not be shared between Publishers. This PXID 3P cookie varies Publisher by Publisher."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Permutive",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "ff7ee42cbcd468493b6500a5754872cfe11d42fce6fd91c2156b291b811d9f9e",
+  "name": "bbsessionhash",
+  "party": "first",
+  "purpose": {
+    "en": "Used to track the current session from the database."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "vBulletin",
+  "verified": false
+}

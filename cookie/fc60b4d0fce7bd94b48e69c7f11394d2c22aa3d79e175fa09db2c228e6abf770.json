@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "fc60b4d0fce7bd94b48e69c7f11394d2c22aa3d79e175fa09db2c228e6abf770",
+  "name": "__tlbcpv",
+  "party": "first",
+  "purpose": {
+    "en": "Used to record the cookie consent preferences of visitors"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Termly",
+  "verified": false
+}

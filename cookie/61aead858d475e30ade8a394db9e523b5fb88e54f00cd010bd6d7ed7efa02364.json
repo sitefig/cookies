@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "61aead858d475e30ade8a394db9e523b5fb88e54f00cd010bd6d7ed7efa02364",
+  "name": "dtm_user_id",
+  "party": "first",
+  "purpose": {
+    "en": "Used to identify users registration"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Epsilon",
+  "verified": false
+}

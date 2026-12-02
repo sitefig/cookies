@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "8a33c53b783d99d5762ababdeecbf9dc22f8021dedd6a3e4f317abef15fc2fd8",
+  "name": "_biz_flagsA",
+  "party": "first",
+  "purpose": {
+    "en": "A cookie that stores various user information, such as form submission, cross-domain migration, view-through pixel, tracking opt-out status, etc."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

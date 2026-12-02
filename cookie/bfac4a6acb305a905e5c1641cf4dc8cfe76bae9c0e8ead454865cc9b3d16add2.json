@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "bfac4a6acb305a905e5c1641cf4dc8cfe76bae9c0e8ead454865cc9b3d16add2",
+  "name": "_zendesk_cookie",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie saves arbitrary preference settings. Two factor authentication features and device tracking will not work without it."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zendesk",
+  "verified": false
+}

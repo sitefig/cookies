@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "ff002d3893bff031284ad13241c46bac9ce3312c9699cfffa6952d39da248fdf",
+  "name": "ezosuibasgeneris-1",
+  "party": "first",
+  "purpose": {
+    "en": "Used to uniquely identify you across different websites on the internet so your experience can be customized."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Ezoic",
+  "verified": false
+}

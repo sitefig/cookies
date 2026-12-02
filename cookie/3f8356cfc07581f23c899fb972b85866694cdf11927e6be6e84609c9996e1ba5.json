@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 weeks",
+  "id": "3f8356cfc07581f23c899fb972b85866694cdf11927e6be6e84609c9996e1ba5",
+  "name": "SCM",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to store the user's unique identifier"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Smaato",
+  "verified": false
+}

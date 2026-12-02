@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 hour",
+  "id": "179076c756e78c1f971f81dd8b55b2e0259afc52f5f2618db33f802ade8a1fb5",
+  "name": "mage-banners-cache-storage",
+  "party": "first",
+  "purpose": {
+    "en": "Stores banner content locally to improve performance."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

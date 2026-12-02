@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "f968515275437acaba1f9dc4abc4b0c2f8d783070841aabbf604806c6c828942",
+  "name": "pa_uid",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set by Perfect Audience and is used for advertising purposes based on user behavior data."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Perfect Audience",
+  "verified": false
+}

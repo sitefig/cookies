@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "3b22f799c5243f6c9dfa77f94161392db0cf6b0e7cfa1df90d4a35ea4971f919",
+  "name": "Hm_lvt_",
+  "party": "first",
+  "purpose": {
+    "en": "Record the first access timestamp"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Baidu",
+  "verified": false
+}

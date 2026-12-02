@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session cookie",
+  "id": "00c2ddeb341a222a4a49af3f69989d52da8a57bb606da6e3c8bb2c55832468b4",
+  "name": "TestIfCookie",
+  "party": "first",
+  "purpose": {
+    "en": "Technical cookie used to test if persistent cookies are accepted"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Equativ.com",
+  "verified": false
+}

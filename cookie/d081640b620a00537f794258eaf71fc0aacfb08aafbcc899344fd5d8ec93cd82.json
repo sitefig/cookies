@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "d081640b620a00537f794258eaf71fc0aacfb08aafbcc899344fd5d8ec93cd82",
+  "name": "_gh_sess",
+  "party": "third",
+  "purpose": {
+    "en": "_gh_sess\tThis cookie is used for temporary application and framework state between pages like what step the user is on in a multiple step form."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "GitHub",
+  "verified": false
+}

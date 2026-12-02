@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "db22f46182089ead131a74c2c9a5304215e9c6d224b5dcd61fb408c7d9a63165",
+  "name": "auth-token",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for authentication & authorization"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Twitch",
+  "verified": false
+}

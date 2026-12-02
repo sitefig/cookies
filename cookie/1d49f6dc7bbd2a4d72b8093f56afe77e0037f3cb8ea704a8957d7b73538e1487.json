@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "6 minutes",
+  "id": "1d49f6dc7bbd2a4d72b8093f56afe77e0037f3cb8ea704a8957d7b73538e1487",
+  "name": "_vfz",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to stores referral data for analytics"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Viafoura",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "701bee131623ffcfe2d7532123a0ebe049ae50673f717e6431430fb1da19cb15",
+  "name": "_rdt_uuid",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is set by Reddit and is used for remarketing on reddit.com."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Reddit",
+  "verified": false
+}

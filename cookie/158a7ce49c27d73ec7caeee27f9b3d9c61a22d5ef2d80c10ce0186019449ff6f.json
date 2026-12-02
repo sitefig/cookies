@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 years",
+  "id": "158a7ce49c27d73ec7caeee27f9b3d9c61a22d5ef2d80c10ce0186019449ff6f",
+  "name": "matomo_ignore",
+  "party": "first",
+  "purpose": {
+    "en": "cookie will be a third party cookie. This cookie does not contain personal information or any ID and the cookie value is the same for all visitors)"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Matomo",
+  "verified": false
+}

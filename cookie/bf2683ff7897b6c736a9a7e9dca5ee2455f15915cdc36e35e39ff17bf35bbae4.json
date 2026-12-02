@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "bf2683ff7897b6c736a9a7e9dca5ee2455f15915cdc36e35e39ff17bf35bbae4",
+  "name": "_TCCookieSync",
+  "party": "first",
+  "purpose": {
+    "en": "Used to store the date of the last cookie synchronisation with the partner (set in local storage by default, and cookie if local storage not available)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

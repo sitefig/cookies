@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 seconds",
+  "id": "b9e0066f116a390810c17dc0b46c465485e3a35bb148cd6927769eb2979ed492",
+  "name": "_gali",
+  "party": "first",
+  "purpose": {
+    "en": "Used by Google Analytics to determine which links on a page are being clicked"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

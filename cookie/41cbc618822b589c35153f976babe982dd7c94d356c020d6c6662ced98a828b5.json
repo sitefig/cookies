@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "41cbc618822b589c35153f976babe982dd7c94d356c020d6c6662ced98a828b5",
+  "name": "enforce_policy",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is provided by Paypal. The cookie is used in context with transactions on the website - The cookie is necessary for secure transactions."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "PayPal",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "ef5dd6d2c789afd1d0bbc6817c1823e0c35f930308563b4f25df9b5fc0aa1426",
+  "name": "tsrvid",
+  "party": "first",
+  "purpose": {
+    "en": "Feedback company review cookie"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "FeedbackCompany",
+  "verified": false
+}

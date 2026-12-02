@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "966c004b44be329e1d7358a24e0075f45075034f5b8d1109b9e5347b4fed4240",
+  "name": "lloopch_loid",
+  "party": "first",
+  "purpose": {
+    "en": "Determines whether to send the user to a specific portal login or an app login."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

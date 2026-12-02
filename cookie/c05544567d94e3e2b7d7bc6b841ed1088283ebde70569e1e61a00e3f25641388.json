@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "c05544567d94e3e2b7d7bc6b841ed1088283ebde70569e1e61a00e3f25641388",
+  "name": "x-ms-cpim-csrf",
+  "party": "first",
+  "purpose": {
+    "en": "Cross-Site Request Forgery token used for CRSF protection. For more information, read the Cross-Site request forgery token section."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

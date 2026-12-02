@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "180 days",
+  "id": "1e9589551ac50556a9faadfdadcb6285b84825ff03eba80b6f70ab382d2fd745",
+  "name": "__hs_notify_banner_dismiss",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used when the website uses a Notify consent banner type."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "HubSpot",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "99fdbe4bfac45e33a3bdb865f81e9e6ff480762089eaeb72876dea3e6fc211bc",
+  "name": "login_redirect",
+  "party": "first",
+  "purpose": {
+    "en": "Preserves the destination page that was loading before the customer was directed to log in."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "9c1ab2d8b32f1a50c670b5560ade24ea2b91019b9d1502c21d782908ddbf3333",
+  "name": "_ym_d",
+  "party": "first",
+  "purpose": {
+    "en": "Saves the date of the user's first site session"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yandex",
+  "verified": false
+}

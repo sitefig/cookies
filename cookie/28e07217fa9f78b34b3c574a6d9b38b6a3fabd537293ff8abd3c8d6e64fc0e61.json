@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "296 days",
+  "id": "28e07217fa9f78b34b3c574a6d9b38b6a3fabd537293ff8abd3c8d6e64fc0e61",
+  "name": "GRV_IDU",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to store the user's unique identifier"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Groovinads",
+  "verified": false
+}

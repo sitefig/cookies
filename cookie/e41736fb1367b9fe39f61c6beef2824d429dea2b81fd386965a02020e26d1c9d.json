@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "e41736fb1367b9fe39f61c6beef2824d429dea2b81fd386965a02020e26d1c9d",
+  "name": "KEYCLOAK_SESSION",
+  "party": "first",
+  "purpose": {
+    "en": "ID of the current browser session"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Keycloak",
+  "verified": false
+}

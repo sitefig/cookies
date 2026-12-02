@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "90 days",
+  "id": "6cfa9e5ce709043235d294aed65f3545e53adba4379d6fd6681c2d09173e4d0d",
+  "name": "usersync",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie contains data denoting whether a cookie ID is synced with our partners. ID syncing enables our partners to use their data from outside the Platform on the Platform."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Xandr",
+  "verified": false
+}

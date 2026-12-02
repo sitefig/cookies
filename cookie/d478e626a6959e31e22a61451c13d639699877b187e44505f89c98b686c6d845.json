@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "d478e626a6959e31e22a61451c13d639699877b187e44505f89c98b686c6d845",
+  "name": "_u",
+  "party": "third",
+  "purpose": {
+    "en": "Tracks interaction on a website after having clicked on a Bing ad"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

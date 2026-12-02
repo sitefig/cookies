@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "540 days",
+  "id": "9f06e0e629c25ffbd499d098e5c56360d0c4f7b5666c03bd9f520f67b9aa2813",
+  "name": "client_bslstuid",
+  "party": "first",
+  "purpose": {
+    "en": "Registers statistical data about the behavior of visitors to the website. Used for internal analysis by the website administrator."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Beslist.nl",
+  "verified": false
+}

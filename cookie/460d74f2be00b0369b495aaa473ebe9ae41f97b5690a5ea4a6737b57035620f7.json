@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "460d74f2be00b0369b495aaa473ebe9ae41f97b5690a5ea4a6737b57035620f7",
+  "name": "nsid",
+  "party": "third",
+  "purpose": {
+    "en": "Cookie for fraud detection. When making a payment via PayPal these cookies are issued – PayPal session/security"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "PayPal",
+  "verified": false
+}

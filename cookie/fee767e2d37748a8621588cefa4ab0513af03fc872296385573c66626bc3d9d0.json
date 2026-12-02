@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "7 days",
+  "id": "fee767e2d37748a8621588cefa4ab0513af03fc872296385573c66626bc3d9d0",
+  "name": "__hs_initial_opt_in",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to prevent the banner from always displaying when visitors are browsing in strict mode."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "HubSpot",
+  "verified": false
+}

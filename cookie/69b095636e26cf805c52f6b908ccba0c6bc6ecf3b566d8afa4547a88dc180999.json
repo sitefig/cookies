@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Unknown",
+  "id": "69b095636e26cf805c52f6b908ccba0c6bc6ecf3b566d8afa4547a88dc180999",
+  "name": "lhc_ldep",
+  "party": "first",
+  "purpose": {
+    "en": "Stores required department id. To disable user to change department."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Live helper chat",
+  "verified": false
+}

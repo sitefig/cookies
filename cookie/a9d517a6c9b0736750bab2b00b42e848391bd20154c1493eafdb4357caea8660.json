@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "15 days",
+  "id": "a9d517a6c9b0736750bab2b00b42e848391bd20154c1493eafdb4357caea8660",
+  "name": "queryString",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to persist marketing tracking parameters"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

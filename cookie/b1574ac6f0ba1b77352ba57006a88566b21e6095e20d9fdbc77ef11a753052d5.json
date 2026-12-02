@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 month",
+  "id": "b1574ac6f0ba1b77352ba57006a88566b21e6095e20d9fdbc77ef11a753052d5",
+  "name": "ttbprf",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for user segmentation"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Totvs",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "12 months",
+  "id": "f087fee93b398c6948a17913c87d1fc0c46fd3316891117952ed682208594ce1",
+  "name": "SAML_*",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is saved by SAML SP to manage the SAML session information and, specifically, the parameters needed for logout."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

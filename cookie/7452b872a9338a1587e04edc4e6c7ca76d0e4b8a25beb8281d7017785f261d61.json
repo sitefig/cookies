@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "7452b872a9338a1587e04edc4e6c7ca76d0e4b8a25beb8281d7017785f261d61",
+  "name": "BFB",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for advertisement tracking purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

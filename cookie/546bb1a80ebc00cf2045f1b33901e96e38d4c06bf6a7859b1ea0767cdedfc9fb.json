@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "546bb1a80ebc00cf2045f1b33901e96e38d4c06bf6a7859b1ea0767cdedfc9fb",
+  "name": "__stid",
+  "party": "third",
+  "purpose": {
+    "en": "The __stid cookie is set as part of the ShareThis service and monitors user-activity, e.g. Web pages viewed, navigation from page to page, time spent on each page etc."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ShareThis",
+  "verified": false
+}

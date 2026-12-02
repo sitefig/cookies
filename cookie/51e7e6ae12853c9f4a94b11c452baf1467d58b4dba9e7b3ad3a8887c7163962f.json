@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "51e7e6ae12853c9f4a94b11c452baf1467d58b4dba9e7b3ad3a8887c7163962f",
+  "name": "ACLUSR",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for advertisement tracking purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

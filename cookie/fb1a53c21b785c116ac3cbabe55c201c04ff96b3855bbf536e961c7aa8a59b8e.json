@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "10 years",
+  "id": "fb1a53c21b785c116ac3cbabe55c201c04ff96b3855bbf536e961c7aa8a59b8e",
+  "name": "st_optout",
+  "party": "third",
+  "purpose": {
+    "en": "ShareThis cookie set to indicate that user has opted out from data collection."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ShareThis",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "f765c3241a1c86248a5cae5597faede43288ba645b20ebbc3722a4ef074a7c92",
+  "name": "swym-pid",
+  "party": "first",
+  "purpose": {
+    "en": "Unique identifier to track merchants and their wishlist settings."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Swym",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1825 days",
+  "id": "4485152e10be22e5e664f96ef38ed2d43b493565772b42ffa3a823c2849c3665",
+  "name": "CTK",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to provide a more consistent user experience across sessions by providing improved job recommendations and other services we offer on Indeed. This also helps Indeed analyze in aggregate the best way to help people get jobs. This cookie does not use 3rd party data and is not used for targeting."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Indeed",
+  "verified": false
+}

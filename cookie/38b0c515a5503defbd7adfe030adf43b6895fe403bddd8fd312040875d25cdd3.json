@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "38b0c515a5503defbd7adfe030adf43b6895fe403bddd8fd312040875d25cdd3",
+  "name": "lcsrc",
+  "party": "third",
+  "purpose": {
+    "en": "Technical cookie used to refresh date serialized in ISO format"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Equativ.com",
+  "verified": false
+}

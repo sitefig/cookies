@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "d0bf032167a5faacb3a4e09772d67cfbe5dd989d8d01115210bf0af5bfc2a77f",
+  "name": "woocommerce_recently_viewed",
+  "party": "third",
+  "purpose": {
+    "en": "Powers the Recent Viewed Products widget"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WooCommerce",
+  "verified": false
+}

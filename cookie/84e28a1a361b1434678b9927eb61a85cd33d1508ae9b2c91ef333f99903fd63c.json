@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 minutes",
+  "id": "84e28a1a361b1434678b9927eb61a85cd33d1508ae9b2c91ef333f99903fd63c",
+  "name": "_rd_wa_first_session*",
+  "party": "first",
+  "purpose": {
+    "en": "Save the website from which the visitor first accessed."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "RD Station",
+  "verified": false
+}

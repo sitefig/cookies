@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "347 days",
+  "id": "44c14b06905250d0cd8820dfb1e586943db3d2b6061246ac5d00057911cb58a2",
+  "name": "comment_author_*",
+  "party": "first",
+  "purpose": {
+    "en": "Used to tracked comment author name, if “Save my name, email, and website in this browser for the next time I comment.” is checked"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

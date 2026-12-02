@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "400 days",
+  "id": "f1abe0f9dd3aea895920e2a1a4fe7f937b645223c4d2c652ac6b9ca8bfecbd16",
+  "name": "XANDR_PANID",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie registers data on the visitor. The information is used to optimize advertisement relevance."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Xandr",
+  "verified": false
+}

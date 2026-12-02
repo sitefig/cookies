@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session",
+  "id": "d00fa6b8f704f1c7365f4964b245aeb251b710ac08b3970481749688e93532c7",
+  "name": "TCREDIRECT_DEDUP",
+  "party": "first",
+  "purpose": {
+    "en": "Used when the deduplication is based on CAMPAIGN tracking"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "65769aea90f160207accbe3a234df87f21be4f5fd99c200f370778777701dae8",
+  "name": "st_chc",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to store Cookie-sync"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "seedtag.com",
+  "verified": false
+}

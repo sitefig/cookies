@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "7 days",
+  "id": "6dd1cc2495779e6bf86beb1ef70e54ee78cdaff0428a3d1f00d3693301542bb2",
+  "name": "EBFC*",
+  "party": "third",
+  "purpose": {
+    "en": "Registers max. total number of impressions (frequency cap) for expanding advertisements (expandables)"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adform",
+  "verified": false
+}

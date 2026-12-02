@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "End of session (browser)",
+  "id": "12d3687ff7f8f1c7ff2e2dd82d70bcdb0c52aea497dc1355de36e1ba0ac12495",
+  "name": "ACH01",
+  "party": "third",
+  "purpose": {
+    "en": "Maintains information about which ad and where the user clicked on the ad."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

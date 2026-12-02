@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "d408220de0b7c0b01a91d1597c4d78be43abd3786002b120f9d7dcb0273d0edf",
+  "name": "_hjCookieTest",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie checks to see if the Hotjar Tracking Code can use cookies. If it can, a value of 1 is set."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "session",
+  "id": "e2ff108c9f3810eaeadd0565b4d31d33db1493d2460c455c70ccc04fb8b1f476",
+  "name": "stg_externalReferrer",
+  "party": "first",
+  "purpose": {
+    "en": "Stores an URL of a website that referred a visitor to your website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piwik",
+  "verified": false
+}

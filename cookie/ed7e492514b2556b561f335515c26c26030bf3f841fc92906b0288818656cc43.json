@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "ed7e492514b2556b561f335515c26c26030bf3f841fc92906b0288818656cc43",
+  "name": "n360_triplelift",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on Triplelift by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

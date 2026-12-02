@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 month",
+  "id": "fb163328522968455f2975e439d553ee9858b05351551f0b0617d8702b0e0350",
+  "name": "uesign",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to manage the security of the applications."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ZOHO",
+  "verified": false
+}

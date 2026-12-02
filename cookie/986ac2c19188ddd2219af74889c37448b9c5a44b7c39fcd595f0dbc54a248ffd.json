@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "986ac2c19188ddd2219af74889c37448b9c5a44b7c39fcd595f0dbc54a248ffd",
+  "name": "_pangle",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is to measure and improve the performance of your advertising campaigns and to personalize the user's ad experiences delivered by the Pangle ad network."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pangle",
+  "verified": false
+}

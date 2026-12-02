@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "0fe5118bc8f41b64ef82cc319d2aa18ac34e8312624b50672aaf6711a91ab5f7",
+  "name": "lkqdid",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to identify the physical location of mobile devices and operating system device identifiers."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Verve",
+  "verified": false
+}

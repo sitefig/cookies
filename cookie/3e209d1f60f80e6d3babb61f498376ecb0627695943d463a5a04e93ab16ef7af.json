@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "10 years",
+  "id": "3e209d1f60f80e6d3babb61f498376ecb0627695943d463a5a04e93ab16ef7af",
+  "name": "_global_lucky_opt_out",
+  "party": "first",
+  "purpose": {
+    "en": "If set, will not run Lucky Orange. Set via our opt out links."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Lucky Orange",
+  "verified": false
+}

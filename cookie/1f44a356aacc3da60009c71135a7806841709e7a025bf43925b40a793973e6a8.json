@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 Year",
+  "id": "1f44a356aacc3da60009c71135a7806841709e7a025bf43925b40a793973e6a8",
+  "name": "bh",
+  "party": "third",
+  "purpose": {
+    "en": "Collects data on user behaviour and interaction in order to optimize the website and make advertisement on the website more relevant."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yandex",
+  "verified": false
+}

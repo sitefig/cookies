@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "d290d699ba020fe300d5803f8f97c9c52077e6520379179c5ca9698ae6754fbf",
+  "name": "hideIdentityDialog",
+  "party": "first",
+  "purpose": {
+    "en": "Hides the dialog box that informs that the current user is logged out when switching to another user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

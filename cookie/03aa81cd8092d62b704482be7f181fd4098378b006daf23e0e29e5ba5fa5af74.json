@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "03aa81cd8092d62b704482be7f181fd4098378b006daf23e0e29e5ba5fa5af74",
+  "name": "axeptio_all_vendors",
+  "party": "first",
+  "purpose": {
+    "en": "Lists all available vendors subject to the user's consent"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Axeptio",
+  "verified": false
+}

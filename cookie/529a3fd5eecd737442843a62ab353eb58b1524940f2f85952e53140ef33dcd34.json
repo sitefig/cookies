@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "5 years",
+  "id": "529a3fd5eecd737442843a62ab353eb58b1524940f2f85952e53140ef33dcd34",
+  "name": "MSPAuth",
+  "party": "third",
+  "purpose": {
+    "en": "Helps to authenticate you when you sign in with your Microsoft account."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

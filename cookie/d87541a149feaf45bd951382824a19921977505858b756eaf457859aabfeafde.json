@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "d87541a149feaf45bd951382824a19921977505858b756eaf457859aabfeafde",
+  "name": "_shopify_essential_*",
+  "party": "first",
+  "purpose": {
+    "en": "Contains an opaque token that is used to identify a device for all essential purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Shopify.com",
+  "verified": false
+}

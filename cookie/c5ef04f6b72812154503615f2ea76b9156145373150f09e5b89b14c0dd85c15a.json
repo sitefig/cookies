@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "12 months",
+  "id": "c5ef04f6b72812154503615f2ea76b9156145373150f09e5b89b14c0dd85c15a",
+  "name": "apiDomain_*",
+  "party": "third",
+  "purpose": {
+    "en": "The shared domain API calls for all sites in a group should be sent to."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

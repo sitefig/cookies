@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "e57020fdc11dde4cfd73ea9fc39a2e66f80c670f6de06eb82645c204bf26d841",
+  "name": "lil-lang",
+  "party": "third",
+  "purpose": {
+    "en": "Stores user's selected language setting for LinkedIn Learning"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

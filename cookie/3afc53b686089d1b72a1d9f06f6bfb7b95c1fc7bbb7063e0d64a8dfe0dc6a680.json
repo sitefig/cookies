@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3 hours",
+  "id": "3afc53b686089d1b72a1d9f06f6bfb7b95c1fc7bbb7063e0d64a8dfe0dc6a680",
+  "name": "force-stream",
+  "party": "third",
+  "purpose": {
+    "en": "Used to properly route server requests within Salesforce infrastructure for sticky sessions."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

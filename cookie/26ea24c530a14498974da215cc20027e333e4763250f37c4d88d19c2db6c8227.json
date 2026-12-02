@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 month",
+  "id": "26ea24c530a14498974da215cc20027e333e4763250f37c4d88d19c2db6c8227",
+  "name": "Nop.customer",
+  "party": "first",
+  "purpose": {
+    "en": "Customer cookie. Used to identifier guest customers."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "nopCommerce",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "0406c4fc131a6b3cf8af78a77d746bf9527124e000c8be8e26ed149e58d08e3b",
+  "name": "tt_salesforce",
+  "party": "third",
+  "purpose": {
+    "en": "Avoid calling to Salesforce. This avoids unnecessary calls to Salesforce."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Teads.com",
+  "verified": false
+}

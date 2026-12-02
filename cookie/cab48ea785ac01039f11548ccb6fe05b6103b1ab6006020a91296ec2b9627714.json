@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "cab48ea785ac01039f11548ccb6fe05b6103b1ab6006020a91296ec2b9627714",
+  "name": "KC_AUTH_STATE",
+  "party": "first",
+  "purpose": {
+    "en": "Internal cookie from Keycloak. To manage the authentication state"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Keycloak",
+  "verified": false
+}

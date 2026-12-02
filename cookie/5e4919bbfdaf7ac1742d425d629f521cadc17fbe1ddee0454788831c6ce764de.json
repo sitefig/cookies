@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "End of session (browser)",
+  "id": "5e4919bbfdaf7ac1742d425d629f521cadc17fbe1ddee0454788831c6ce764de",
+  "name": "x-ms-gateway-slice",
+  "party": "third",
+  "purpose": {
+    "en": "Identifies a gateway for load balancing."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

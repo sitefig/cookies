@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "e6afb2c157f10df4a0b33676bc1cf7b53ae1dd71d404027b36f4ea4651fe54b7",
+  "name": "RRetURL",
+  "party": "third",
+  "purpose": {
+    "en": "Used for 'log in as' to return to original page."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

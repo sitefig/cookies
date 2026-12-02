@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "867a04b8aa561e2b556bc531b01d7aa04c402fd33066646eeca277ead7f4e97a",
+  "name": "wporg_locale",
+  "party": "first",
+  "purpose": {
+    "en": "Used to persist a user’s locale configuration."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

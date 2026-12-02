@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 days",
+  "id": "09a35400dea5c628665b6e5915496f6bd049e03a777d41f8d0d00318a6f87e96",
+  "name": "acalltracker",
+  "party": "first",
+  "purpose": {
+    "en": "Adcalls call tracking: ID, phone number"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adcalls",
+  "verified": false
+}

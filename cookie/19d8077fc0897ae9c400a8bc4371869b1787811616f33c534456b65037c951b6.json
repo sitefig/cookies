@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session",
+  "id": "19d8077fc0897ae9c400a8bc4371869b1787811616f33c534456b65037c951b6",
+  "name": "GoogleAdServingTest",
+  "party": "first",
+  "purpose": {
+    "en": "Used to register what ads have been displayed to the user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

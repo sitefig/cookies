@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "d8dc7d218803c77119696cd480b47560545c2170f4af3479082d90b645aaec42",
+  "name": "privacypillar-google-consent",
+  "party": "first",
+  "purpose": {
+    "en": "Information about the visitor's Google vendor choices is stored by this cookie."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "PrivacyPillar",
+  "verified": false
+}

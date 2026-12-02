@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 minutes",
+  "id": "5f40f7112e4c005d33a09700ed444760f31b2f04d89e14de2946e3dd329a50a4",
+  "name": "_sp_ses.*",
+  "party": "first",
+  "purpose": {
+    "en": "Used to identify if the user is in an active session on a site or if this is a new session for a user (i.e. cookie doesn’t exist or has expired)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Snowplow",
+  "verified": false
+}

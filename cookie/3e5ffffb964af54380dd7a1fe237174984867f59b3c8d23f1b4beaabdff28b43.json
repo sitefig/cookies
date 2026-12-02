@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "3e5ffffb964af54380dd7a1fe237174984867f59b3c8d23f1b4beaabdff28b43",
+  "name": "zc_show",
+  "party": "first",
+  "purpose": {
+    "en": "Collects data on visitors' preferences and behaviour on the website - This information is used make content and advertisement more relevant to the specific visitor."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ZOHO",
+  "verified": false
+}

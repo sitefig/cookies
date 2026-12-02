@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "3bea44f95b17af14e750df7ab567b80b5e9aaaab87c2b4c1204f2269f98af653",
+  "name": "disco",
+  "party": "first",
+  "purpose": {
+    "en": "Tracks the last user login and active session for bypassing login. For example, OAuth immediate flow."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

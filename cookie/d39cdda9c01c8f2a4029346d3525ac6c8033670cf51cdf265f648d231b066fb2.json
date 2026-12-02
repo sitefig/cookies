@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "d39cdda9c01c8f2a4029346d3525ac6c8033670cf51cdf265f648d231b066fb2",
+  "name": "CMSCookieLevel",
+  "party": "first",
+  "purpose": {
+    "en": "Specifies which cookies are allowed by the visitor."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Kentico",
+  "verified": false
+}

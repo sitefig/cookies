@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "12 months",
+  "id": "df33bcc3dd886dab755355fdc02d10446b2673bf17d7bbb7460e97957942e055",
+  "name": "pnespsdk_visitor",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for tracking user visits"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piano",
+  "verified": false
+}

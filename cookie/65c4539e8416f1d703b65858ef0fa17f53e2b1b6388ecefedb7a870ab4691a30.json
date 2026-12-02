@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 Weeks",
+  "id": "65c4539e8416f1d703b65858ef0fa17f53e2b1b6388ecefedb7a870ab4691a30",
+  "name": "__Host-user_session_same_site",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is set to ensure that browsers that support SameSite cookies can check to see if a request originates from GitHub."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "GitHub",
+  "verified": false
+}

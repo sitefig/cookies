@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "Session",
+  "id": "06e9b321ad03f3ad3ddbd04df41f75e90f0ee0d66b8620a47bd01453bbb11a83",
+  "name": ".AspNetCore.Antiforgery.*",
+  "party": "first",
+  "purpose": {
+    "en": "Anti-forgery cookie is a security mechanism to defend against cross-site request forgery (CSRF) attacks."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

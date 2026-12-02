@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 mins",
+  "id": "3409abfe6ededae3c87a87f933129fda4c063d1011efad57a3cc2d4aa1954185",
+  "name": "swym-ol_ct",
+  "party": "first",
+  "purpose": {
+    "en": "Related to swym cart functionality."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Swym",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "5604a97c6089d822ab8334261daa77fee1a2fd23822e2ffca2feca54ca7a5baa",
+  "name": "dsps:*",
+  "party": "third",
+  "purpose": {
+    "en": "Service to display targeted advertising to visitors."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "PowerLinks Media Limited",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "91c7757b2edac1cbdd16660957f5ea7b0870b79218d5197931f9d0ee0aeaf238",
+  "name": "pollN",
+  "party": "first",
+  "purpose": {
+    "en": "A poll ID that indicates if a vote has occurred."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

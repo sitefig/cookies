@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Session",
+  "id": "8f0b4bfe05875ef466cdd343589186c02eb788e77e73cf8e19b8a6a046e2b73a",
+  "name": "TCREDIRECT",
+  "party": "third",
+  "purpose": {
+    "en": "Used to deduplicate clicks (if redirect, just store the page view and ignore the click)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "d7e8081000c90b987248e07005110d2da6a76dc7f159fbbc8dab7052c1f708a9",
+  "name": "euconsent*",
+  "party": "first",
+  "purpose": {
+    "en": "ShareThis reads if the euconsent cookie is present in the publisher domain."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ShareThis",
+  "verified": false
+}

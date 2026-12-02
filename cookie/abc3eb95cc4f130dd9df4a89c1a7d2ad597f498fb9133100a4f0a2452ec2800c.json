@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "13 months",
+  "id": "abc3eb95cc4f130dd9df4a89c1a7d2ad597f498fb9133100a4f0a2452ec2800c",
+  "name": "ABTasty",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie sends all test data (visitorID, test and variant IDs, timestamps)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ABTasty",
+  "verified": false
+}

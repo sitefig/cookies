@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 days",
+  "id": "0e76dcc7f7a7a4ac318f389945e0ec5b9d84f483fd3424289aeea48ab2af8e27",
+  "name": "cap*",
+  "party": "third",
+  "purpose": {
+    "en": "Frequency Capping"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adhese",
+  "verified": false
+}

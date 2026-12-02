@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "10 seconds",
+  "id": "8f7afec67e3c827892052cdaa542769907da9c6af028ddb7fc975a36e27bcb44",
+  "name": "BCTracking",
+  "party": "first",
+  "purpose": {
+    "en": "Used for tracking the channel of an external tracker."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Blueconic.com",
+  "verified": false
+}

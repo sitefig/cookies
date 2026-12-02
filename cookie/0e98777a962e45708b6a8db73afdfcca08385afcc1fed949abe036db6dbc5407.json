@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "0e98777a962e45708b6a8db73afdfcca08385afcc1fed949abe036db6dbc5407",
+  "name": "_lo_cid",
+  "party": "first",
+  "purpose": {
+    "en": "ID of the visitor's current chat, if any."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Lucky Orange",
+  "verified": false
+}

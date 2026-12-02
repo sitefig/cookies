@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "8d55d23058eca2834a59eeff771eb1e99676e242e4104d6a5867c5bb465ee644",
+  "name": "CMSCsrfCookie",
+  "party": "first",
+  "purpose": {
+    "en": "Store's a security token that the system uses to validate all form data submitted via POST requests. Helps protect against Cross site request forgery."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Kentico",
+  "verified": false
+}

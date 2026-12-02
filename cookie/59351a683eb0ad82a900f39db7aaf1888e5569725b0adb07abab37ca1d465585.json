@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "7 days",
+  "id": "59351a683eb0ad82a900f39db7aaf1888e5569725b0adb07abab37ca1d465585",
+  "name": "js_ver",
+  "party": "third",
+  "purpose": {
+    "en": "Records the age of Facebook javascript files."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Facebook",
+  "verified": false
+}

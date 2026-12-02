@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "5a003e62ef209b0e1ba1d1b8f405614d0dd6faf51320c8502b03be40a95b70b7",
+  "name": "_cs_rl",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for a few integrations we have that require us to generate replay links and put them into cookies."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ContentSquare",
+  "verified": false
+}

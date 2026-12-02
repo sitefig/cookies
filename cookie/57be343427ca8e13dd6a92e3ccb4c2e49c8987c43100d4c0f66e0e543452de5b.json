@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "57be343427ca8e13dd6a92e3ccb4c2e49c8987c43100d4c0f66e0e543452de5b",
+  "name": "n360_goodad",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on GoodAd by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

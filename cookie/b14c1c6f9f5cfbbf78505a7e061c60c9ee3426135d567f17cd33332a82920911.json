@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "14 days",
+  "id": "b14c1c6f9f5cfbbf78505a7e061c60c9ee3426135d567f17cd33332a82920911",
+  "name": "ttgcm",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for sync with Google services"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Totvs",
+  "verified": false
+}

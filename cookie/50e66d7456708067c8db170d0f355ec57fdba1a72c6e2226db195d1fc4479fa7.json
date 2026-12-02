@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "50e66d7456708067c8db170d0f355ec57fdba1a72c6e2226db195d1fc4479fa7",
+  "name": "_spring_KmMlAnyoneDraftArticlesList*",
+  "party": "first",
+  "purpose": {
+    "en": "In Salesforce Classic, used to configure layout properties for the Draft Articles view in Article Management."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

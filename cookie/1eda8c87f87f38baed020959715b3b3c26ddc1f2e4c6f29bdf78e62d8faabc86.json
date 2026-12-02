@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 Year",
+  "id": "1eda8c87f87f38baed020959715b3b3c26ddc1f2e4c6f29bdf78e62d8faabc86",
+  "name": "_CEFT",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores page variants assigned to visitors for A/B performance testing"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Crazy Egg",
+  "verified": false
+}

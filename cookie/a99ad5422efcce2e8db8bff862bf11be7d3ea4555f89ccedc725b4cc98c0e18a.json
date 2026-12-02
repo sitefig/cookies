@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "6 months",
+  "id": "a99ad5422efcce2e8db8bff862bf11be7d3ea4555f89ccedc725b4cc98c0e18a",
+  "name": "gdpr_status",
+  "party": "third",
+  "purpose": {
+    "en": "Determines whether you have accepted the cookie consent box, to prevent it being shown the next time you visit"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Media.net",
+  "verified": false
+}

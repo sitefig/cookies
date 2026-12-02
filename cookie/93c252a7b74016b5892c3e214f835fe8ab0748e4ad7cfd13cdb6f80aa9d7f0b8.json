@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "0 days",
+  "id": "93c252a7b74016b5892c3e214f835fe8ab0748e4ad7cfd13cdb6f80aa9d7f0b8",
+  "name": "FunctionalCookie",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie works with the OneTrust Cookie Management Platform to activate scripts and cookies associated with the Functional Cookies category, when the user gives appropriate consent."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "OneTrust",
+  "verified": false
+}

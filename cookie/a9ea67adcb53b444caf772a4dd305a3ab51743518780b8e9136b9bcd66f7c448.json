@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Session",
+  "id": "a9ea67adcb53b444caf772a4dd305a3ab51743518780b8e9136b9bcd66f7c448",
+  "name": "ServerPool",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is generally provided by TripAdvisor and is used for advertising purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Tripadvisor",
+  "verified": false
+}

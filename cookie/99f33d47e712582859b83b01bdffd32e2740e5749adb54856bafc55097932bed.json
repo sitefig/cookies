@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 minutes",
+  "id": "99f33d47e712582859b83b01bdffd32e2740e5749adb54856bafc55097932bed",
+  "name": "sbjs_session",
+  "party": "first",
+  "purpose": {
+    "en": "The number of page views in this session and the current page path"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WooCommerce",
+  "verified": false
+}

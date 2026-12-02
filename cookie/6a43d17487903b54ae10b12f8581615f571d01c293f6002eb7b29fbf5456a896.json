@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "6a43d17487903b54ae10b12f8581615f571d01c293f6002eb7b29fbf5456a896",
+  "name": "l34kn6no",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the OpenID state when SSO acts as a relying party, for example, for signing in with Microsoft using OpenID."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynatrace",
+  "verified": false
+}

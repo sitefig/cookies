@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "7 days",
+  "id": "1e39f7658da374f26c95f85f9dcc99146e8d9eda8dbc4818dd98d38e8b705c98",
+  "name": "adtrc",
+  "party": "third",
+  "purpose": {
+    "en": "Used to determine if browser related information has been collected"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adform",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "50a1a97f753579932ae5ad4d1d634e9d81f72f1b11900be1dac842d27fce12fd",
+  "name": "ep202",
+  "party": "first",
+  "purpose": {
+    "en": "Signup source attribution, event stitching, and assigning visitors to experiments"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SurveyMonkey",
+  "verified": false
+}

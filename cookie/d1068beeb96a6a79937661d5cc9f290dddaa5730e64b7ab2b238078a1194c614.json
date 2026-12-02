@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 days",
+  "id": "d1068beeb96a6a79937661d5cc9f290dddaa5730e64b7ab2b238078a1194c614",
+  "name": "COMPASS",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to collect website statistics and track conversion rates and Google ad personalisation"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

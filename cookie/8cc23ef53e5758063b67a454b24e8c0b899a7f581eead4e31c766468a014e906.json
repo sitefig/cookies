@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "8cc23ef53e5758063b67a454b24e8c0b899a7f581eead4e31c766468a014e906",
+  "name": "componentStyle",
+  "party": "first",
+  "purpose": {
+    "en": "componentStyle is a session cookie, used for setting the proper template in compliance with visited type of the page"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Joomla!",
+  "verified": false
+}

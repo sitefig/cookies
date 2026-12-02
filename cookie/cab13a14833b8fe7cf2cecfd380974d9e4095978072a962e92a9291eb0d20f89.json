@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "0 days",
+  "id": "cab13a14833b8fe7cf2cecfd380974d9e4095978072a962e92a9291eb0d20f89",
+  "name": "dgzsdl08v4",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie provides enhanced functionality and ads personalisation"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wunderkind",
+  "verified": false
+}

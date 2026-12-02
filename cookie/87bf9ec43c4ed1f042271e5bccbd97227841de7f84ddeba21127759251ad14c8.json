@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "87bf9ec43c4ed1f042271e5bccbd97227841de7f84ddeba21127759251ad14c8",
+  "name": "promptTestMod",
+  "party": "first",
+  "purpose": {
+    "en": "Stores whether test mode is in effect. This cookie is read-only."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

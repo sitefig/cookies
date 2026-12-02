@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "92380807406f31f668018ffd781e2604e613bcc0cc480c95a3a018e3b95c7bfc",
+  "name": "cookies-functional",
+  "party": "first",
+  "purpose": {
+    "en": "Used by the CMP Enzuzo to register the user's choice regarding functional cookies."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Enzuzo",
+  "verified": false
+}

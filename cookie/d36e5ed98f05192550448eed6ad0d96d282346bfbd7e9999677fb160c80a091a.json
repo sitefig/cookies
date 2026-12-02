@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "d36e5ed98f05192550448eed6ad0d96d282346bfbd7e9999677fb160c80a091a",
+  "name": "OIDI",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used by the Bing advertising network for advertising tracking purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

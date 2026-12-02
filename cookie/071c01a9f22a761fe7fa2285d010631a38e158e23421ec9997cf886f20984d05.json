@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "071c01a9f22a761fe7fa2285d010631a38e158e23421ec9997cf886f20984d05",
+  "name": "cookieconsent_page",
+  "party": "first",
+  "purpose": {
+    "en": "Page where the user complies to the cookie consent"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Osano",
+  "verified": false
+}

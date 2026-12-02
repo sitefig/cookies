@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 Year",
+  "id": "8c2616fc4bf4fb5b183d31ad48d48e59272b0db853c93a9cbd8b054c238018c9",
+  "name": "aws-priv",
+  "party": "first",
+  "purpose": {
+    "en": "Anonymous cookie for privacy regulations"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Amazon Web Services",
+  "verified": false
+}

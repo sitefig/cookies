@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3 months",
+  "id": "b902a6ea5b3d271263cf27ec78528eac23c29c6782eb1200f7dff167363063d4",
+  "name": "_form_fields",
+  "party": "first",
+  "purpose": {
+    "en": "Automatically fill in previously answered fields."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "RD Station",
+  "verified": false
+}

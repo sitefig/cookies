@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 hours",
+  "id": "f8812cc6722d0654f58ceba5fd4cad109ea61068716c627c9e1801a4b37e0b4e",
+  "name": "cookieyes_privacy_policy_generator_session",
+  "party": "first",
+  "purpose": {
+    "en": "CookieYes sets this cookie to identify a session instance for a user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "CookieYes",
+  "verified": false
+}

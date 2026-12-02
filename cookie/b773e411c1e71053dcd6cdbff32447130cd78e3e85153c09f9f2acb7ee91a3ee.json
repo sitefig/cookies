@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "b773e411c1e71053dcd6cdbff32447130cd78e3e85153c09f9f2acb7ee91a3ee",
+  "name": "rsid2",
+  "party": "third",
+  "purpose": {
+    "en": "Used for an admin user to 'log in as' one of their org portal user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

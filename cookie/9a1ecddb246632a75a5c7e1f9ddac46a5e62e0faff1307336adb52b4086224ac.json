@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "9a1ecddb246632a75a5c7e1f9ddac46a5e62e0faff1307336adb52b4086224ac",
+  "name": "__gsas",
+  "party": "first",
+  "purpose": {
+    "en": "Provides ad delivery or retargeting."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

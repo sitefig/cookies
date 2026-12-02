@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "c1550a5d773fc8d6cf1f6d871e672ee3682da726553af4911f8e78193dc0ad92",
+  "name": "__Host-GAPS",
+  "party": "third",
+  "purpose": {
+    "en": "Used to sign in with Google account."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

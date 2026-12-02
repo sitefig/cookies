@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3 months",
+  "id": "66b5b6e4ea2a1201c86acb25cb214f3eb3d1071af7e2faa4e216d43067599ff0",
+  "name": "chkSecSet",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set on Google Chrome browsers that have a version less 67 or non-Chrome browsers, and is used for testing purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pubmatic",
+  "verified": false
+}

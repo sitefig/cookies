@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "session",
+  "id": "00df7a42ca0a9b211480355cb36364678bd603a300ff2fc1651f86095d199002",
+  "name": "ABTastySession",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie allows us to identify a unique session. It allows us to determine that a new session has begun for a given user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ABTasty",
+  "verified": false
+}

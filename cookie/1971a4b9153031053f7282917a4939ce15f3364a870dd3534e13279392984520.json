@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "1971a4b9153031053f7282917a4939ce15f3364a870dd3534e13279392984520",
+  "name": "_dy_csc_ses",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie tracks when a user closes their browser."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynamic Yield",
+  "verified": false
+}

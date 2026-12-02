@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "50 seconds",
+  "id": "decf670d652814541299c2cfa3daeea17c928193d4c3d20d0adf9ac815cb3f1e",
+  "name": "tb_click_param",
+  "party": "third",
+  "purpose": {
+    "en": "Used on websites of our publisher Customers that utilize the Taboola Newsroom services. It measures performance of the publisher’s homepage articles that are clicked."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "taboola.com",
+  "verified": false
+}

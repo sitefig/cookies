@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "9508513d2ae66e9ab81e82903409e84fe5f917a8925a5fc2c0953891f7bc96f3",
+  "name": "xf_user",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to store a user's remember me token, allowing their credentials to persist across multiple sessions."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Xenforo",
+  "verified": false
+}

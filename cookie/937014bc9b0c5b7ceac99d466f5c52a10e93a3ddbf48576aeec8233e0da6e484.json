@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "90 days",
+  "id": "937014bc9b0c5b7ceac99d466f5c52a10e93a3ddbf48576aeec8233e0da6e484",
+  "name": "__pnahc",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores the result of previous Adblock detection, removes false-positive AdBlock detection clauses."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piano",
+  "verified": false
+}

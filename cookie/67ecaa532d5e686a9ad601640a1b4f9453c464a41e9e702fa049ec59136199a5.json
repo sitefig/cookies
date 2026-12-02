@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "Local Storage",
+  "id": "67ecaa532d5e686a9ad601640a1b4f9453c464a41e9e702fa049ec59136199a5",
+  "name": "__cpmQQ_trackers_timestamp",
+  "party": "first",
+  "purpose": {
+    "en": "Last update for the trackers."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Qodli AB",
+  "verified": false
+}

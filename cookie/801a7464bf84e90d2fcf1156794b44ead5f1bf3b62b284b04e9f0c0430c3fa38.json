@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "801a7464bf84e90d2fcf1156794b44ead5f1bf3b62b284b04e9f0c0430c3fa38",
+  "name": "xf_emoji_usage",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to store which emojis a user has recently used when composing a message."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Xenforo",
+  "verified": false
+}

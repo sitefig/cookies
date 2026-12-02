@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "60 days",
+  "id": "ae387fbb19886f5517665faf4d384a19d2723a04cc592e1a7ab0a4df71b12295",
+  "name": "autocomplete",
+  "party": "first",
+  "purpose": {
+    "en": "Determines if the login page remembers the user’s username."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

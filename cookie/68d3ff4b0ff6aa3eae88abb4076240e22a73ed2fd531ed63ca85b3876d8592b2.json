@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "14 days",
+  "id": "68d3ff4b0ff6aa3eae88abb4076240e22a73ed2fd531ed63ca85b3876d8592b2",
+  "name": "TPC",
+  "party": "third",
+  "purpose": {
+    "en": "Used to determine if browser of user accepts third party cookies or not"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adform",
+  "verified": false
+}

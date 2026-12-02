@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "eab910e8cf45b0c6b20b80ca15706fff92353300d4e0d531b3c61e6fc087d24b",
+  "name": "IRLD",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for Affiliate Marketing Cookie for LinkedIn"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

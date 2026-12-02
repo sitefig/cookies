@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "cebcc60e52833dad23c34a9d44622e30b38f3c60a0311a772d06cf50f2dd6ce3",
+  "name": "rai-pltn-pl-*",
+  "party": "third",
+  "purpose": {
+    "en": "Ad-serving frequency control, optimization and Brand Safety."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "richAudience",
+  "verified": false
+}

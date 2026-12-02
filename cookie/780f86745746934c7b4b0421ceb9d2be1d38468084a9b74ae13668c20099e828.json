@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "780f86745746934c7b4b0421ceb9d2be1d38468084a9b74ae13668c20099e828",
+  "name": "hs",
+  "party": "third",
+  "purpose": {
+    "en": "Security"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wix.com",
+  "verified": false
+}

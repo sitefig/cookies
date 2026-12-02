@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "133c0fda58a189a7bd5ac1349ca20213434c787cb40e8dbc1d0c09bd1aa07070",
+  "name": "cmplz_choice",
+  "party": "first",
+  "purpose": {
+    "en": "Store if a message has been dismissed"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Complianz",
+  "verified": false
+}

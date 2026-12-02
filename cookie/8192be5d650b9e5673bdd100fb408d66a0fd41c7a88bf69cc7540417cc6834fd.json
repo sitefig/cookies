@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "13 months",
+  "id": "8192be5d650b9e5673bdd100fb408d66a0fd41c7a88bf69cc7540417cc6834fd",
+  "name": "dtm_token",
+  "party": "first",
+  "purpose": {
+    "en": "Manage cookie level profile, freq. cap, retargeting"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Epsilon",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "992a7d60b5e4df34316823fa7100c0b74720c272b8093783a5a503916a91a20a",
+  "name": "_cs_cvars",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to capture analytics on the web page"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ContentSquare",
+  "verified": false
+}

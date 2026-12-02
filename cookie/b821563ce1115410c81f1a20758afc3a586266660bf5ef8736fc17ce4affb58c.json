@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "session",
+  "id": "b821563ce1115410c81f1a20758afc3a586266660bf5ef8736fc17ce4affb58c",
+  "name": "cct",
+  "party": "third",
+  "purpose": {
+    "en": "Necessary for the shopping cart functionality on the website"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "adscale.de",
+  "verified": false
+}

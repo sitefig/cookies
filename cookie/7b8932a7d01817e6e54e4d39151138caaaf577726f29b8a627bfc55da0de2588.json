@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "365 days",
+  "id": "7b8932a7d01817e6e54e4d39151138caaaf577726f29b8a627bfc55da0de2588",
+  "name": "sst",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is associated with SpringServe. It is used for serving video ads."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Magnite",
+  "verified": false
+}

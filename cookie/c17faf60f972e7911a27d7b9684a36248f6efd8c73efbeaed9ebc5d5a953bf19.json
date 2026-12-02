@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "50 years",
+  "id": "c17faf60f972e7911a27d7b9684a36248f6efd8c73efbeaed9ebc5d5a953bf19",
+  "name": "hideFilesWarningModal",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the user acknowledgment that a public link to a Salesforce file is on email send. The warning window isn’t continually shown after the user acknowledges this action."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

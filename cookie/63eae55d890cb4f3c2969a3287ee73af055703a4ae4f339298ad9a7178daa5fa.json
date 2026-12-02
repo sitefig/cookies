@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "180 days after last activity or 10 years when opting out",
+  "id": "63eae55d890cb4f3c2969a3287ee73af055703a4ae4f339298ad9a7178daa5fa",
+  "name": "demdex",
+  "party": "third",
+  "purpose": {
+    "en": "Unique value with which Audience Manager can identify a user. Used, among others, for identification, segmentation, modeling and reporting purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "180 days",
+  "id": "16b8208cd3c267caf35f0698ecc13a4c74af1e22fc843aa34e3821a73fd7f8c5",
+  "name": "ac_LD",
+  "party": "third",
+  "purpose": {
+    "en": "Contains the date when the account center was displayed to a user to determine display logic"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

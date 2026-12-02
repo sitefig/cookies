@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "6 hours",
+  "id": "f0894ec6779cf42a978bcee009e3017e6c1e6d7ab77426e0a5438c4643d1bc19",
+  "name": "UULE",
+  "party": "third",
+  "purpose": {
+    "en": "sends precise location information from your browser to Googles servers so that Google can show you results that are relevant to your location. The use of this cookie depends on your browser settings and whether you have chosen to have location turned on for your browser."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

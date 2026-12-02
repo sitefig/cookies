@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3652 days",
+  "id": "dfa8971d451b3e90935909328bf0e1d17086f98df3818cff52a845c7c978cba1",
+  "name": "unique_id_durable",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is associated with twitch.com. It allows the host domain to remember the choices you make on the Twitch Services and to provide enhanced and more personalized features, such as customising a webpage, remembering if the host domain has asked you to participate in a promotion and for other services you request, like watching a video or commenting on a blog."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Twitch",
+  "verified": false
+}

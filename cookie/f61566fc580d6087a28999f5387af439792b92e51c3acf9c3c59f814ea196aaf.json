@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "14 days",
+  "id": "f61566fc580d6087a28999f5387af439792b92e51c3acf9c3c59f814ea196aaf",
+  "name": "am_tokens_invalidate-verizon-pushes",
+  "party": "third",
+  "purpose": {
+    "en": "Presents the user with relevant content and advertisement. The service is provided by third-party advertisement hubs which facilitate real-time bidding for advertisers."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "MediaVine",
+  "verified": false
+}

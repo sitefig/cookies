@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 Year",
+  "id": "da6ac4ba498c67de2e90a0289a13e4aa7145a3df643bfbb13c29086bef12f9a1",
+  "name": "lz_last_visit",
+  "party": "first",
+  "purpose": {
+    "en": "Last Visit (Timestamp), used to determine when the website visitor browsed the website the last time."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LiveZilla GmbH",
+  "verified": false
+}

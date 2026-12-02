@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "6b73e239ed016c75a502d818a3c51a0e0a58ccc2b7965798429c92711988f2b2",
+  "name": "n360-quantum",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on Quantum by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

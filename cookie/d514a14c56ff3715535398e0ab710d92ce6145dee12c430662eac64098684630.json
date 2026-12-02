@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "d514a14c56ff3715535398e0ab710d92ce6145dee12c430662eac64098684630",
+  "name": "utm_key",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is set to save personalized marketing campaign parameters. It displays customized data depending on the type of website visitor."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "OneTrust",
+  "verified": false
+}

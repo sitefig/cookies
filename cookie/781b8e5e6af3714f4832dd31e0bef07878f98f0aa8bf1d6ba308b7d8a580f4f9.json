@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "781b8e5e6af3714f4832dd31e0bef07878f98f0aa8bf1d6ba308b7d8a580f4f9",
+  "name": "swym-tpermts",
+  "party": "first",
+  "purpose": {
+    "en": "Related to asking user permission for marketing"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Swym",
+  "verified": false
+}

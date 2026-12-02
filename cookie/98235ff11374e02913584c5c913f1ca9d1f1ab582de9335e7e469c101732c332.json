@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 year",
+  "id": "98235ff11374e02913584c5c913f1ca9d1f1ab582de9335e7e469c101732c332",
+  "name": "__auc",
+  "party": "third",
+  "purpose": {
+    "en": "Used to track and report information to the Alexa analytics"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Trustpilot",
+  "verified": false
+}

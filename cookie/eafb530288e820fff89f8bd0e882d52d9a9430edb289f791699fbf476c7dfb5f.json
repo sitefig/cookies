@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 days",
+  "id": "eafb530288e820fff89f8bd0e882d52d9a9430edb289f791699fbf476c7dfb5f",
+  "name": "prism_*",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used by Active Campaign for site tracking purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Active Campaign",
+  "verified": false
+}

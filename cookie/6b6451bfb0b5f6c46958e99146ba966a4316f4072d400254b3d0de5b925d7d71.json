@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "6b6451bfb0b5f6c46958e99146ba966a4316f4072d400254b3d0de5b925d7d71",
+  "name": "swym-o_s",
+  "party": "first",
+  "purpose": {
+    "en": "Related to swym app versioning systems."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Swym",
+  "verified": false
+}

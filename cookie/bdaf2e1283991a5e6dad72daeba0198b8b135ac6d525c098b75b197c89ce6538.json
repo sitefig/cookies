@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "bdaf2e1283991a5e6dad72daeba0198b8b135ac6d525c098b75b197c89ce6538",
+  "name": "lhc_ses",
+  "party": "first",
+  "purpose": {
+    "en": "Stores temporary information about chat. Was invitation to chat shown or not."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Live helper chat",
+  "verified": false
+}

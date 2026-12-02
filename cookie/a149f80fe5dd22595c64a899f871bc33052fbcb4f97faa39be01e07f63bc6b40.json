@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "a149f80fe5dd22595c64a899f871bc33052fbcb4f97faa39be01e07f63bc6b40",
+  "name": "BAYEAX_BROWSER",
+  "party": "first",
+  "purpose": {
+    "en": "Identify a unique browser subscribed to CometD streaming channels."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "9e4c21d3952ae04ea19668210740a2ca10ea3547461a90c0d480e193328fb219",
+  "name": "codepen_signup_referrer_date",
+  "party": "third",
+  "purpose": {
+    "en": "Used by Codepen to store the latest date of signup referral platform"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Codepen",
+  "verified": false
+}

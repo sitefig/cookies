@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "693a23334c6b98b2624ce4113a54b6fb88c39b73cc5ce92d260e1937947a3d05",
+  "name": "_conv_r",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used as a referral-cookie that stores the visitor’s profile – the cookie is overwritten when the visitor re-enters the website and new information on the visitor is collected and stored."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Convert",
+  "verified": false
+}

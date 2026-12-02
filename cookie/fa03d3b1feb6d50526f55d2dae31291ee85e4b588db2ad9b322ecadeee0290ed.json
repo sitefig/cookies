@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "25 years",
+  "id": "fa03d3b1feb6d50526f55d2dae31291ee85e4b588db2ad9b322ecadeee0290ed",
+  "name": "__ss_tk",
+  "party": "first",
+  "purpose": {
+    "en": "This is Sharspring’s token cookie which enables user tracking. It ensures that the visit to website is connected to the user independent of the session and the source."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Constant Contact",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "300 days",
+  "id": "ad7e8f9a5c67080af650d91fb8f15a2baecb5043ee4b5bfdc06ce275f9ea4ca4",
+  "name": "_BEAMER_LAST_POST_SHOWN_*",
+  "party": "third",
+  "purpose": {
+    "en": "Set by Beamer (hotjar.com). Stores the timestamp for the last time the number of unread posts was updated for the user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

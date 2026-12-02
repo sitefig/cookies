@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "7 days",
+  "id": "d28ec0d0c0c7110d53051931d27ce72cf5e06602a2e0695a5f7cf5ac67ab3cd8",
+  "name": "__adal_cw",
+  "party": "first",
+  "purpose": {
+    "en": "Ties back conversion events to earlier visits, stores a visit timestamp."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adalyser.com",
+  "verified": false
+}

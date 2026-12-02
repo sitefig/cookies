@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "a2ac28b43cd2a033b283ce7c40ea7a84af4bf39d5edc2a55fd421ee18710808a",
+  "name": ".AspNetCore.Mvc.CookieTempDataProvider",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to keep temporary session data while you are on the site."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

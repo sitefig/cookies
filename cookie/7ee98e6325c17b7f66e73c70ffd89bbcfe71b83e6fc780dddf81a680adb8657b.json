@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "7ee98e6325c17b7f66e73c70ffd89bbcfe71b83e6fc780dddf81a680adb8657b",
+  "name": "_zendesk_authenticated",
+  "party": "first",
+  "purpose": {
+    "en": "This is a flag set when a user is authenticated to display the most up to date content."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zendesk",
+  "verified": false
+}

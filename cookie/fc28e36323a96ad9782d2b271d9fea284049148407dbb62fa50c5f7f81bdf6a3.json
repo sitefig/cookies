@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "180 days",
+  "id": "fc28e36323a96ad9782d2b271d9fea284049148407dbb62fa50c5f7f81bdf6a3",
+  "name": "__Secure-YNID",
+  "party": "first",
+  "purpose": {
+    "en": "It's a YouTube cookie used to enhance user experience by storing video player preferences and aiding in secure log-ins and spam detectio"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "29 days",
+  "id": "9c8acd02f80cb95820a2e99c931dc3bd63cb6811446ea053e1016ebb74a2ae43",
+  "name": "yith_wcwl_session_",
+  "party": "first",
+  "purpose": {
+    "en": "YITH WooCommerce Wishlist plugin uses cookies in order to correctly store user wishlists"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yithemes.com",
+  "verified": false
+}

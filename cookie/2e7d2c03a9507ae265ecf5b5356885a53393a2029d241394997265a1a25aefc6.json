@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "60 days till 3650 days",
+  "id": "2e7d2c03a9507ae265ecf5b5356885a53393a2029d241394997265a1a25aefc6",
+  "name": "C",
+  "party": "third",
+  "purpose": {
+    "en": "Used to determine if browser of user accepts cookies or not"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adform",
+  "verified": false
+}

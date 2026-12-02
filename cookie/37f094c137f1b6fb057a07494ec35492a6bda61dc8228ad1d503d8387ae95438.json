@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "37f094c137f1b6fb057a07494ec35492a6bda61dc8228ad1d503d8387ae95438",
+  "name": "store_notice*",
+  "party": "first",
+  "purpose": {
+    "en": "Allows customers to dismiss the Store Notice."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WooCommerce",
+  "verified": false
+}

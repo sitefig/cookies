@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "e5803a9bd2a780790de67cdda8c24a0efeaa802c99a84e59a88cfba6a8e83fe3",
+  "name": "cnac",
+  "party": "third",
+  "purpose": {
+    "en": "Used to present the visitor with relevant content and advertisement - The service is provided by third party advertisement hubs, which facilitate real-time bidding for advertisers."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ID5",
+  "verified": false
+}

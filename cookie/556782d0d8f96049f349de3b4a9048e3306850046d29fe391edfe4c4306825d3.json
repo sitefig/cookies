@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "556782d0d8f96049f349de3b4a9048e3306850046d29fe391edfe4c4306825d3",
+  "name": "ttc",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for user segmentation with user´s cache expiration"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Totvs",
+  "verified": false
+}

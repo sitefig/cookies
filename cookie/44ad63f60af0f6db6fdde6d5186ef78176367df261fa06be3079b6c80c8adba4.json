@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3 years",
+  "id": "44ad63f60af0f6db6fdde6d5186ef78176367df261fa06be3079b6c80c8adba4",
+  "name": "ts",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is generally provided by PayPal and supports payment services on the website"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "PayPal",
+  "verified": false
+}

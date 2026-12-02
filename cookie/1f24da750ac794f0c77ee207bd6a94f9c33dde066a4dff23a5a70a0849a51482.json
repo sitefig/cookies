@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "1f24da750ac794f0c77ee207bd6a94f9c33dde066a4dff23a5a70a0849a51482",
+  "name": "x-ms-cpim-admin",
+  "party": "first",
+  "purpose": {
+    "en": "Holds user membership data across tenants. The tenants a user is a member of and level of membership (Admin or User)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

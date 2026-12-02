@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "0f45ee7e68ee8d192c2a19316f859de1c015624ac293ac1d37491f4e43749d9d",
+  "name": "sc-a-nonce",
+  "party": "third",
+  "purpose": {
+    "en": "Nonce control. Used to encrypt session data."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Snapchat",
+  "verified": false
+}

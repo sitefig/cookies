@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "29 days",
+  "id": "e14f76094d80c4cffd7a2c8a2bfaae35d3139c01cc8f27c0b66556fac746c738",
+  "name": "KRTBCOOKIE_*",
+  "party": "third",
+  "purpose": {
+    "en": "Registers a unique ID that identifies the user's device during return visits across websites that use the same ad network. The ID is used to allow targeted ads."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Pubmatic",
+  "verified": false
+}

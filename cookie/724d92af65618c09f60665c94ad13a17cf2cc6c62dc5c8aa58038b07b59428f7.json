@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "13 months",
+  "id": "724d92af65618c09f60665c94ad13a17cf2cc6c62dc5c8aa58038b07b59428f7",
+  "name": "_cs_c",
+  "party": "first",
+  "purpose": {
+    "en": "Consent state: digit between 0 and 3. Used for capturing analytics on web pages"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ContentSquare",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "cd89b0558bf2f6b1d685b855cbde4d90febaaeca16916b778f1181ab83e872cf",
+  "name": "ezds",
+  "party": "first",
+  "purpose": {
+    "en": "Used to store the pixel size of your screen to help personalize your experience and ensure content fits."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Ezoic",
+  "verified": false
+}

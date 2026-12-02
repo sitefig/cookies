@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 months",
+  "id": "bc7650f9123d225e2ad1fcdcc2d85f15a0242dd1428b89fcc88509f6d393e19d",
+  "name": "uid-bp-*",
+  "party": "third",
+  "purpose": {
+    "en": "The uid cookie is used by FreeWheel to generate statistics to show how many people may have seen a particular ad. Whereas the other cookies recognize returning users for the purpose of presenting users with relevant advertisements."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "FreeWheel",
+  "verified": false
+}

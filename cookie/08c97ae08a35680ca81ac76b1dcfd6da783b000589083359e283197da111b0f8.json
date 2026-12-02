@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "30 minutes",
+  "id": "08c97ae08a35680ca81ac76b1dcfd6da783b000589083359e283197da111b0f8",
+  "name": "aboutads_sessNNN",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for security authenticate users, prevent fraud, and protect users as they interact with a service."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

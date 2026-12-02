@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 second",
+  "id": "500a74f4943a318a57674f8c2c463086727776c59c6b89b423e37895534ddbc4",
+  "name": "_ce.cch",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to check if cookies can be added."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Crazy Egg",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "04ffe44e7d181fe35d73daae83bb85d8dddbc1c3f4b82aaa552231c06c639b82",
+  "name": "done_redirects*",
+  "party": "third",
+  "purpose": {
+    "en": "Used to monitor website performance for statistical purposes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "OnAudience",
+  "verified": false
+}

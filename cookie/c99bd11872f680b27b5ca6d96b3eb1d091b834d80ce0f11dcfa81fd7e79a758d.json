@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 days",
+  "id": "c99bd11872f680b27b5ca6d96b3eb1d091b834d80ce0f11dcfa81fd7e79a758d",
+  "name": "_lo_np_*",
+  "party": "first",
+  "purpose": {
+    "en": "Set if a user should no longer receive a particular poll."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Lucky Orange",
+  "verified": false
+}

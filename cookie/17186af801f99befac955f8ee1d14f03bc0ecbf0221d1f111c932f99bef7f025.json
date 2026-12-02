@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "17186af801f99befac955f8ee1d14f03bc0ecbf0221d1f111c932f99bef7f025",
+  "name": "__zlcprivacy",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie store visitor's decision on CookieLaw"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zendesk",
+  "verified": false
+}

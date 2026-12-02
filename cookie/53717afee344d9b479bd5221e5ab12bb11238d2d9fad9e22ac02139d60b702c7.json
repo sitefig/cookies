@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "53717afee344d9b479bd5221e5ab12bb11238d2d9fad9e22ac02139d60b702c7",
+  "name": "AWSELB",
+  "party": "first",
+  "purpose": {
+    "en": "AWS Classic Load Balancer Cookie: Load Balancing Cookie: Used to map the session to the instance."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Amazon Web Services",
+  "verified": false
+}

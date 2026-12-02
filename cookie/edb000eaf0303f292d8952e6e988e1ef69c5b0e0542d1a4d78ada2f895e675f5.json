@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "edb000eaf0303f292d8952e6e988e1ef69c5b0e0542d1a4d78ada2f895e675f5",
+  "name": "wp-wpml_current_language",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to track the language preference fo the user"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WPML",
+  "verified": false
+}

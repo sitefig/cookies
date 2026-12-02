@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "669d37bf1e9698068b62606cc49d05caab71eef37984a9191eee98733c499ac4",
+  "name": "mage-cache-storage-section-invalidation*",
+  "party": "first",
+  "purpose": {
+    "en": "Forces local storage of specific content sections that should be invalidated."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

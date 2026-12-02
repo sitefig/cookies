@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 mins",
+  "id": "5a798a9938eeda8fff31116df3f93995becd1313a3157b2eaa034313d406e87e",
+  "name": "swym-instrumentMap",
+  "party": "first",
+  "purpose": {
+    "en": "Related to Wishlist instrumentation for identification of API."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Swym",
+  "verified": false
+}

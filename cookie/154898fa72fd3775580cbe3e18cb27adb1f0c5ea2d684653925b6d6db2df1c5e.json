@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "179 days",
+  "id": "154898fa72fd3775580cbe3e18cb27adb1f0c5ea2d684653925b6d6db2df1c5e",
+  "name": "_GRECAPTCHA",
+  "party": "third",
+  "purpose": {
+    "en": "Google reCAPTCHA sets a necessary cookie (_GRECAPTCHA) when executed for the purpose of providing its risk analysis."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

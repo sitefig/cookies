@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "90 sec",
+  "id": "0d1a1246a54d6a7f87b39799e8986bf8ee4fc9d274c718492dfd7d41a4ce086b",
+  "name": "alohaEpt",
+  "party": "third",
+  "purpose": {
+    "en": "Used to log page load EPT (Experience Page Time) for Visualforce (Classic UI) pages."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

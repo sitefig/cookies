@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "1 week to 1 year",
+  "id": "d17b2051c8a609c4344c7944cb85a840b20433d022ab3c8e8f5892d0bbc53924",
+  "name": "sb-*",
+  "party": "first",
+  "purpose": {
+    "en": "Supabase authentication and session management cookies."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Supabase",
+  "verified": false
+}

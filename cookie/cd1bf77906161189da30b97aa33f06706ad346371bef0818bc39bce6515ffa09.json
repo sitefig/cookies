@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "cd1bf77906161189da30b97aa33f06706ad346371bef0818bc39bce6515ffa09",
+  "name": "brwsr",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to Affiliate Marketing Cookie for LinkedIn"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

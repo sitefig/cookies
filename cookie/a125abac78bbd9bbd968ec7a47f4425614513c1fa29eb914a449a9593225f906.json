@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "a125abac78bbd9bbd968ec7a47f4425614513c1fa29eb914a449a9593225f906",
+  "name": "cookieconsent_level",
+  "party": "first",
+  "purpose": {
+    "en": "Cookie consent system cookie for storing the level of cookie consent."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Maxlead",
+  "verified": false
+}

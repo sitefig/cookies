@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "2c3857911935e10653394037e8f907ed44e86a2dcc999b046c31085bd4f5d8cb",
+  "name": "pgid-org-*",
+  "party": "first",
+  "purpose": {
+    "en": "Hash of personalization information. Used to cache pages or snippets for users with same personalization information"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Intershop",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "End of session (browser)",
+  "id": "44df50f6c6083396bea81d94feea7da5fb6a4132edcb9755fd3be2887eaba4bd",
+  "name": "MS0",
+  "party": "third",
+  "purpose": {
+    "en": "Identifies a specific session."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "90 days",
+  "id": "64a270f29273b3aa0f749d8b97c916a7fea03524df171d1cb45b874f7282f500",
+  "name": "FPGCLDC",
+  "party": "third",
+  "purpose": {
+    "en": "Used to help advertisers determine how many times users who click on their ads end up taking an action on their site"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

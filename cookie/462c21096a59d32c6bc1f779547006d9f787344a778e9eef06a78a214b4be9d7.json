@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "462c21096a59d32c6bc1f779547006d9f787344a778e9eef06a78a214b4be9d7",
+  "name": "appName",
+  "party": "third",
+  "purpose": {
+    "en": "Used to identify the source as the LinkedIn Lite app to send the right service worker to the app"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

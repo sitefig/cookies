@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "b4211561e942760da5f4cd39be742c97fd2d86f05c919a32c9869efdff4762ca",
+  "name": "amplitude_id*",
+  "party": "third",
+  "purpose": {
+    "en": "These cookies are used by the TrustPilot service to identify you and enable you to leave reviews of our products and services."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Trustpilot",
+  "verified": false
+}

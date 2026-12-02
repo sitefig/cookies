@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "End of session (browser)",
+  "id": "d4f9472ce56505db0f2bf26f32cee4edd7c546b6870684e16fc5b31b393f11a4",
+  "name": "s_cc",
+  "party": "first",
+  "purpose": {
+    "en": "Used to determine if browser of user accepts cookies or not"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "3b45ff3216379249715dcf89018b3e254f7ca53f322518d4f007da286b87dc1f",
+  "name": "oribi_cookie_test",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used To determine if tracking can be enabled on a current domain"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Oribi",
+  "verified": false
+}

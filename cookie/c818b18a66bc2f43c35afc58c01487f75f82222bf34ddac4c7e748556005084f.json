@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "c818b18a66bc2f43c35afc58c01487f75f82222bf34ddac4c7e748556005084f",
+  "name": "AMP_TLDTEST",
+  "party": "third",
+  "purpose": {
+    "en": "Registers statistical data on users' behaviour on the website. Used for internal analytics by the website operator."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Amplitude",
+  "verified": false
+}

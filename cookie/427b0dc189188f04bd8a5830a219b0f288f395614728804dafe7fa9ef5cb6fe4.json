@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "21 days",
+  "id": "427b0dc189188f04bd8a5830a219b0f288f395614728804dafe7fa9ef5cb6fe4",
+  "name": "all_u_b",
+  "party": "third",
+  "purpose": {
+    "en": "To know if a user has opted in to viewing LinkedIn on an unsupported browser"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

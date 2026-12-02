@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "6 months",
+  "id": "13712580e7b4abd9c2a515405262a49411ce5166fd85c3010cf63ce9a3ab5ce2",
+  "name": "CGIC",
+  "party": "first",
+  "purpose": {
+    "en": "Improves search results delivery by autocompleting queries based on user input"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

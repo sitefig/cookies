@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 years",
+  "id": "6c4d938aa1e81542a6dd4500a1776eee3fe27b2488591d9bd251c0ff43a6d9af",
+  "name": "Secure_customer_sig",
+  "party": "third",
+  "purpose": {
+    "en": "Used in connection with customer login."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Shopify.com",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "c1ca514797256bb412e03c52465ca7ae86fd0b77f59c06266ef8beb1b2ee6f64",
+  "name": "dy_fs_page",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie indicates the URL of the first page a user visits when they start a session on a website, and targets a user by the first page of their session."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynamic Yield",
+  "verified": false
+}

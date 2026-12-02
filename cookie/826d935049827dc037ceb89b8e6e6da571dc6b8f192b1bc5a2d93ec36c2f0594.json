@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "session",
+  "id": "826d935049827dc037ceb89b8e6e6da571dc6b8f192b1bc5a2d93ec36c2f0594",
+  "name": "WMF-Last-Access",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used by the Wikimedia Foundation. It is used to determine the last time a user visited a page, and is used for various statistics."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wikipedia",
+  "verified": false
+}

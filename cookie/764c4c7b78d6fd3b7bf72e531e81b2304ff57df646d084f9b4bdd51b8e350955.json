@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "29 days",
+  "id": "764c4c7b78d6fd3b7bf72e531e81b2304ff57df646d084f9b4bdd51b8e350955",
+  "name": "tu",
+  "party": "third",
+  "purpose": {
+    "en": "Used to target ads by registering the user's movements across websites."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "adscale.de",
+  "verified": false
+}

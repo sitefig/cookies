@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "forever",
+  "id": "4c932429ceef275c9c0140e710ec53343d8fd599104dce08dc846b60b864340d",
+  "name": "ZD-settings",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie stores a hash of settings so that we don't keep sending requests to our backend."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zendesk",
+  "verified": false
+}

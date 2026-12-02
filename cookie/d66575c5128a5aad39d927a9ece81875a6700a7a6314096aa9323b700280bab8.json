@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "d66575c5128a5aad39d927a9ece81875a6700a7a6314096aa9323b700280bab8",
+  "name": "n360-rubicon",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on Rubicon (Magnite) by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

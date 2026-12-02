@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "5 years",
+  "id": "d0f631ca1ddba8db3bcfcb9e057cdc98d0379f1bee00e75a545147a27dadd982",
+  "name": "C1",
+  "party": "third",
+  "purpose": {
+    "en": "Comscore: statistical and analytical data"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "comScore",
+  "verified": false
+}

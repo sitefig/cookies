@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3 months",
+  "id": "ca81b08e5fdee109c61c66fca08436a117c847436ac392354d77bec8856912b5",
+  "name": "n360_smartyads",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to pre-bid on SmartyAds by Nexx360 Header Bidding."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Nexx360",
+  "verified": false
+}

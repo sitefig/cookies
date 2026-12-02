@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 Days",
+  "id": "6af4c118623db0b9ff902bec64e884c3b9c85afc488d9539d98d2768398db7b4",
+  "name": "_secure_account_session_id",
+  "party": "first",
+  "purpose": {
+    "en": "Used to track a user's session for new customer accounts"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Shopify.com",
+  "verified": false
+}

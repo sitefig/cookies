@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "6 months",
+  "id": "8fc0ecb0c142b2e6707292a8ea0a2c376b7f57829a5ce6e854a6c144c23e9120",
+  "name": "li_ec",
+  "party": "third",
+  "purpose": {
+    "en": "Used to store unbound enterprise users' cookie consent"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

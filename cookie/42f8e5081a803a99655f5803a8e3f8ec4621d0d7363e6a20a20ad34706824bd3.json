@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 minutes",
+  "id": "42f8e5081a803a99655f5803a8e3f8ec4621d0d7363e6a20a20ad34706824bd3",
+  "name": "ep201",
+  "party": "first",
+  "purpose": {
+    "en": "Load balancing site traffic and preventing site abuse"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SurveyMonkey",
+  "verified": false
+}

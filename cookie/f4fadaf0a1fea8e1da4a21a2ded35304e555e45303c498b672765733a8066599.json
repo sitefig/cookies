@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 Year",
+  "id": "f4fadaf0a1fea8e1da4a21a2ded35304e555e45303c498b672765733a8066599",
+  "name": "yieldmo_id",
+  "party": "third",
+  "purpose": {
+    "en": "Yieldmo only tracks using device identifiers and so all requests must include your device's Advertising ID or the yieldmo_id cookie of the device related to the request. Requests submitted without a device identifier cannot be processed."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Yieldmo",
+  "verified": false
+}

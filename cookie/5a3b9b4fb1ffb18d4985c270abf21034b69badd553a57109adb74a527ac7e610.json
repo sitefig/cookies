@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "10 minutes",
+  "id": "5a3b9b4fb1ffb18d4985c270abf21034b69badd553a57109adb74a527ac7e610",
+  "name": "ANONCHK",
+  "party": "third",
+  "purpose": {
+    "en": "Used to store session ID for a users session to ensure that clicks from adverts on the Bing search engine are verified for reporting purposes and for personalisation"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 mins",
+  "id": "e2b3f58a84af17a7d27d8838fdae8a15e361fa1eb517afa415a26d56bf1756a4",
+  "name": "swym-cu_ct",
+  "party": "first",
+  "purpose": {
+    "en": "Related to custom cart experience from Swym on the wishlist."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Swym",
+  "verified": false
+}

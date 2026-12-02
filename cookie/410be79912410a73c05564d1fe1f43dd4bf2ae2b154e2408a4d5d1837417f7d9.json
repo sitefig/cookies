@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "forever",
+  "id": "410be79912410a73c05564d1fe1f43dd4bf2ae2b154e2408a4d5d1837417f7d9",
+  "name": "ZD-launcherLabelRemoved",
+  "party": "first",
+  "purpose": {
+    "en": "If the end user chooses to dismiss the launcher label, then we store this value to ensure that the message is not displayed again on other pages."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Zendesk",
+  "verified": false
+}

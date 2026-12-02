@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "3000 days",
+  "id": "03987b108096475dd2ee0465c5c0b2e004e3d58bce776b0954d8dbfeb744ae81",
+  "name": "_BEAMER_FIRST_VISIT_*",
+  "party": "third",
+  "purpose": {
+    "en": "Set by Beamer (hotjar.com) to store the date of the user’s first interaction with insights."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

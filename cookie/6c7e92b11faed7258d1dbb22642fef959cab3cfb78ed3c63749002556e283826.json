@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "6c7e92b11faed7258d1dbb22642fef959cab3cfb78ed3c63749002556e283826",
+  "name": "__adal_id",
+  "party": "first",
+  "purpose": {
+    "en": "Uniquely identify a device, stores a generated Device ID."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adalyser.com",
+  "verified": false
+}

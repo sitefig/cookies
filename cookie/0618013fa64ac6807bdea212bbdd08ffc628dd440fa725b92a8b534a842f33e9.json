@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "180 days after last activity or 10 years when opting out",
+  "id": "0618013fa64ac6807bdea212bbdd08ffc628dd440fa725b92a8b534a842f33e9",
+  "name": "dst",
+  "party": "first",
+  "purpose": {
+    "en": "Used to register a possible error message when sending data to a linked system."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

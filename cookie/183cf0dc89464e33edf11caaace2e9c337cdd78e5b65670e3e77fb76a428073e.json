@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "16 hours",
+  "id": "183cf0dc89464e33edf11caaace2e9c337cdd78e5b65670e3e77fb76a428073e",
+  "name": "shopify-editor-unconfirmed-settings",
+  "party": "third",
+  "purpose": {
+    "en": "Used in connection with the theme editor"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Shopify.com",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 day",
+  "id": "0f67bd545bd89f892a185f894da3b05d6ecb82323efde1b564d061c7a486dc05",
+  "name": "csync",
+  "party": "third",
+  "purpose": {
+    "en": "Optimises ad display based on the user's movement combined and various advertiser bids for displaying user ads."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Equativ.com",
+  "verified": false
+}

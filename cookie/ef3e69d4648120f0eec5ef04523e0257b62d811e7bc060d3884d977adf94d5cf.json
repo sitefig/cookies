@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Varies",
+  "id": "ef3e69d4648120f0eec5ef04523e0257b62d811e7bc060d3884d977adf94d5cf",
+  "name": "_vercel_*",
+  "party": "first",
+  "purpose": {
+    "en": "Vercel platform cookies for deployment previews and analytics."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Vercel Inc",
+  "verified": false
+}

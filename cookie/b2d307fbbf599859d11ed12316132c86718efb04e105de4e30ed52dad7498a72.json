@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "b2d307fbbf599859d11ed12316132c86718efb04e105de4e30ed52dad7498a72",
+  "name": "cf_chl_rc_m",
+  "party": "first",
+  "purpose": {
+    "en": "These cookies are for internal use which allows Cloudflare to identify production issues on clients."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Cloudflare",
+  "verified": false
+}

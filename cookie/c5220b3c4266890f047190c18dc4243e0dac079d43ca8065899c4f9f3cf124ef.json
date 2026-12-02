@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "Awin",
+  "id": "c5220b3c4266890f047190c18dc4243e0dac079d43ca8065899c4f9f3cf124ef",
+  "name": "lantern",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used by the affiliate marketing platform AWIN to store a reference to a visit to attribute a sale to marketing channels."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "29 days",
+  "verified": false
+}

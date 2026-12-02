@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "ff2c3fde9e668d81c2b0bc94ab93b9a6193774d766a64bc8279020fe0c599bbc",
+  "name": "AMCV_*",
+  "party": "first",
+  "purpose": {
+    "en": "Adobe Experience Cloud uses a cookie to store a unique visitor ID that is used across Experience Cloud Solutions."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

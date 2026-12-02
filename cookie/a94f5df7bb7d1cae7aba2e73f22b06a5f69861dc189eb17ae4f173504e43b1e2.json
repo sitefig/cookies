@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "6 days",
+  "id": "a94f5df7bb7d1cae7aba2e73f22b06a5f69861dc189eb17ae4f173504e43b1e2",
+  "name": "rek_content",
+  "party": "third",
+  "purpose": {
+    "en": "Pending"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "rekmob.com",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "75ca3ca2ece243555f0ecd839c6a7bf275363c0f1b2c87ca3708d31e9f6af6c6",
+  "name": "did",
+  "party": "first",
+  "purpose": {
+    "en": "Device identification for attack protection."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Auth0",
+  "verified": false
+}

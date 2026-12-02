@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "252852985ab336891507776390d0f04b78e369aedb776c0e5111a92d37eea6e8",
+  "name": "clientSrc",
+  "party": "third",
+  "purpose": {
+    "en": "Used to validate the IP from where a user logs in."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

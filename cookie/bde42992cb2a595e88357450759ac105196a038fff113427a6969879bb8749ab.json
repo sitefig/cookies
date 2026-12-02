@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "10 days",
+  "id": "bde42992cb2a595e88357450759ac105196a038fff113427a6969879bb8749ab",
+  "name": "NopCommerce.RecentlyViewedProducts",
+  "party": "first",
+  "purpose": {
+    "en": "Recently viewed products cookie. Stores a list of the recently viewed products"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "nopCommerce",
+  "verified": false
+}

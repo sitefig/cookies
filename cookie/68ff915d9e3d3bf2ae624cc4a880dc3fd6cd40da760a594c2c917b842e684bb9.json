@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "20 minutes",
+  "id": "68ff915d9e3d3bf2ae624cc4a880dc3fd6cd40da760a594c2c917b842e684bb9",
+  "name": "ccookie",
+  "party": "third",
+  "purpose": {
+    "en": "To remember if a user received a captcha challenge."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "LinkedIn",
+  "verified": false
+}

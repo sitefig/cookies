@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "b05ceb83f5a438c8affe5fbf8ba5525164182f842d5cbb30b9e7b1526e8d21c5",
+  "name": "_cs_tld*",
+  "party": "first",
+  "purpose": {
+    "en": "Cookies generated for Google Analytics and Adobe Analytics integrations which help determine the main domain on which create integration cookies."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ContentSquare",
+  "verified": false
+}

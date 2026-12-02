@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "365 days",
+  "id": "cc6938a233d70463631ed70231a395a3d16c37d64ca8ccfd8d3f83aa07ea2221",
+  "name": "stg_last_interaction",
+  "party": "first",
+  "purpose": {
+    "en": "Determines whether the last visitor's session is still in progress or a new session has started."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piwik",
+  "verified": false
+}

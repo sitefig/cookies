@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "7 days",
+  "id": "61eb4195d60e3449db9b82241abb0e059902ba9a44c8f12239165e7d9a7c1866",
+  "name": "QSI_S_*",
+  "party": "first",
+  "purpose": {
+    "en": "Used to track visits and sampling rate set in the survey"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Qualtrics",
+  "verified": false
+}

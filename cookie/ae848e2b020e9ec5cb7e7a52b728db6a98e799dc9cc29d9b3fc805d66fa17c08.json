@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "ae848e2b020e9ec5cb7e7a52b728db6a98e799dc9cc29d9b3fc805d66fa17c08",
+  "name": "brcap",
+  "party": "third",
+  "purpose": {
+    "en": "Microsoft Microsoft Online Authentication Cookie"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

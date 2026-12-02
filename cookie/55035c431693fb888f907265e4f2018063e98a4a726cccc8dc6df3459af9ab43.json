@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "55035c431693fb888f907265e4f2018063e98a4a726cccc8dc6df3459af9ab43",
+  "name": "QCQQ",
+  "party": "third",
+  "purpose": {
+    "en": "Used to detect the official login page for Forced Login POST detection."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

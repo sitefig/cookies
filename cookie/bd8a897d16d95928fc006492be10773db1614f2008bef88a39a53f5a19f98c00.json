@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "6 days",
+  "id": "bd8a897d16d95928fc006492be10773db1614f2008bef88a39a53f5a19f98c00",
+  "name": "unruly_m*",
+  "party": "first",
+  "purpose": {
+    "en": "Pending"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Unrulymedia.com",
+  "verified": false
+}

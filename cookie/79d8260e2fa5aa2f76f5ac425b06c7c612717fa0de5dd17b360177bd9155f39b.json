@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "79d8260e2fa5aa2f76f5ac425b06c7c612717fa0de5dd17b360177bd9155f39b",
+  "name": "wordpress_google_apps_login",
+  "party": "first",
+  "purpose": {
+    "en": "Used for secure log in to the web site with a Google account."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WP-Glogin",
+  "verified": false
+}

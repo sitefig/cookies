@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "permanent",
+  "id": "92a3c3c1c144fba64be2aa86069e669f8d7e797bb819d9d5b78986cf72256841",
+  "name": "welcome-*",
+  "party": "first",
+  "purpose": {
+    "en": "Used to record if you’ve chosen to hide the “Welcome” message at the top of the corresponding blog."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

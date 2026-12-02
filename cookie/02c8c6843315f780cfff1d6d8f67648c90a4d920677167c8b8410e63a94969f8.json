@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "30 minutes",
+  "id": "02c8c6843315f780cfff1d6d8f67648c90a4d920677167c8b8410e63a94969f8",
+  "name": "_hjFirstSeen",
+  "party": "first",
+  "purpose": {
+    "en": "The cookie is set so Hotjar can track the beginning of the user's journey for a total session count. It does not contain any identifiable information."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Hotjar",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "necessary",
+  "duration": "session",
+  "id": "4e577e0058036401cb42e478957e7f000c4cdb6af1fd3087f55d154a1d412db9",
+  "name": "form_key",
+  "party": "first",
+  "purpose": {
+    "en": "A security measure that appends a random string to all form submissions to protect the data from Cross-Site Request Forgery (CSRF)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "8c7d0a50340739cdd57c471cdb0b8412d2061ce9df821302161fe7afad21f961",
+  "name": "stf",
+  "party": "first",
+  "purpose": {
+    "en": "Records the time messages are sent by the SendFriend (Email a Friend) module."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

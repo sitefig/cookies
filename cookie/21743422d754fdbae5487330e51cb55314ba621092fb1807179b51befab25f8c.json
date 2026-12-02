@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 years",
+  "id": "21743422d754fdbae5487330e51cb55314ba621092fb1807179b51befab25f8c",
+  "name": "stat_track_sessions",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the start times of the visitor's recent sessions, used by Personyze for recency-based targeting. First-party cookie on the visited website; also mirrored in localStorage."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Personyze (processor for the website operator)",
+  "verified": false
+}

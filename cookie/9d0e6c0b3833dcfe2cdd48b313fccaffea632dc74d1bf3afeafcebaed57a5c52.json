@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "13 months",
+  "id": "9d0e6c0b3833dcfe2cdd48b313fccaffea632dc74d1bf3afeafcebaed57a5c52",
+  "name": "_pctx",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is required to sync different Piano product scripts containing common data points. It contains data from different products,  for example for Composer Insights or Ad Revenue Insights, but only IF you have implemented any of these products."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piano",
+  "verified": false
+}

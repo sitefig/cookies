@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 month",
+  "id": "b86960e0bd34e19111b4ec17b7d0d370f36fa80293f79ce7d4fe0c6ec42a9c4e",
+  "name": "TXCSDMN_*",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is associated with Tappx, an AdTech platform."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Tappx",
+  "verified": false
+}

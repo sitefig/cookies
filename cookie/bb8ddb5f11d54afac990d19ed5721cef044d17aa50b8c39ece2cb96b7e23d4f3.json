@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "bb8ddb5f11d54afac990d19ed5721cef044d17aa50b8c39ece2cb96b7e23d4f3",
+  "name": "__code",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for ID OAuth authorization."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piano",
+  "verified": false
+}

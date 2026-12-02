@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "9fb37864086ddf7da8d1b43ffdf9c716039f92b42f637ebae16d0d359f2e9df6",
+  "name": "_iub_cs-*",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to store cookie acceptance and register consent."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Iubenda",
+  "verified": false
+}

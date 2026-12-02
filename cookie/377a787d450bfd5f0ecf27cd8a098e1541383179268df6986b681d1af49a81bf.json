@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "377a787d450bfd5f0ecf27cd8a098e1541383179268df6986b681d1af49a81bf",
+  "name": "stx_user_id",
+  "party": "third",
+  "purpose": {
+    "en": "Delivering targeted and relevant content"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Sharethrough",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "b5ee68412d80032cc78b44eb5175c5a0e68a834a39b102f3e62f76707624bc73",
+  "name": "__Secure-1PSIDCC",
+  "party": "third",
+  "purpose": {
+    "en": "Targeting cookie. Used to create a user profile and display relevant and personalised Google Ads to the user."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Google",
+  "verified": false
+}

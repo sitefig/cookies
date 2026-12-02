@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "82ebadafdeec2df737e59b762a3c868e5884731addc8cd687e78b5de93fd061c",
+  "name": "NAP",
+  "party": "third",
+  "purpose": {
+    "en": "Contains an encrypted version of your country, postal code, age, gender, language and occupation, if known, based on your Microsoft account profile."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Microsoft",
+  "verified": false
+}

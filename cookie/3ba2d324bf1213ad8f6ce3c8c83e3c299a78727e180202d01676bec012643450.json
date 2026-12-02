@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3 months",
+  "id": "3ba2d324bf1213ad8f6ce3c8c83e3c299a78727e180202d01676bec012643450",
+  "name": "_wixCIDX",
+  "party": "first",
+  "purpose": {
+    "en": "Used for system monitoring/debugging"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wix.com",
+  "verified": false
+}

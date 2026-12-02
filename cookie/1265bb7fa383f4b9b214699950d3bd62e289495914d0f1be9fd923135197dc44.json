@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "30 minutes",
+  "id": "1265bb7fa383f4b9b214699950d3bd62e289495914d0f1be9fd923135197dc44",
+  "name": "aksb",
+  "party": "third",
+  "purpose": {
+    "en": "Authenticates logins using Account Kit Contents: Request time value"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Facebook",
+  "verified": false
+}

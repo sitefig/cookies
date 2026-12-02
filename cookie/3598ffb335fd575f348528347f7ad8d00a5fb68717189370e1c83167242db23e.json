@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "3 hours",
+  "id": "3598ffb335fd575f348528347f7ad8d00a5fb68717189370e1c83167242db23e",
+  "name": "force-proxy-stream",
+  "party": "third",
+  "purpose": {
+    "en": "Used to ensure client requests hit the same proxy hosts and are more likely to retrieve content from cache."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Salesforce",
+  "verified": false
+}

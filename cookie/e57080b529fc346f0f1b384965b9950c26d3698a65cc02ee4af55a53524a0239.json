@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "e57080b529fc346f0f1b384965b9950c26d3698a65cc02ee4af55a53524a0239",
+  "name": "sailthru_content",
+  "party": "first",
+  "purpose": {
+    "en": "Tracks recent pageviews for all visitors, and can be used to populate a new user profile."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Sailthru",
+  "verified": false
+}

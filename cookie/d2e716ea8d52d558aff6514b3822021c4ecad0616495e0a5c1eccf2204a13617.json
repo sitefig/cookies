@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "d2e716ea8d52d558aff6514b3822021c4ecad0616495e0a5c1eccf2204a13617",
+  "name": "__cmpconsent*",
+  "party": "first",
+  "purpose": {
+    "en": "Consent String of the IAB CMP Framework (TCF) v2 specific to a single account in our platform."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Consentmanager.net",
+  "verified": false
+}

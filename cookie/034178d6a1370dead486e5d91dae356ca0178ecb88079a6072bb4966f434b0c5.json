@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "6 hours",
+  "id": "034178d6a1370dead486e5d91dae356ca0178ecb88079a6072bb4966f434b0c5",
+  "name": "csfq",
+  "party": "third",
+  "purpose": {
+    "en": "Technical cookie used to trigger the injection of monitoring scripts"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Equativ.com",
+  "verified": false
+}

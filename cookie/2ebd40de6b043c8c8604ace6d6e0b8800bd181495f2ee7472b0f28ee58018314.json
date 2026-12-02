@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "1 Year",
+  "id": "2ebd40de6b043c8c8604ace6d6e0b8800bd181495f2ee7472b0f28ee58018314",
+  "name": "_octo",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used for session management including caching of dynamic content, conditional feature access, support request metadata, and first party analytics"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "GitHub",
+  "verified": false
+}

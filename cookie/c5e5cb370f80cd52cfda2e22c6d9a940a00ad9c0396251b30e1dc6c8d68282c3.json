@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 years",
+  "id": "c5e5cb370f80cd52cfda2e22c6d9a940a00ad9c0396251b30e1dc6c8d68282c3",
+  "name": "drift_*",
+  "party": "first",
+  "purpose": {
+    "en": "Drift conversational marketing platform chat widget cookies."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Drift.com",
+  "verified": false
+}

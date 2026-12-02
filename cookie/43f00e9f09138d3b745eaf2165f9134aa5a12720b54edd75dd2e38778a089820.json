@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "43f00e9f09138d3b745eaf2165f9134aa5a12720b54edd75dd2e38778a089820",
+  "name": "HACIVIC",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used by CIVIC's load balancer to identify the server that is active for your request on our cluster. Its purpose is to improve the performance of the website. The cookie is essential to the operation of the site and is always set by the load balancer, but does not store any personal information. This cookie might be set from the civicuk.com domain or from stats.civiccomputing.com"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Civic UK",
+  "verified": false
+}

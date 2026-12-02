@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "78b44f6d31be7f5235fd8a9e36d992c61cdf7621fa5d9fba5ee291263e896446",
+  "name": "cookiefirst-consent",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie saves your cookie preferences for this website. You can change these or withdraw your consent easily."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Cookie First",
+  "verified": false
+}

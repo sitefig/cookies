@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "a455dda25fd0b27e7d6d60a3d34a8fa984ad2cb702b2e67e62072f3ebd163caa",
+  "name": "sm_rec",
+  "party": "first",
+  "purpose": {
+    "en": "Stores unencrypted user data. Expiry time based on the 'remember me' button on login."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SurveyMonkey",
+  "verified": false
+}

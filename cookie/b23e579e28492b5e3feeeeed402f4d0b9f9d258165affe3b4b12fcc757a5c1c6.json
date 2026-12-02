@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "12 months",
+  "id": "b23e579e28492b5e3feeeeed402f4d0b9f9d258165affe3b4b12fcc757a5c1c6",
+  "name": "_gig_llu",
+  "party": "third",
+  "purpose": {
+    "en": "Last login provider username for Login Welcome back screen."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

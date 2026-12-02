@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "89fee20ab69ca2cde98d5484f0d708d2e06b0708b0494b39be5c57cae74684e9",
+  "name": "xf_notice_dismiss",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to store a user's dismissed notices."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Xenforo",
+  "verified": false
+}

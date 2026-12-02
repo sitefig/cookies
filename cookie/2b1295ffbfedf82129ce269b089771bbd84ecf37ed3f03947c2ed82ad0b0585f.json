@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 Weeks",
+  "id": "2b1295ffbfedf82129ce269b089771bbd84ecf37ed3f03947c2ed82ad0b0585f",
+  "name": "gist_user_session",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used by Gist when running on a separate host."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "GitHub",
+  "verified": false
+}

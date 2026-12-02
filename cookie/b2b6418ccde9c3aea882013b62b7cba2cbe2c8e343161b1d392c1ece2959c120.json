@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "b2b6418ccde9c3aea882013b62b7cba2cbe2c8e343161b1d392c1ece2959c120",
+  "name": "__cmpiuid",
+  "party": "first",
+  "purpose": {
+    "en": "If enabled, a unique random ID per visitor"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Consentmanager.net",
+  "verified": false
+}

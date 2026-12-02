@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "10 years",
+  "id": "af504adad4ccde74100408570871e2fe8eff148ceee38773e3a61bec5d759352",
+  "name": "betweendigital.com",
+  "party": "third",
+  "purpose": {
+    "en": "Collects data on visitors' behaviour and interaction - This is used to optimize the website and make advertisement on the website more relevant."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "betweendigital.com",
+  "verified": false
+}

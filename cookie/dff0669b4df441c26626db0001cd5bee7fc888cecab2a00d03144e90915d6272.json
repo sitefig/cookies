@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "dff0669b4df441c26626db0001cd5bee7fc888cecab2a00d03144e90915d6272",
+  "name": "presence",
+  "party": "third",
+  "purpose": {
+    "en": "The presence cookie is used to contain the user’s chat state."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Facebook",
+  "verified": false
+}

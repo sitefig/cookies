@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "7 days",
+  "id": "c265f313d103f43cc5b9c9db938af742f85b4802818376ec7249f2c3b5bdbc8a",
+  "name": "CFFC*",
+  "party": "third",
+  "purpose": {
+    "en": "Registers max. number of impressions (frequency cap) for compound banners"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adform",
+  "verified": false
+}

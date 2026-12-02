@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "2 years",
+  "id": "c5ded4d003d5de748a95cbde58bffaf37651da5101b9a7873c4dff438af17849",
+  "name": "mbox",
+  "party": "first",
+  "purpose": {
+    "en": "Adobe Target uses cookies to give website operators the ability to test which online content and offers are more relevant to visitors."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

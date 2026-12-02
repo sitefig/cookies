@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "01d77f4c27b62808c6b8c4c9e03abcb105edb3da634f8e884d0c486b8637e2be",
+  "name": "TC_CHECK_COOKIES_SUPPORT",
+  "party": "first",
+  "purpose": {
+    "en": "Technical cookie, TMS verification of Cookies deposit (exempted)"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Command Act",
+  "verified": false
+}

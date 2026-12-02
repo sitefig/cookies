@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "413d700e5742ffad1cb8582b090d9ba228419fa944f78bbf33417ab654cd4474",
+  "name": "complianz_consent_status",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the status of the cookie agreement of the current user"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Complianz",
+  "verified": false
+}

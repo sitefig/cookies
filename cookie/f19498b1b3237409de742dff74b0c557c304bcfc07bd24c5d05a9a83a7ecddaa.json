@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Immediately removed",
+  "id": "f19498b1b3237409de742dff74b0c557c304bcfc07bd24c5d05a9a83a7ecddaa",
+  "name": "_cs_same_site",
+  "party": "first",
+  "purpose": {
+    "en": "Check if the browser supports the SameSite flag"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "ContentSquare",
+  "verified": false
+}

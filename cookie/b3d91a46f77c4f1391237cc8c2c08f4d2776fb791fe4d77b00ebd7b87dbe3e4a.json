@@ -1,0 +1,17 @@
+{
+  "category": "marketing",
+  "duration": "1 year",
+  "id": "b3d91a46f77c4f1391237cc8c2c08f4d2776fb791fe4d77b00ebd7b87dbe3e4a",
+  "name": "DotomiSync",
+  "party": "third",
+  "purpose": {
+    "en": "Used to identify which sync pixels we set on users via registration tags"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Epsilon",
+  "verified": false
+}

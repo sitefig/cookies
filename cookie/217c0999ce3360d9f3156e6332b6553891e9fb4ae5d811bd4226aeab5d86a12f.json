@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "217c0999ce3360d9f3156e6332b6553891e9fb4ae5d811bd4226aeab5d86a12f",
+  "name": "pnespsdk_ssn",
+  "party": "first",
+  "purpose": {
+    "en": "This session cookie is mandatory for the ESP service to be correctly running"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piano",
+  "verified": false
+}

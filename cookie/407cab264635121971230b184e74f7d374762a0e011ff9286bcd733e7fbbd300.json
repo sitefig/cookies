@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "407cab264635121971230b184e74f7d374762a0e011ff9286bcd733e7fbbd300",
+  "name": "renderid",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is needed by the dispatcher (webserver) to distinguish between the different publisher server."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Adobe",
+  "verified": false
+}

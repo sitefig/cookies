@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "d5711b00936dd28cc3a5847b8d3ca185e23b8c834719e5d3e0e5f3599ddc89dc",
+  "name": "woocommerce_items_in_cart",
+  "party": "third",
+  "purpose": {
+    "en": "Helps WooCommerce determine when cart contents/data changes."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WooCommerce",
+  "verified": false
+}

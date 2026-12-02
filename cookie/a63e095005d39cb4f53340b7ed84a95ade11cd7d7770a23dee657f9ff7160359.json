@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 minutes",
+  "id": "a63e095005d39cb4f53340b7ed84a95ade11cd7d7770a23dee657f9ff7160359",
+  "name": "stg_traffic_source_priority",
+  "party": "first",
+  "purpose": {
+    "en": "Stores the type of traffic source that explains how the visitor reached your website."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Piwik",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "Session",
+  "id": "238b53cc968ce4b4ab1283eb7ce934f71d10740ef42e8bb5743f1158d976810b",
+  "name": "_ce.irv",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie used to store isReturning value during the session"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Crazy Egg",
+  "verified": false
+}

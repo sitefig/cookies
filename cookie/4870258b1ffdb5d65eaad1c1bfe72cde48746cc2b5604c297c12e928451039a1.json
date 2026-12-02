@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "4870258b1ffdb5d65eaad1c1bfe72cde48746cc2b5604c297c12e928451039a1",
+  "name": "bbcpsessionhash",
+  "party": "first",
+  "purpose": {
+    "en": "Used to track the current administrator session from the database."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "vBulletin",
+  "verified": false
+}

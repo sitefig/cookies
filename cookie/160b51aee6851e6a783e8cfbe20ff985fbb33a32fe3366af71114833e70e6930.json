@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "12 months",
+  "id": "160b51aee6851e6a783e8cfbe20ff985fbb33a32fe3366af71114833e70e6930",
+  "name": "_gig_shareUI_cb_*",
+  "party": "first",
+  "purpose": {
+    "en": "Login Token for authentication."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

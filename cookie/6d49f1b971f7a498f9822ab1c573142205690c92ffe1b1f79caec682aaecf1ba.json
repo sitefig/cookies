@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "6d49f1b971f7a498f9822ab1c573142205690c92ffe1b1f79caec682aaecf1ba",
+  "name": "hs_ab_test",
+  "party": "third",
+  "purpose": {
+    "en": "This cookie is used to consistently serve visitors the same version of an A/B test page they’ve seen before."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "HubSpot",
+  "verified": false
+}

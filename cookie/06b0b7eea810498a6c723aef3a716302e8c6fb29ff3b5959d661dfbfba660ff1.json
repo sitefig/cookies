@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 day",
+  "id": "06b0b7eea810498a6c723aef3a716302e8c6fb29ff3b5959d661dfbfba660ff1",
+  "name": "ua_*",
+  "party": "first",
+  "purpose": {
+    "en": "COPPA (under age)."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "SAP",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 years",
+  "id": "74d6ab74213055f4c15bc4fbaeb7daa3cbf4392a6fb2b74ba5a8edcb43ec1b34",
+  "name": "wisepops_noshow",
+  "party": "first",
+  "purpose": {
+    "en": "Disables Wisepops Services when a visitor clicks 'Don't show pop-ups again'"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Wisepops",
+  "verified": false
+}

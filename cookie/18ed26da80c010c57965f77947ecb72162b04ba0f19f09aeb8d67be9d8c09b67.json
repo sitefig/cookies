@@ -1,0 +1,17 @@
+{
+  "category": "statistics",
+  "duration": "30 Days",
+  "id": "18ed26da80c010c57965f77947ecb72162b04ba0f19f09aeb8d67be9d8c09b67",
+  "name": "_dycst",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used for audience creation purposes to collect data about the user-agent and associated window size."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynamic Yield",
+  "verified": false
+}

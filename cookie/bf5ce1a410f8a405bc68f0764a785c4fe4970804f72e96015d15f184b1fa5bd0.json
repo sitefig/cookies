@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "1 year",
+  "id": "bf5ce1a410f8a405bc68f0764a785c4fe4970804f72e96015d15f184b1fa5bd0",
+  "name": "wp-settings-time-*",
+  "party": "first",
+  "purpose": {
+    "en": "Time at which wp-settings-{user} was set"
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WordPress",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "2 days",
+  "id": "08b5b253c285d1dc617e09df466e61edcdbfa4bbd54fcbaea910055eba2e1b48",
+  "name": "woocommerce_snooze_suggestions__*",
+  "party": "first",
+  "purpose": {
+    "en": "Allows dashboard users to dismiss Marketplace suggestions, if enabled."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "WooCommerce",
+  "verified": false
+}

@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "Session",
+  "id": "6c6ac473d576bcf9cf8517b034a2d35d7eb0434d752731fdd405442f04ce34ee",
+  "name": "_dy_lu_ses",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie determines the first page URL a user comes from, and its validity."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Dynamic Yield",
+  "verified": false
+}

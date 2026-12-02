@@ -1,0 +1,17 @@
+{
+  "category": "preferences",
+  "duration": "session",
+  "id": "36e947ffa463e516ebc3330db401e47615e9876f0297550965a257ca62ded1ed",
+  "name": "TawkConnectionTime",
+  "party": "first",
+  "purpose": {
+    "en": "This cookie is used to determine the connection duration of tawk sessions."
+  },
+  "source": {
+    "origin": "Open Cookie Database (https://github.com/jkwakman/Open-Cookie-Database, Apache-2.0), imported 2026-12-02, not checked by a person",
+    "url": ""
+  },
+  "stored_in": "cookie",
+  "vendor": "Tawk.to Chat",
+  "verified": false
+}
