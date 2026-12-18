@@ -60,6 +60,7 @@ python3 -I tools/cookies.py check        validate every file
 python3 -I tools/cookies.py build        check, then write dist/
 python3 -I tools/cookies.py hash NAME    print the id of a name or pattern
 python3 -I tools/cookies.py find NAME    resolve a real cookie name
+python3 -I tools/site.py [--base URL]  after build: write the reference pages into dist/ (default base https://cookie-database.com)
 python3 -I -m unittest discover -s tests
 ```
 
@@ -86,3 +87,7 @@ Entries from the last two sources have no url; their purpose text was written on
 ## Publishing
 
 GitHub Pages deploys `dist/` on every push to `main` (`.github/workflows/pages.yml`). Cache headers cannot be changed on Pages, so a consumer that wants speed reads the files from disk (collector: `COOKIE_DB_DIR`).
+
+## Reference site
+
+`tools/site.py` writes one page per cookie (2,255), per vendor, per category and A to Z lists into `dist/`, next to the JSON. The site lives at https://cookie-database.com (owner, 2026-12-18); `dist/CNAME` carries the name for GitHub Pages. Links start at `/`, so it must be served from the root of the domain. A cookie page with a purpose under 30 characters is `noindex` and out of the sitemap. Checked with axe on 8 pages: no violations.
