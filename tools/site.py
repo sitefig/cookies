@@ -76,7 +76,7 @@ def write(path, title, desc, body, index=True):
 <main id="main" tabindex="-1" class="wrap">
 {body}
 </main>
-<footer><div class="wrap"><p>Entries are listed as their sources describe them and are not verified by a person unless a page says so. Data: <a href="/index/all.json">all.json</a>. <a href="/about/">Sources and licence</a>.</p></div></footer>
+<footer><div class="wrap"><p>Entries are listed as their sources describe them and are not verified by a person unless a page says so. Data: <a href="/index/all.json">all.json</a>, <a href="/export/cookies.csv">cookies.csv</a>. <a href="/about/">Sources and licence</a>. <a href="https://github.com/sitefig/cookies">Source on GitHub</a>.</p></div></footer>
 </body>
 </html>
 """
@@ -187,7 +187,7 @@ def main():
           '<h2>Data</h2><p>The full list is in <a href="/index/all.json">all.json</a>. See <a href="https://github.com/jkwakman/Open-Cookie-Database/blob/master/LICENSE">the source license</a>. Attribution is kept in the repository.</p>'
           '<h2 id="risk">How the risk level is set</h2><p>' + e(enrich.RISK_RULE) + '</p><p>It is our rule, applied the same way to every cookie. It is not a legal finding.</p>'
           '<h2>Fields</h2><p>Each cookie has 17 fields in <a href="/export/cookies.csv">cookies.csv</a> and <a href="/export/cookies.json">cookies.json</a>. Name, vendor, category, purpose, party, duration and reference sources come from the source. Risk, data classification, expiration type, consent and removal are derived by fixed rules. Prevalence and technical purpose are empty until we measure them. Vendor website and privacy policy appear only for vendors whose pages we opened.</p>'
-          '<h2>Mistakes</h2><p>A cookie can be listed wrongly. Tell us which one and we will correct it.</p>')
+          '<h2>Mistakes</h2><p>A cookie can be listed wrongly. <a href="https://github.com/sitefig/cookies/issues">Open an issue on GitHub</a> with the cookie and a link to the vendor\'s page, and we will correct it.</p>')
     import csv
     import json
     (DIST / 'detail').mkdir(exist_ok=True)
